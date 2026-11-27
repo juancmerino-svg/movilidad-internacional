@@ -1,0 +1,4 @@
+threshold,n_destinations_10y,n_destinations_balanced12
+0.8,31,25
+0.9,31,25
+0.95,31,25

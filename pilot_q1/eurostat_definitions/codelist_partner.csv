@@ -1,0 +1,489 @@
+code,label,codelist_id,codelist_version
+EUR,Europe*,PARTNER,31.4
+EU,"European Union (EU6-1958, EU9-1973, EU10-1981, EU12-1986, EU15-1995, EU25-2004, EU27-2007, EU28-2013, EU27-2020)",PARTNER,31.4
+EU27_2020,European Union - 27 countries (from 2020),PARTNER,31.4
+EU28,European Union - 28 countries (2013-2020),PARTNER,31.4
+EU27_2007,European Union - 27 countries (2007-2013),PARTNER,31.4
+EU25,European Union - 25 countries (2004-2006),PARTNER,31.4
+EU15,European Union - 15 countries (1995-2004),PARTNER,31.4
+NMS13,New Member States - 13 countries (from 2013),PARTNER,31.4
+NMS12,New Member States - 12 countries (2007-2013),PARTNER,31.4
+NMS10,New Member States - 10 countries (2004-2006),PARTNER,31.4
+EU12,European Community - 12 countries (1986-1994),PARTNER,31.4
+EA,"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023, EA21-2026)",PARTNER,31.4
+EA21,Euro area – 21 countries (from 2026),PARTNER,31.4
+EA20,Euro area – 20 countries (2023-2025),PARTNER,31.4
+EA19,Euro area - 19 countries  (2015-2022),PARTNER,31.4
+EA18,Euro area - 18 countries (2014),PARTNER,31.4
+EA17,Euro area - 17 countries (2011-2013),PARTNER,31.4
+EA16,Euro area - 16 countries (2009-2010),PARTNER,31.4
+EA15,Euro area - 15 countries (2008),PARTNER,31.4
+EA13,Euro area - 13 countries (2007),PARTNER,31.4
+EA12,Euro area - 12 countries (2001-2006),PARTNER,31.4
+EA11,Euro area - 11 countries (1999-2000),PARTNER,31.4
+BE,Belgium,PARTNER,31.4
+BG,Bulgaria,PARTNER,31.4
+CZ,Czechia,PARTNER,31.4
+DK,Denmark,PARTNER,31.4
+DE,Germany,PARTNER,31.4
+DEW,Federal Republic of Germany (former territory of the FRG only),PARTNER,31.4
+EE,Estonia,PARTNER,31.4
+IE,Ireland,PARTNER,31.4
+EL,Greece,PARTNER,31.4
+ES,Spain,PARTNER,31.4
+ES630,Ceuta,PARTNER,31.4
+ES640,Melilla,PARTNER,31.4
+FR,France,PARTNER,31.4
+FR91,Guadeloupe (NUTS 2010),PARTNER,31.4
+FR92,Martinique (NUTS 2010),PARTNER,31.4
+FR93,Guyane (NUTS 2010),PARTNER,31.4
+FR94,Réunion (NUTS 2010),PARTNER,31.4
+YT,Mayotte (FR - part of EU as of 01.01.2014),PARTNER,31.4
+HR,Croatia,PARTNER,31.4
+IT,Italy,PARTNER,31.4
+CY,Cyprus,PARTNER,31.4
+LV,Latvia,PARTNER,31.4
+LT,Lithuania,PARTNER,31.4
+LU,Luxembourg,PARTNER,31.4
+HU,Hungary,PARTNER,31.4
+MT,Malta,PARTNER,31.4
+NL,Netherlands,PARTNER,31.4
+AT,Austria,PARTNER,31.4
+PL,Poland,PARTNER,31.4
+PT,Portugal,PARTNER,31.4
+RO,Romania,PARTNER,31.4
+SI,Slovenia,PARTNER,31.4
+SK,Slovakia,PARTNER,31.4
+FI,Finland,PARTNER,31.4
+SE,Sweden,PARTNER,31.4
+BLEU,Belgo-Luxembourg Economic Union,PARTNER,31.4
+BAL,Baltic countries,PARTNER,31.4
+EU27_2020_NEA21,EU27 countries (from 2020) not in EA21 (from 2026) - 6 countries,PARTNER,31.4
+EU27_2020_NEA20,EU27 countries (from 2020) not in EA20 (2023-2025) - 7 countries,PARTNER,31.4
+EU27_2020_NEA21_X_DK_SE,"EU27 countries (from 2020) not in EA21 (from 2026), except Denmark and Sweden",PARTNER,31.4
+EU27_2020_NEA20_X_DK_SE,"EU27 countries (from 2020) not in EA20 (2023-2025), except Denmark and Sweden",PARTNER,31.4
+EU27_2020_NEA19,EU27 countries (from 2020) not in EA19 (2015-2022) - 8 countries,PARTNER,31.4
+NMS_NEA19,New Member States not in EA19 (from 2015) - 6 countries,PARTNER,31.4
+EU_OTH,Other EU countries,PARTNER,31.4
+EU25_OTH,Other EU25 countries (2004-2006),PARTNER,31.4
+EU15_OTH,Other EU15 countries (1995-2004),PARTNER,31.4
+INT_EU,Intra-EU,PARTNER,31.4
+INT_EU27_2020,Intra-EU27 (from 2020),PARTNER,31.4
+INT_EU28,Intra-EU28 (2013-2020),PARTNER,31.4
+INT_EU27_2007,Intra-EU27 (2007-2013),PARTNER,31.4
+INT_EU15,Intra-EU15 (1995-2004),PARTNER,31.4
+INT_NMS12,Intra-New Member States - 12 countries (2007-2013),PARTNER,31.4
+INT_EU_NAL,"Intra-EU, not allocated",PARTNER,31.4
+INT_EU15_NAL,"Intra-EU15 (1995-2004), not allocated",PARTNER,31.4
+INT_EA_NAL,"Intra-euro area, not allocated",PARTNER,31.4
+EU27_2020_FOR,EU27 countries (from 2020) except reporting country,PARTNER,31.4
+EU28_FOR,EU28 countries (2013-2020) except reporting country,PARTNER,31.4
+EU27_2007_FOR,EU27 countries (2007-2013) except reporting country,PARTNER,31.4
+EU25_FOR,EU25 countries (2004-2006) except reporting country,PARTNER,31.4
+EU15_FOR,EU15 countries (1995-2004) except reporting country,PARTNER,31.4
+EU12_FOR,EU12 countries (1986-1994) except reporting country,PARTNER,31.4
+EEA,"European Economic Area (EEA18-1995, EEA28-2004, EEA30-2007, EEA31-2013, EEA30-2020)",PARTNER,31.4
+EEA30_2020,"European Economic Area (EU27 from 2020 and IS, LI, NO)",PARTNER,31.4
+EEA31,"European Economic Area (EU28 - 2013-2020 and IS, LI, NO)",PARTNER,31.4
+EEA30_2007,"European Economic Area (EU27 - 2007-2013 and IS, LI, NO)",PARTNER,31.4
+EEA28,"European Economic Area (EU25 - 2004-2006 and IS, LI, NO)",PARTNER,31.4
+EEA18,"European Economic Area (EU15 - 1995-2004 and IS, LI, NO)",PARTNER,31.4
+EEA_NEU,EEA-countries except the EU-countries,PARTNER,31.4
+EEA18_OTH,"Other European Economic Area (EU15 - 1995-2004 and IS, LI, NO)",PARTNER,31.4
+EFTA,European Free Trade Association,PARTNER,31.4
+IS,Iceland,PARTNER,31.4
+LI,Liechtenstein,PARTNER,31.4
+NO,Norway,PARTNER,31.4
+CH,Switzerland,PARTNER,31.4
+EFTA_FOR,European Free Trade Association except reporting country,PARTNER,31.4
+UK,United Kingdom,PARTNER,31.4
+CC9_23,Candidate countries from 2023 (9 countries),PARTNER,31.4
+CC9_23_FOR,Candidate countries from 2023 (9 countries) except reporting country,PARTNER,31.4
+CC8_22,Candidate countries from 2022 (8 countries),PARTNER,31.4
+CC8_22_FOR,Candidate countries from 2022 (8 countries) except reporting country,PARTNER,31.4
+CC5_15,Candidate countries from 2015 (5 countries),PARTNER,31.4
+CC5_15_FOR,Candidate countries from 2015 (5 countries) except reporting country,PARTNER,31.4
+CC5_13,Candidate countries in 2013 (5 countries),PARTNER,31.4
+CC5_13_FOR_X_IS,Candidate countries in 2013 (5 countries) except reporting country and Iceland,PARTNER,31.4
+CC5_10,Candidate countries in 2010 (5 countries),PARTNER,31.4
+CC4_10,Candidate countries in 2010 (4 countries),PARTNER,31.4
+CC3_07,Candidate countries in 2007 (3 countries),PARTNER,31.4
+BA,Bosnia and Herzegovina,PARTNER,31.4
+ME,Montenegro,PARTNER,31.4
+MD,Moldova,PARTNER,31.4
+MK,North Macedonia,PARTNER,31.4
+GE,Georgia,PARTNER,31.4
+AL,Albania,PARTNER,31.4
+RS,Serbia,PARTNER,31.4
+TR,Türkiye,PARTNER,31.4
+UA,Ukraine,PARTNER,31.4
+XK,Kosovo*,PARTNER,31.4
+EUR_C_E,Central and Eastern Europe,PARTNER,31.4
+EUR_C_E_OTH,Other Central and Eastern European countries,PARTNER,31.4
+WBC,WBC - Western Balkan Countries (aggregate changing according to the context),PARTNER,31.4
+AD,Andorra,PARTNER,31.4
+BY,Belarus,PARTNER,31.4
+GG,Guernsey,PARTNER,31.4
+JE,Jersey,PARTNER,31.4
+CQ,Sark,PARTNER,31.4
+FO,Faroes,PARTNER,31.4
+GI,Gibraltar,PARTNER,31.4
+VA,Holy See,PARTNER,31.4
+IM,Isle of Man,PARTNER,31.4
+MC,Monaco,PARTNER,31.4
+RU,Russia,PARTNER,31.4
+SM,San Marino,PARTNER,31.4
+SJ,Svalbard and Jan Mayen,PARTNER,31.4
+CZ_SK,Czechoslovakia,PARTNER,31.4
+RS_ME,Serbia and Montenegro,PARTNER,31.4
+EX_YU,Yugoslavia,PARTNER,31.4
+EX_YU_OTH,Other countries of former Yugoslavia (before 1992),PARTNER,31.4
+EX_SU,Soviet Union,PARTNER,31.4
+EX_SU_EUR,European Republics of the former Soviet Union,PARTNER,31.4
+EX_SU_OTH,Other countries of former Soviet Union (before 1991),PARTNER,31.4
+CIS,Commonwealth of Independent States (Former Soviet Union except BAL),PARTNER,31.4
+EXT,"Countries other than EU, EFTA and Candidate countries",PARTNER,31.4
+HDC_EXT,"Highly developed countries (other than EU, EFTA and Candidate countries)",PARTNER,31.4
+MDC_EXT,"Medium developed countries (other than EU, EFTA and Candidate countries)",PARTNER,31.4
+LDC_EXT,"Less developed countries (other than EU, EFTA and Candidate countries)",PARTNER,31.4
+EXT_EU,Extra-EU,PARTNER,31.4
+EXT_EU27_2020,Extra-EU27 (from 2020),PARTNER,31.4
+EXT_EU28,Extra-EU28 (2013-2020),PARTNER,31.4
+EXT_EU27_2007,Extra-EU27 (2007-2013),PARTNER,31.4
+EXT_EU25,Extra-EU25 (2004-2006),PARTNER,31.4
+EXT_EU15,Extra-EU15 (1995-2004),PARTNER,31.4
+EXT_EU12,Extra-EU12 (1986-1994),PARTNER,31.4
+EXT_EA,Extra-euro area,PARTNER,31.4
+EXT_EA21,Extra-euro area - 21 countries (from 2026),PARTNER,31.4
+EXT_EA20,Extra-euro area - 20 countries (2023-2025),PARTNER,31.4
+EXT_EA19,Extra-euro area - 19 countries (2015-2022),PARTNER,31.4
+EXT_EA18,Extra-euro area - 18 countries (2014),PARTNER,31.4
+EXT_EA17,Extra-euro area - 17 countries (2011-2013),PARTNER,31.4
+EXT_EA16,Extra-euro area - 16 countries (2009-2010),PARTNER,31.4
+EXT_EA15,Extra-euro area - 15 countries (2008)),PARTNER,31.4
+EXT_EA13,Extra-euro area - 13 countries (2007),PARTNER,31.4
+EXT_EA12,Extra-euro area - 12 countries (2001-2006),PARTNER,31.4
+EXT_EA11,Extra-euro area - 11 countries (1999-2000),PARTNER,31.4
+EXT_EU_NAL,"Extra-EU, not allocated",PARTNER,31.4
+EXT_EA_NAL,"Extra-euro area, not allocated",PARTNER,31.4
+EXT_FOR_HDI,"Countries other than EU, EFTA and Candidate countries with Human Development Index (HDI) ranking",PARTNER,31.4
+EXT_FOR_HDI_VH,"Countries other than EU, EFTA and Candidate countries with very high Human Development Index (HDI)",PARTNER,31.4
+EXT_FOR_HDI_H,"Countries other than EU, EFTA and Candidate countries with high Human Development Index (HDI)",PARTNER,31.4
+EXT_FOR_HDI_M,"Countries other than EU, EFTA and Candidate countries with medium Human Development Index (HDI)",PARTNER,31.4
+EXT_FOR_HDI_L,"Countries other than EU, EFTA and Candidate countries with low Human Development Index (HDI)",PARTNER,31.4
+NEU27_2020_NEFTA,Non-EU27 countries (from 2020) nor EFTA countries,PARTNER,31.4
+NEU27_2020,Non-EU27 countries (from 2020),PARTNER,31.4
+NEU27_2020_FOR,Non-EU27 countries (from 2020) nor reporting country,PARTNER,31.4
+NEU28_FOR,Non-EU28 countries (2013-2020) nor reporting country,PARTNER,31.4
+NEU27_2007_FOR,Non-EU27 countries (2007-2013) nor reporting country,PARTNER,31.4
+EUR_NEU,European non-EU countries (aggregate changing according to the context),PARTNER,31.4
+EUR_NEU27_2020_NEFTA,European non-EU27 countries (from 2020) and European non-EFTA countries,PARTNER,31.4
+EUR_NEU27_2020,European non-EU27 countries (from 2020),PARTNER,31.4
+EUROTH,European countries not EU nor EFTA (aggregate changing according to the context),PARTNER,31.4
+EUR_OTH,Other European countries (aggregate changing according to the context),PARTNER,31.4
+EUR_NSP,"European countries, not specified",PARTNER,31.4
+AFR,Africa,PARTNER,31.4
+AFR_C_S,Central and South Africa,PARTNER,31.4
+AFR_C,Central Africa,PARTNER,31.4
+AO,Angola,PARTNER,31.4
+CM,Cameroon,PARTNER,31.4
+CF,Central African Republic,PARTNER,31.4
+TD,Chad,PARTNER,31.4
+CG,Congo,PARTNER,31.4
+CD,Democratic Republic of the Congo,PARTNER,31.4
+GQ,Equatorial Guinea,PARTNER,31.4
+GA,Gabon,PARTNER,31.4
+ST,São Tomé and Príncipe,PARTNER,31.4
+AFR_E,Eastern Africa,PARTNER,31.4
+BI,Burundi,PARTNER,31.4
+KM,Comoros,PARTNER,31.4
+DJ,Djibouti,PARTNER,31.4
+ER,Eritrea,PARTNER,31.4
+ET,Ethiopia,PARTNER,31.4
+KE,Kenya,PARTNER,31.4
+MG,Madagascar,PARTNER,31.4
+MW,Malawi,PARTNER,31.4
+MU,Mauritius,PARTNER,31.4
+MZ,Mozambique,PARTNER,31.4
+RW,Rwanda,PARTNER,31.4
+SC,Seychelles,PARTNER,31.4
+SO,Somalia,PARTNER,31.4
+UG,Uganda,PARTNER,31.4
+TZ,Tanzania,PARTNER,31.4
+ZM,Zambia,PARTNER,31.4
+ZW,Zimbabwe,PARTNER,31.4
+AFR_N,Northern Africa,PARTNER,31.4
+DZ,Algeria,PARTNER,31.4
+EG,Egypt,PARTNER,31.4
+LY,Libya,PARTNER,31.4
+MA,Morocco,PARTNER,31.4
+SS,South Sudan,PARTNER,31.4
+SD,Sudan,PARTNER,31.4
+TN,Tunisia,PARTNER,31.4
+EH,Western Sahara,PARTNER,31.4
+AFR_S,Southern Africa,PARTNER,31.4
+BW,Botswana,PARTNER,31.4
+LS,Lesotho,PARTNER,31.4
+NA,Namibia,PARTNER,31.4
+ZA,South Africa,PARTNER,31.4
+SZ,Eswatini,PARTNER,31.4
+AFR_W,Western Africa,PARTNER,31.4
+BJ,Benin,PARTNER,31.4
+BF,Burkina Faso,PARTNER,31.4
+CV,Cabo Verde,PARTNER,31.4
+CI,Côte d’Ivoire,PARTNER,31.4
+GM,"Gambia, The",PARTNER,31.4
+GH,Ghana,PARTNER,31.4
+GN,Guinea,PARTNER,31.4
+GW,Guinea-Bissau,PARTNER,31.4
+LR,Liberia,PARTNER,31.4
+ML,Mali,PARTNER,31.4
+MR,Mauritania,PARTNER,31.4
+NE,Niger,PARTNER,31.4
+NG,Nigeria,PARTNER,31.4
+SH,"Saint Helena, Ascension and Tristan da Cunha",PARTNER,31.4
+SN,Senegal,PARTNER,31.4
+SL,Sierra Leone,PARTNER,31.4
+TG,Togo,PARTNER,31.4
+AFR_OTH,Other African countries (aggregate changing according to the context),PARTNER,31.4
+AFR_NSP,"African countries, not specified",PARTNER,31.4
+AME,America,PARTNER,31.4
+AME_N,Northern America,PARTNER,31.4
+BM,Bermuda,PARTNER,31.4
+CA_US,Canada and United States,PARTNER,31.4
+CA,Canada,PARTNER,31.4
+GL,Greenland,PARTNER,31.4
+PM,Saint Pierre and Miquelon,PARTNER,31.4
+US,United States,PARTNER,31.4
+AME_N_OTH,Other Northern American countries,PARTNER,31.4
+AME_N_NSP,"Northern American countries, not specified",PARTNER,31.4
+AME_X_N,Latin America and the Caribbean,PARTNER,31.4
+AME_C_CRB,Central America and Caribbean,PARTNER,31.4
+CRB,Caribbean,PARTNER,31.4
+AI,Anguilla,PARTNER,31.4
+AG,Antigua and Barbuda,PARTNER,31.4
+AW,Aruba,PARTNER,31.4
+BS,Bahamas,PARTNER,31.4
+BB,Barbados,PARTNER,31.4
+BQ,"Bonaire, Saint Eustatius and Saba",PARTNER,31.4
+VG,British Virgin Islands,PARTNER,31.4
+KY,Cayman Islands,PARTNER,31.4
+CU,Cuba,PARTNER,31.4
+CW,Curaçao,PARTNER,31.4
+DM,Dominica,PARTNER,31.4
+DO,Dominican Republic,PARTNER,31.4
+GD,Grenada,PARTNER,31.4
+HT,Haiti,PARTNER,31.4
+JM,Jamaica,PARTNER,31.4
+MS,Montserrat,PARTNER,31.4
+AN,Netherlands Antilles,PARTNER,31.4
+PR,Puerto Rico,PARTNER,31.4
+BL,Saint Barthélemy,PARTNER,31.4
+KN,Saint Kitts and Nevis,PARTNER,31.4
+LC,Saint Lucia,PARTNER,31.4
+MF,Saint Martin,PARTNER,31.4
+VC,Saint Vincent and the Grenadines,PARTNER,31.4
+SX,Sint Maarten,PARTNER,31.4
+TT,Trinidad and Tobago,PARTNER,31.4
+TC,Turks and Caicos Islands,PARTNER,31.4
+VI,US Virgin Islands,PARTNER,31.4
+AME_C_S,Central and South America,PARTNER,31.4
+AME_LAT,Latin American countries,PARTNER,31.4
+AME_C,Central America,PARTNER,31.4
+BZ,Belize,PARTNER,31.4
+CR,Costa Rica,PARTNER,31.4
+SV,El Salvador,PARTNER,31.4
+GT,Guatemala,PARTNER,31.4
+HN,Honduras,PARTNER,31.4
+MX,Mexico,PARTNER,31.4
+NI,Nicaragua,PARTNER,31.4
+PA,Panama,PARTNER,31.4
+AME_S,South America,PARTNER,31.4
+AR,Argentina,PARTNER,31.4
+BO,Bolivia,PARTNER,31.4
+BR,Brazil,PARTNER,31.4
+CL,Chile,PARTNER,31.4
+CO,Colombia,PARTNER,31.4
+EC,Ecuador,PARTNER,31.4
+FK,Falkland Islands,PARTNER,31.4
+GY,Guyana,PARTNER,31.4
+PY,Paraguay,PARTNER,31.4
+PE,Peru,PARTNER,31.4
+SR,Suriname,PARTNER,31.4
+UY,Uruguay,PARTNER,31.4
+VE,Venezuela,PARTNER,31.4
+AME_C_S_OTH,Other Central or South American countries,PARTNER,31.4
+AME_X_N_NSP,"Latin America and the Caribbean countries, not specified",PARTNER,31.4
+AME_OTH,Other American countries (aggregate changing according to the context),PARTNER,31.4
+ASI,Asia,PARTNER,31.4
+ASI_C,Central Asia,PARTNER,31.4
+KZ,Kazakhstan,PARTNER,31.4
+KG,Kyrgyzstan,PARTNER,31.4
+TJ,Tajikistan,PARTNER,31.4
+TM,Turkmenistan,PARTNER,31.4
+UZ,Uzbekistan,PARTNER,31.4
+ASI_E,Eastern Asia,PARTNER,31.4
+CN,China,PARTNER,31.4
+CN_X_HK,China except Hong Kong,PARTNER,31.4
+HK,Hong Kong,PARTNER,31.4
+MO,Macao,PARTNER,31.4
+JP,Japan,PARTNER,31.4
+MN,Mongolia,PARTNER,31.4
+KP,North Korea,PARTNER,31.4
+KR,Republic of Korea,PARTNER,31.4
+TW,Taiwan,PARTNER,31.4
+TW_CAP,Taipei,PARTNER,31.4
+ASI_S,Southern Asia,PARTNER,31.4
+AF,Afghanistan,PARTNER,31.4
+BD,Bangladesh,PARTNER,31.4
+BT,Bhutan,PARTNER,31.4
+IO,British Indian Ocean Territory,PARTNER,31.4
+IN,India,PARTNER,31.4
+IR,Iran,PARTNER,31.4
+MV,Maldives,PARTNER,31.4
+NP,Nepal,PARTNER,31.4
+PK,Pakistan,PARTNER,31.4
+LK,Sri Lanka,PARTNER,31.4
+ASI_S_E,South-Eastern Asia,PARTNER,31.4
+BN,Brunei Darussalam,PARTNER,31.4
+KH,Cambodia,PARTNER,31.4
+ID,Indonesia,PARTNER,31.4
+LA,Laos,PARTNER,31.4
+MY,Malaysia,PARTNER,31.4
+MM,Myanmar/Burma,PARTNER,31.4
+PH,Philippines,PARTNER,31.4
+SG,Singapore,PARTNER,31.4
+TH,Thailand,PARTNER,31.4
+TL,Timor-Leste,PARTNER,31.4
+VN,Viet Nam,PARTNER,31.4
+ASI_W_IR,Western Asia including Iran,PARTNER,31.4
+ASI_W,Western Asia,PARTNER,31.4
+AM,Armenia,PARTNER,31.4
+AZ,Azerbaijan,PARTNER,31.4
+BH,Bahrain,PARTNER,31.4
+IQ,Iraq,PARTNER,31.4
+IL,Israel,PARTNER,31.4
+JO,Jordan,PARTNER,31.4
+KW,Kuwait,PARTNER,31.4
+LB,Lebanon,PARTNER,31.4
+PS,Palestine*,PARTNER,31.4
+OM,Oman,PARTNER,31.4
+QA,Qatar,PARTNER,31.4
+SA,Saudi Arabia,PARTNER,31.4
+SY,Syria,PARTNER,31.4
+AE,United Arab Emirates,PARTNER,31.4
+YE,Yemen,PARTNER,31.4
+ASI_NME,Near and Middle East Asia (aggregate changing according to the context),PARTNER,31.4
+ASI_NME_OTH,Other Near and Middle East Asian countries,PARTNER,31.4
+ASI_G,Gulf Arabian Countries,PARTNER,31.4
+ASI_W_OTH,Other Western Asian countries,PARTNER,31.4
+ASI_OTH,Other Asian countries (aggregate changing according to the context),PARTNER,31.4
+ASI_NSP,"Asian countries, not specified",PARTNER,31.4
+ASI_OCE_OTH,Other Asian and Oceanian countries (aggregate changing according to the context),PARTNER,31.4
+OCE_PLR,Oceania and southern polar regions,PARTNER,31.4
+OCE,Oceania,PARTNER,31.4
+AU_NZ,Australia and New Zealand,PARTNER,31.4
+AU,Australia,PARTNER,31.4
+AU_ISL,Australian Oceania,PARTNER,31.4
+CX,Christmas Island,PARTNER,31.4
+CC,Cocos (Keeling) Islands,PARTNER,31.4
+HM,Heard Island and McDonald Islands,PARTNER,31.4
+NF,Norfolk Island,PARTNER,31.4
+NZ,New Zealand,PARTNER,31.4
+NZ_ISL,New Zealand Oceania,PARTNER,31.4
+MEL,Melanesia,PARTNER,31.4
+FJ,Fiji,PARTNER,31.4
+NC,New Caledonia,PARTNER,31.4
+PG,Papua New Guinea,PARTNER,31.4
+SB,Solomon Islands,PARTNER,31.4
+VU,Vanuatu,PARTNER,31.4
+MIC,Micronesia,PARTNER,31.4
+GU,Guam,PARTNER,31.4
+KI,Kiribati,PARTNER,31.4
+MH,Marshall Islands,PARTNER,31.4
+FM,Federated States of Micronesia,PARTNER,31.4
+NR,Naoero,PARTNER,31.4
+MP,Northern Mariana Islands,PARTNER,31.4
+PW,Palau,PARTNER,31.4
+POL,Polynesia,PARTNER,31.4
+AS,American Samoa,PARTNER,31.4
+CK,Cook Islands,PARTNER,31.4
+PF,French Polynesia,PARTNER,31.4
+NU,Niue,PARTNER,31.4
+PN,Pitcairn Islands,PARTNER,31.4
+WS,Samoa,PARTNER,31.4
+TK,Tokelau,PARTNER,31.4
+TO,Tonga,PARTNER,31.4
+TV,Tuvalu,PARTNER,31.4
+WF,Wallis and Futuna,PARTNER,31.4
+US_ISL,American Oceania (US),PARTNER,31.4
+UM,United States Minor Outlying Islands,PARTNER,31.4
+OCE_OTH,Other Oceanian countries (aggregate changing according to the context),PARTNER,31.4
+OCE_NSP,"Oceanian countries, not specified",PARTNER,31.4
+PLR,Southern polar regions,PARTNER,31.4
+AQ,Antarctica,PARTNER,31.4
+BV,Bouvet Island,PARTNER,31.4
+GS,South Georgia and the South Sandwich Islands,PARTNER,31.4
+TF,French Southern and Antarctic Lands,PARTNER,31.4
+EUI,Institutions and bodies of the European Union,PARTNER,31.4
+EUI_X_EAI,EU institutions except the institutions of the euro area (aggregate changing according to the context),PARTNER,31.4
+PARL,European Parliament,PARTNER,31.4
+COMM,European Commission,PARTNER,31.4
+ECB,European Central Bank (ECB),PARTNER,31.4
+EIB,European Investment Bank (EIB),PARTNER,31.4
+ESM,European Stability Mechanism,PARTNER,31.4
+EFSF,European Financial Stability Facility,PARTNER,31.4
+IMF,International Monetary Fund,PARTNER,31.4
+ACP,"African, Caribbean and Pacific Group of States, signatories of the Partnership Agreement",PARTNER,31.4
+ACP_AFR,African ACP states,PARTNER,31.4
+ACP_CRB,Caribbean ACP states,PARTNER,31.4
+ACP_PAC,Pacific ACP states,PARTNER,31.4
+ASEAN,Association of Southeast Asian Nations,PARTNER,31.4
+DAC,Development assistance committee (DAC),PARTNER,31.4
+EHEA,European Higher Education Area (Bologna Process),PARTNER,31.4
+EURMED,Mediterranean countries in the Euro-Mediterranean Partnership,PARTNER,31.4
+FZ,Franc Zone,PARTNER,31.4
+G20_X_EU27_2020,Group of Twenty except the EU27 countries (from 2020),PARTNER,31.4
+MACR,Mashrek,PARTNER,31.4
+MAGR,Maghreb,PARTNER,31.4
+MED,Mediterranean Basin Countries,PARTNER,31.4
+MED_X_HR,Mediterranean Basin Countries except Croatia,PARTNER,31.4
+MERCOSUR,"Southern Common Market Southern Common Market (MERCOSUR5_1991, MERCOSUR4_2016)",PARTNER,31.4
+MERCOSUR5_1991,Southern Common Market – 5 countries (1991-2016),PARTNER,31.4
+MERCOSUR4_2016,Southern Common Market – 4 countries (from 2016),PARTNER,31.4
+NAFTA,North American Free Trade Agreement,PARTNER,31.4
+ODA,Official Development Assistance (ODA) recipients from Development Assistance Committee (DAC),PARTNER,31.4
+OECD,Organisation for Economic Co-operation and Development (OECD),PARTNER,31.4
+OECD34,Organisation for Economic Co-operation and Development (OECD - 34 countries),PARTNER,31.4
+OECD_NEU,OECD non-EU countries,PARTNER,31.4
+OPEC,Organization of Petroleum Exporting Countries (OPEC),PARTNER,31.4
+OPEC12,Organization of Petroleum Exporting Countries (OPEC - 12 countries),PARTNER,31.4
+USMCA,United States-Mexico-Canada Agreement (USMCA),PARTNER,31.4
+ORG_NEUR,Non European International Organizations,PARTNER,31.4
+DAE,Dynamic Asian economies (DAEs),PARTNER,31.4
+FOR,Foreign country,PARTNER,31.4
+LDC,Least developed countries,PARTNER,31.4
+LMIC,Lower middle income countries,PARTNER,31.4
+MSHO,Member State of head office,PARTNER,31.4
+NAT,Reporting country,PARTNER,31.4
+NIC_S1,Core Newly Industrializing Countries,PARTNER,31.4
+NIC_S2A,Asian NICs of the second wave of industrialization,PARTNER,31.4
+NIC_S2LA,Latin American NICs of the second wave of industrialization,PARTNER,31.4
+OFFSHO,Offshore financial centers,PARTNER,31.4
+OLIC,Other low income countries,PARTNER,31.4
+RNC,Recognised non-citizens,PARTNER,31.4
+STLS,Stateless,PARTNER,31.4
+THRD,Third country,PARTNER,31.4
+TOTAL,Total,PARTNER,31.4
+UMIC_X_CN,Upper middle income countries except China,PARTNER,31.4
+WORLD,All countries of the world,PARTNER,31.4
+WRL_NAL,World - not allocated,PARTNER,31.4
+WRL_REST,Rest of the world,PARTNER,31.4
+WRL_X_REP,World total except for the reporting country,PARTNER,31.4
+WRL_X_EUR,World except Europe,PARTNER,31.4
+OTH,Others,PARTNER,31.4
+NAL,Not allocated,PARTNER,31.4
+NAP,Not applicable,PARTNER,31.4
+NRP,No response,PARTNER,31.4
+NSP,Not specified,PARTNER,31.4
+UNK,Unknown,PARTNER,31.4

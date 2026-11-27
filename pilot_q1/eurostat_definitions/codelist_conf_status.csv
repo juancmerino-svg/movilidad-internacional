@@ -1,0 +1,4 @@
+code,label,codelist_id,codelist_version
+C,confidential,CONF_STATUS,1.2
+N,not for publication,CONF_STATUS,1.2
+P,information under non-statistical secrecy arrangements,CONF_STATUS,1.2

@@ -1,0 +1,4293 @@
+code,label,codelist_id,codelist_version
+EUR,Europe*,GEO,29.0
+EU,"European Union (EU6-1958, EU9-1973, EU10-1981, EU12-1986, EU15-1995, EU25-2004, EU27-2007, EU28-2013, EU27-2020)",GEO,29.0
+EU_V,European Union (aggregate changing according to the context),GEO,29.0
+EU_V_NO,European Union (aggregate changing according to the context) and Norway,GEO,29.0
+EU27_2020_EFTA,European Union - 27 countries (from 2020) and European Free Trade Association (EFTA) countries,GEO,29.0
+EU27_2020_IS_K,European Union - 27 countries (from 2020) and Iceland under the Kyoto Protocol,GEO,29.0
+EU27_2020,European Union - 27 countries (from 2020),GEO,29.0
+EU27_2020_X_DK,European Union - 27 countries (from 2020) except Denmark,GEO,29.0
+EU28_EFTA,European Union - 28 countries (2013-2020) and European Free Trade Association (EFTA) countries,GEO,29.0
+EU28_IS_K,European Union - 28 countries (2013-2020) and Iceland under the Kyoto Protocol,GEO,29.0
+EU28,European Union - 28 countries (2013-2020),GEO,29.0
+EU27_2007,European Union - 27 countries (2007-2013),GEO,29.0
+EU25,European Union - 25 countries (2004-2006),GEO,29.0
+EU15,European Union - 15 countries (1995-2004),GEO,29.0
+EU15_NO,European Union - 15 countries (1995-2004) and Norway,GEO,29.0
+NMS13,New Member States - 13 countries (from 2013),GEO,29.0
+NMS12,New Member States - 12 countries (2007-2013),GEO,29.0
+NMS10,New Member States - 10 countries (2004-2006),GEO,29.0
+EU12,European Community - 12 countries (1986-1994),GEO,29.0
+EU10,European Community - 10 countries (1981-1985),GEO,29.0
+EU9,European Community - 9 countries (1973-1980),GEO,29.0
+EU6,European Community  - 6 founder countries (1958-1972),GEO,29.0
+EA,"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023, EA21-2026)",GEO,29.0
+EA21,Euro area – 21 countries (from 2026),GEO,29.0
+EA20,Euro area – 20 countries (2023-2025),GEO,29.0
+EA19,Euro area - 19 countries  (2015-2022),GEO,29.0
+EA18,Euro area - 18 countries (2014),GEO,29.0
+EA17,Euro area - 17 countries (2011-2013),GEO,29.0
+EA16,Euro area - 16 countries (2009-2010),GEO,29.0
+EA15,Euro area - 15 countries (2008),GEO,29.0
+EA13,Euro area - 13 countries (2007),GEO,29.0
+EA12,Euro area - 12 countries (2001-2006),GEO,29.0
+EA11,Euro area - 11 countries (1999-2000),GEO,29.0
+BE,Belgium,GEO,29.0
+BE1_2,Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest and Vlaams Gewest,GEO,29.0
+BE1,Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest,GEO,29.0
+BE10_24,Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest and Prov. Vlaams Brabant,GEO,29.0
+BE10,Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest,GEO,29.0
+BE100,Arr. de Bruxelles-Capitale/Arr. Brussel-Hoofdstad,GEO,29.0
+BE2,Vlaams Gewest,GEO,29.0
+BE21,Prov. Antwerpen,GEO,29.0
+BE211,Arr. Antwerpen,GEO,29.0
+BE212,Arr. Mechelen,GEO,29.0
+BE213,Arr. Turnhout,GEO,29.0
+BE22,Prov. Limburg (BE),GEO,29.0
+BE221,Arr. Hasselt (NUTS 2016),GEO,29.0
+BE222,Arr. Maaseik (NUTS 2016),GEO,29.0
+BE223,Arr. Tongeren,GEO,29.0
+BE224,Arr. Hasselt,GEO,29.0
+BE225,Arr. Maaseik,GEO,29.0
+BE23,Prov. Oost-Vlaanderen,GEO,29.0
+BE231,Arr. Aalst,GEO,29.0
+BE232,Arr. Dendermonde,GEO,29.0
+BE233,Arr. Eeklo,GEO,29.0
+BE234,Arr. Gent,GEO,29.0
+BE235,Arr. Oudenaarde,GEO,29.0
+BE236,Arr. Sint-Niklaas,GEO,29.0
+BE24,Prov. Vlaams-Brabant,GEO,29.0
+BE241,Arr. Halle-Vilvoorde,GEO,29.0
+BE242,Arr. Leuven,GEO,29.0
+BE25,Prov. West-Vlaanderen,GEO,29.0
+BE251,Arr. Brugge,GEO,29.0
+BE252,Arr. Diksmuide,GEO,29.0
+BE253,Arr. Ieper,GEO,29.0
+BE254,Arr. Kortrijk,GEO,29.0
+BE255,Arr. Oostende,GEO,29.0
+BE256,Arr. Roeselare,GEO,29.0
+BE257,Arr. Tielt,GEO,29.0
+BE258,Arr. Veurne,GEO,29.0
+BE3,Région wallonne,GEO,29.0
+BE31,Prov. Brabant wallon,GEO,29.0
+BE310,Arr. Nivelles,GEO,29.0
+BE32,Prov. Hainaut,GEO,29.0
+BE321,Arr. Ath (NUTS 2016),GEO,29.0
+BE322,Arr. Charleroi (NUTS 2016),GEO,29.0
+BE323,Arr. Mons,GEO,29.0
+BE324,Arr. Mouscron (NUTS 2016),GEO,29.0
+BE325,Arr. Soignies (NUTS 2016),GEO,29.0
+BE326,Arr. Thuin (NUTS 2016),GEO,29.0
+BE327,Arr. Tournai (NUTS 2016),GEO,29.0
+BE328,Arr. Tournai-Mouscron,GEO,29.0
+BE329,Arr. La Louvière,GEO,29.0
+BE32A,Arr. Ath,GEO,29.0
+BE32B,Arr. Charleroi,GEO,29.0
+BE32C,Arr. Soignies,GEO,29.0
+BE32D,Arr. Thuin,GEO,29.0
+BE33,Prov. Liège,GEO,29.0
+BE331,Arr. Huy,GEO,29.0
+BE332,Arr. Liège,GEO,29.0
+BE334,Arr. Waremme,GEO,29.0
+BE335_336,Arr. Verviers,GEO,29.0
+BE335,Arr. Verviers — communes francophones,GEO,29.0
+BE336,Bezirk Verviers — Deutschsprachige Gemeinschaft,GEO,29.0
+BE34,Prov. Luxembourg (BE),GEO,29.0
+BE341,Arr. Arlon,GEO,29.0
+BE342,Arr. Bastogne,GEO,29.0
+BE343,Arr. Marche-en-Famenne,GEO,29.0
+BE344,Arr. Neufchâteau,GEO,29.0
+BE345,Arr. Virton,GEO,29.0
+BE35,Prov. Namur,GEO,29.0
+BE351,Arr. Dinant,GEO,29.0
+BE352,Arr. Namur,GEO,29.0
+BE353,Arr. Philippeville,GEO,29.0
+BEZ,Extra-Regio NUTS 1,GEO,29.0
+BEZZ,Extra-Regio NUTS 2,GEO,29.0
+BEZZZ,Extra-Regio NUTS 3,GEO,29.0
+BE_FRA,French Community in Belgium including small German-speaking Community,GEO,29.0
+BE_VLA,Flemish Community in Belgium,GEO,29.0
+BE_CAP,Bruxelles/Brussel,GEO,29.0
+BEX,Not regionalised/Unknown NUTS 1,GEO,29.0
+BEXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+BEXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+BE_NAL,"Belgium, not allocated",GEO,29.0
+BG,Bulgaria,GEO,29.0
+BG3,Severna i Yugoiztochna Bulgaria,GEO,29.0
+BG31,Severozapaden,GEO,29.0
+BG311,Vidin,GEO,29.0
+BG312,Montana,GEO,29.0
+BG313,Vratsa,GEO,29.0
+BG314,Pleven,GEO,29.0
+BG315,Lovech,GEO,29.0
+BG32,Severen tsentralen,GEO,29.0
+BG321,Veliko Tarnovo,GEO,29.0
+BG322,Gabrovo,GEO,29.0
+BG323,Ruse,GEO,29.0
+BG324,Razgrad,GEO,29.0
+BG325,Silistra,GEO,29.0
+BG33,Severoiztochen,GEO,29.0
+BG331,Varna,GEO,29.0
+BG332,Dobrich,GEO,29.0
+BG333,Shumen,GEO,29.0
+BG334,Targovishte,GEO,29.0
+BG34,Yugoiztochen,GEO,29.0
+BG341,Burgas,GEO,29.0
+BG342,Sliven,GEO,29.0
+BG343,Yambol,GEO,29.0
+BG344,Stara Zagora,GEO,29.0
+BG4,Yugozapadna i Yuzhna tsentralna Bulgaria,GEO,29.0
+BG41,Yugozapaden,GEO,29.0
+BG411,Sofia (stolitsa),GEO,29.0
+BG412,Sofia,GEO,29.0
+BG413,Blagoevgrad,GEO,29.0
+BG414,Pernik,GEO,29.0
+BG415,Kyustendil,GEO,29.0
+BG42,Yuzhen tsentralen,GEO,29.0
+BG421,Plovdiv,GEO,29.0
+BG422,Haskovo,GEO,29.0
+BG423,Pazardzhik,GEO,29.0
+BG424,Smolyan,GEO,29.0
+BG425,Kardzhali,GEO,29.0
+BGZ,Extra-Regio NUTS 1,GEO,29.0
+BGZZ,Extra-Regio NUTS 2,GEO,29.0
+BGZZZ,Extra-Regio NUTS 3,GEO,29.0
+BG1,Severna Bulgaria (statistical region 2005),GEO,29.0
+BG11,Severozapaden (statistical region 2005),GEO,29.0
+BG111,Vidin (statistical region 2005),GEO,29.0
+BG112,Montana (statistical region 2005),GEO,29.0
+BG113,Vratsa (statistical region 2005),GEO,29.0
+BG12,Severen tsentralen (statistical region 2005),GEO,29.0
+BG121,Pleven (statistical region 2005),GEO,29.0
+BG122,Lovech (statistical region 2005),GEO,29.0
+BG123,Veliko Tarnovo (statistical region 2005),GEO,29.0
+BG124,Gabrovo (statistical region 2005),GEO,29.0
+BG125,Ruse (statistical region 2005),GEO,29.0
+BG13,Severoiztochen (statistical region 2005),GEO,29.0
+BG131,Varna (statistical region 2005),GEO,29.0
+BG132,Dobrich (statistical region 2005),GEO,29.0
+BG133,Shumen (statistical region 2005),GEO,29.0
+BG134,Targovishte (statistical region 2005),GEO,29.0
+BG135,Razgrad (statistical region 2005),GEO,29.0
+BG136,Silistra (statistical region 2005),GEO,29.0
+BG2,Yuzhna Bulgaria (statistical region 2005),GEO,29.0
+BG21,Yugozapaden (statistical region 2005),GEO,29.0
+BG211,Sofia (stolitsa) (statistical region 2005),GEO,29.0
+BG212,Sofia (statistical region 2005),GEO,29.0
+BG213,Blagoevgrad (statistical region 2005),GEO,29.0
+BG214,Pernik (statistical region 2005),GEO,29.0
+BG215,Kyustendil (statistical region 2005),GEO,29.0
+BG22,Yuzhen tsentralen (statistical region 2005),GEO,29.0
+BG221,Plovdiv (statistical region 2005),GEO,29.0
+BG222,Stara Zagora (statistical region 2005),GEO,29.0
+BG223,Haskovo (statistical region 2005),GEO,29.0
+BG224,Pazardzhik (statistical region 2005),GEO,29.0
+BG225,Smolyan (statistical region 2005),GEO,29.0
+BG226,Kardzhali (statistical region 2005),GEO,29.0
+BG23,Yugoiztochen (statistical region 2005),GEO,29.0
+BG231,Burgas (statistical region 2005),GEO,29.0
+BG232,Sliven (statistical region 2005),GEO,29.0
+BG233,Yambol (statistical region 2005),GEO,29.0
+BG_CAP,Sofia,GEO,29.0
+BGX,Not regionalised/Unknown NUTS 1,GEO,29.0
+BGXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+BGXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+CZ,Czechia,GEO,29.0
+CZ0,Česko,GEO,29.0
+CZ01,Praha,GEO,29.0
+CZ010,Hlavní město Praha,GEO,29.0
+CZ02,Střední Čechy,GEO,29.0
+CZ020,Středočeský kraj,GEO,29.0
+CZ03,Jihozápad,GEO,29.0
+CZ031,Jihočeský kraj,GEO,29.0
+CZ032,Plzeňský kraj,GEO,29.0
+CZ04,Severozápad,GEO,29.0
+CZ041,Karlovarský kraj,GEO,29.0
+CZ042,Ústecký kraj,GEO,29.0
+CZ05,Severovýchod,GEO,29.0
+CZ051,Liberecký kraj,GEO,29.0
+CZ052,Královéhradecký kraj,GEO,29.0
+CZ053,Pardubický kraj,GEO,29.0
+CZ06,Jihovýchod,GEO,29.0
+CZ061,Vysocina (NUTS 2003),GEO,29.0
+CZ062,Jihomoravský (NUTS 2003),GEO,29.0
+CZ063,Kraj Vysočina,GEO,29.0
+CZ064,Jihomoravský kraj,GEO,29.0
+CZ07,Střední Morava,GEO,29.0
+CZ071,Olomoucký kraj,GEO,29.0
+CZ072,Zlínský kraj,GEO,29.0
+CZ08,Moravskoslezsko,GEO,29.0
+CZ080,Moravskoslezský kraj,GEO,29.0
+CZZ,Extra-Regio NUTS 1,GEO,29.0
+CZZZ,Extra-Regio NUTS 2,GEO,29.0
+CZZZZ,Extra-Regio NUTS 3,GEO,29.0
+CZ_CAP,Praha,GEO,29.0
+CZX,Not regionalised/Unknown NUTS 1,GEO,29.0
+CZXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+CZXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+CZ_CEC,Cechy,GEO,29.0
+CZ_MOR,Morava,GEO,29.0
+DK,Denmark,GEO,29.0
+DK0,Danmark,GEO,29.0
+DK01,Hovedstaden,GEO,29.0
+DK011,Byen København,GEO,29.0
+DK012,Københavns omegn,GEO,29.0
+DK013,Nordsjælland,GEO,29.0
+DK014,Bornholm,GEO,29.0
+DK02,Sjælland,GEO,29.0
+DK021,Østsjælland,GEO,29.0
+DK022,Vest- og Sydsjælland,GEO,29.0
+DK03,Syddanmark,GEO,29.0
+DK031,Fyn,GEO,29.0
+DK032,Sydjylland,GEO,29.0
+DK04,Midtjylland,GEO,29.0
+DK041,Vestjylland,GEO,29.0
+DK042,Østjylland,GEO,29.0
+DK05,Nordjylland,GEO,29.0
+DK050,Nordjylland,GEO,29.0
+DKZ,Extra-Regio NUTS 1,GEO,29.0
+DKZZ,Extra-Regio NUTS 2,GEO,29.0
+DKZZZ,Extra-Regio NUTS 3,GEO,29.0
+DK001-004,"København og Frederiksberg Kommuner, Roskilde amt, Københavns amt, Frederiksborg amt (NUTS 1999)",GEO,29.0
+DK001,København og Frederiksberg Kommuner (NUTS 1999),GEO,29.0
+DK002,Københavns amt (NUTS 1999),GEO,29.0
+DK003,Frederiksborg amt (NUTS 1999),GEO,29.0
+DK004,Roskilde amt (NUTS 1999),GEO,29.0
+DK005,Vestsjællands amt (NUTS 1999),GEO,29.0
+DK006,Storstrøms amt (NUTS 1999),GEO,29.0
+DK007,Bornholms amt (NUTS 1999),GEO,29.0
+DK008,Fyns amt (NUTS 1999),GEO,29.0
+DK009,Sønderjyllands amt (NUTS 1999),GEO,29.0
+DK00A,Ribe amt (NUTS 1999),GEO,29.0
+DK00B,Vejle amt (NUTS 1999),GEO,29.0
+DK00C,Ringkøbing amt (NUTS 1999),GEO,29.0
+DK00D,Århus amt (NUTS 1999),GEO,29.0
+DK00E,Viborg amt (NUTS 1999),GEO,29.0
+DK00F,Nordjyllands amt (NUTS 1999),GEO,29.0
+DK_CAP,København,GEO,29.0
+DKX,Not regionalised/Unknown NUTS 1,GEO,29.0
+DKXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+DKXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+DE,Germany,GEO,29.0
+DE_TOT,Germany including former GDR,GEO,29.0
+DEW,Federal Republic of Germany (former territory of the FRG only),GEO,29.0
+EX_DD,German Democratic Republic,GEO,29.0
+DE1,Baden-Württemberg,GEO,29.0
+DE11,Stuttgart,GEO,29.0
+DE111,"Stuttgart, Stadtkreis",GEO,29.0
+DE112,Böblingen,GEO,29.0
+DE113,Esslingen,GEO,29.0
+DE114,Göppingen,GEO,29.0
+DE115,Ludwigsburg,GEO,29.0
+DE116,Rems-Murr-Kreis,GEO,29.0
+DE117,"Heilbronn, Stadtkreis",GEO,29.0
+DE118,"Heilbronn, Landkreis",GEO,29.0
+DE119,Hohenlohekreis,GEO,29.0
+DE11A,Schwäbisch Hall,GEO,29.0
+DE11B,Main-Tauber-Kreis,GEO,29.0
+DE11C,Heidenheim,GEO,29.0
+DE11D,Ostalbkreis,GEO,29.0
+DE12,Karlsruhe,GEO,29.0
+DE121,"Baden-Baden, Stadtkreis",GEO,29.0
+DE122,"Karlsruhe, Stadtkreis",GEO,29.0
+DE123,"Karlsruhe, Landkreis",GEO,29.0
+DE124,Rastatt,GEO,29.0
+DE125,"Heidelberg, Stadtkreis",GEO,29.0
+DE126,"Mannheim, Stadtkreis",GEO,29.0
+DE127,Neckar-Odenwald-Kreis,GEO,29.0
+DE128,Rhein-Neckar-Kreis,GEO,29.0
+DE129,"Pforzheim, Stadtkreis",GEO,29.0
+DE12A,Calw,GEO,29.0
+DE12B,Enzkreis,GEO,29.0
+DE12C,Freudenstadt,GEO,29.0
+DE13,Freiburg,GEO,29.0
+DE131,"Freiburg im Breisgau, Stadtkreis",GEO,29.0
+DE132,Breisgau-Hochschwarzwald,GEO,29.0
+DE133,Emmendingen,GEO,29.0
+DE134,Ortenaukreis,GEO,29.0
+DE135,Rottweil,GEO,29.0
+DE136,Schwarzwald-Baar-Kreis,GEO,29.0
+DE137,Tuttlingen,GEO,29.0
+DE138,Konstanz,GEO,29.0
+DE139,Lörrach,GEO,29.0
+DE13A,Waldshut,GEO,29.0
+DE14,Tübingen,GEO,29.0
+DE141,Reutlingen,GEO,29.0
+DE142,"Tübingen, Landkreis",GEO,29.0
+DE143,Zollernalbkreis,GEO,29.0
+DE144,"Ulm, Stadtkreis",GEO,29.0
+DE145,Alb-Donau-Kreis,GEO,29.0
+DE146,Biberach,GEO,29.0
+DE147,Bodenseekreis,GEO,29.0
+DE148,Ravensburg,GEO,29.0
+DE149,Sigmaringen,GEO,29.0
+DE1_E,Baden-Württemberg East,GEO,29.0
+DE1_N_W,Baden-Württemberg North West,GEO,29.0
+DE1_S_W,Baden-Württemberg South West,GEO,29.0
+DE1BA,Baden,GEO,29.0
+DE1WU,Württemberg,GEO,29.0
+DE2,Bayern,GEO,29.0
+DE21,Oberbayern,GEO,29.0
+DE211,"Ingolstadt, Kreisfreie Stadt",GEO,29.0
+DE212,"München, Kreisfreie Stadt",GEO,29.0
+DE213,"Rosenheim, Kreisfreie Stadt",GEO,29.0
+DE214,Altötting,GEO,29.0
+DE215,Berchtesgadener Land,GEO,29.0
+DE216,Bad Tölz-Wolfratshausen,GEO,29.0
+DE217,Dachau,GEO,29.0
+DE218,Ebersberg,GEO,29.0
+DE219,Eichstätt,GEO,29.0
+DE21A,Erding,GEO,29.0
+DE21B,Freising,GEO,29.0
+DE21C,Fürstenfeldbruck,GEO,29.0
+DE21D,Garmisch-Partenkirchen,GEO,29.0
+DE21E,Landsberg am Lech,GEO,29.0
+DE21F,Miesbach,GEO,29.0
+DE21G,Mühldorf a. Inn,GEO,29.0
+DE21H,"München, Landkreis",GEO,29.0
+DE21I,Neuburg-Schrobenhausen,GEO,29.0
+DE21J,Pfaffenhofen a. d. Ilm,GEO,29.0
+DE21K,"Rosenheim, Landkreis",GEO,29.0
+DE21L,Starnberg,GEO,29.0
+DE21M,Traunstein,GEO,29.0
+DE21N,Weilheim-Schongau,GEO,29.0
+DE22,Niederbayern,GEO,29.0
+DE221,"Landshut, Kreisfreie Stadt",GEO,29.0
+DE222,"Passau, Kreisfreie Stadt",GEO,29.0
+DE223,"Straubing, Kreisfreie Stadt",GEO,29.0
+DE224,Deggendorf,GEO,29.0
+DE225,Freyung-Grafenau,GEO,29.0
+DE226,Kelheim,GEO,29.0
+DE227,"Landshut, Landkreis",GEO,29.0
+DE228,"Passau, Landkreis",GEO,29.0
+DE229,Regen,GEO,29.0
+DE22A,Rottal-Inn,GEO,29.0
+DE22B,Straubing-Bogen,GEO,29.0
+DE22C,Dingolfing-Landau,GEO,29.0
+DE23,Oberpfalz,GEO,29.0
+DE231,"Amberg, Kreisfreie Stadt",GEO,29.0
+DE232,"Regensburg, Kreisfreie Stadt",GEO,29.0
+DE233,"Weiden i. d. Opf, Kreisfreie Stadt",GEO,29.0
+DE234,Amberg-Sulzbach,GEO,29.0
+DE235,Cham,GEO,29.0
+DE236,Neumarkt i. d. OPf.,GEO,29.0
+DE237,Neustadt a. d. Waldnaab,GEO,29.0
+DE238,"Regensburg, Landkreis",GEO,29.0
+DE239,Schwandorf,GEO,29.0
+DE23A,Tirschenreuth,GEO,29.0
+DE2FRA,Franken,GEO,29.0
+DE24,Oberfranken,GEO,29.0
+DE241,"Bamberg, Kreisfreie Stadt",GEO,29.0
+DE242,"Bayreuth, Kreisfreie Stadt",GEO,29.0
+DE243,"Coburg, Kreisfreie Stadt",GEO,29.0
+DE244,"Hof, Kreisfreie Stadt",GEO,29.0
+DE245,"Bamberg, Landkreis",GEO,29.0
+DE246,"Bayreuth, Landkreis",GEO,29.0
+DE247,"Coburg, Landkreis",GEO,29.0
+DE248,Forchheim,GEO,29.0
+DE249,"Hof, Landkreis",GEO,29.0
+DE24A,Kronach,GEO,29.0
+DE24B,Kulmbach,GEO,29.0
+DE24C,Lichtenfels,GEO,29.0
+DE24D,Wunsiedel i. Fichtelgebirge,GEO,29.0
+DE25,Mittelfranken,GEO,29.0
+DE251,"Ansbach, Kreisfreie Stadt",GEO,29.0
+DE252,"Erlangen, Kreisfreie Stadt",GEO,29.0
+DE253,"Fürth, Kreisfreie Stadt",GEO,29.0
+DE254,"Nürnberg, Kreisfreie Stadt",GEO,29.0
+DE255,"Schwabach, Kreisfreie Stadt",GEO,29.0
+DE256,"Ansbach, Landkreis",GEO,29.0
+DE257,Erlangen-Höchstadt,GEO,29.0
+DE258,"Fürth, Landkreis",GEO,29.0
+DE259,Nürnberger Land,GEO,29.0
+DE25A,Neustadt a. d. Aisch-Bad Windsheim,GEO,29.0
+DE25B,Roth,GEO,29.0
+DE25C,Weißenburg-Gunzenhausen,GEO,29.0
+DE26,Unterfranken,GEO,29.0
+DE261,"Aschaffenburg, Kreisfreie Stadt",GEO,29.0
+DE262,"Schweinfurt, Kreisfreie Stadt",GEO,29.0
+DE263,"Würzburg, Kreisfreie Stadt",GEO,29.0
+DE264,"Aschaffenburg, Landkreis",GEO,29.0
+DE265,Bad Kissingen,GEO,29.0
+DE266,Rhön-Grabfeld,GEO,29.0
+DE267,Haßberge,GEO,29.0
+DE268,Kitzingen,GEO,29.0
+DE269,Miltenberg,GEO,29.0
+DE26A,Main-Spessart,GEO,29.0
+DE26B,"Schweinfurt, Landkreis",GEO,29.0
+DE26C,"Würzburg, Landkreis",GEO,29.0
+DE27,Schwaben,GEO,29.0
+DE271,"Augsburg, Kreisfreie Stadt",GEO,29.0
+DE272,"Kaufbeuren, Kreisfreie Stadt",GEO,29.0
+DE273,"Kempten (Allgäu), Kreisfreie Stadt",GEO,29.0
+DE274,"Memmingen, Kreisfreie Stadt",GEO,29.0
+DE275,Aichach-Friedberg,GEO,29.0
+DE276,"Augsburg, Landkreis",GEO,29.0
+DE277,Dillingen a.d. Donau,GEO,29.0
+DE278,Günzburg,GEO,29.0
+DE279,Neu-Ulm,GEO,29.0
+DE27A,Lindau (Bodensee),GEO,29.0
+DE27B,Ostallgäu,GEO,29.0
+DE27C,Unterallgäu,GEO,29.0
+DE27D,Donau-Ries,GEO,29.0
+DE27E,Oberallgäu,GEO,29.0
+DE2_E,Bayern - East,GEO,29.0
+DE2_N,Bayern - North,GEO,29.0
+DE2_S,Bayern - South,GEO,29.0
+DE3_5_6,"Berlin, Bremen, Hamburg",GEO,29.0
+DE3,Berlin,GEO,29.0
+DE30,Berlin,GEO,29.0
+DE300,Berlin,GEO,29.0
+DE301,"Berlin-West, Stadt (NUTS 1999)",GEO,29.0
+DE302,"Berlin-Ost, Stadt (NUTS 1999)",GEO,29.0
+DE4,Brandenburg,GEO,29.0
+DE40,Brandenburg,GEO,29.0
+DE401,"Brandenburg an der Havel, Kreisfreie Stadt",GEO,29.0
+DE402,"Cottbus, Kreisfreie Stadt",GEO,29.0
+DE403,"Frankfurt (Oder), Kreisfreie Stadt",GEO,29.0
+DE404,"Potsdam, Kreisfreie Stadt",GEO,29.0
+DE405,Barnim,GEO,29.0
+DE406,Dahme-Spreewald,GEO,29.0
+DE407,Elbe-Elster,GEO,29.0
+DE408,Havelland,GEO,29.0
+DE409,Märkisch-Oderland,GEO,29.0
+DE40A,Oberhavel,GEO,29.0
+DE40B,Oberspreewald-Lausitz,GEO,29.0
+DE40C,Oder-Spree,GEO,29.0
+DE40D,Ostprignitz-Ruppin,GEO,29.0
+DE40E,Potsdam-Mittelmark,GEO,29.0
+DE40F,Prignitz,GEO,29.0
+DE40G,Spree-Neiße,GEO,29.0
+DE40H,Teltow-Fläming,GEO,29.0
+DE40I,Uckermark,GEO,29.0
+DE41,Brandenburg - Nordost (NUTS 2006),GEO,29.0
+DE411,"Frankfurt (Oder), Kreisfreie Stadt (NUTS 2006)",GEO,29.0
+DE412,Barnim (NUTS 2006),GEO,29.0
+DE413,Märkisch-Oderland (NUTS 2006),GEO,29.0
+DE414,Oberhavel (NUTS 2006),GEO,29.0
+DE415,Oder-Spree (NUTS 2006),GEO,29.0
+DE416,Ostprignitz-Ruppin (NUTS 2006),GEO,29.0
+DE417,Prignitz (NUTS 2006),GEO,29.0
+DE418,Uckermark (NUTS 2006),GEO,29.0
+DE42,Brandenburg - Südwest (NUTS 2006),GEO,29.0
+DE421,"Brandenburg an der Havel, Kreisfreie Stadt (NUTS 2006)",GEO,29.0
+DE422,"Cottbus, Kreisfreie Stadt (NUTS 2006)",GEO,29.0
+DE423,"Potsdam, Kreisfreie Stadt (NUTS 2006)",GEO,29.0
+DE424,Dahme-Spreewald (NUTS 2006),GEO,29.0
+DE425,Elbe-Elster (NUTS 2006),GEO,29.0
+DE426,Havelland (NUTS 2006),GEO,29.0
+DE427,Oberspreewald-Lausitz (NUTS 2006),GEO,29.0
+DE428,Potsdam-Mittelmark (NUTS 2006),GEO,29.0
+DE429,Spree-Neiße (NUTS 2006),GEO,29.0
+DE42A,Teltow-Fläming (NUTS 2006),GEO,29.0
+DE5,Bremen,GEO,29.0
+DE50,Bremen,GEO,29.0
+DE501,"Bremen, Kreisfreie Stadt",GEO,29.0
+DE502,"Bremerhaven, Kreisfreie Stadt",GEO,29.0
+DE6,Hamburg,GEO,29.0
+DE60,Hamburg,GEO,29.0
+DE600,Hamburg,GEO,29.0
+DE7,Hessen,GEO,29.0
+DE71,Darmstadt,GEO,29.0
+DE711,"Darmstadt, Kreisfreie Stadt",GEO,29.0
+DE712,"Frankfurt am Main, Kreisfreie Stadt",GEO,29.0
+DE713,"Offenbach am Main, Kreisfreie Stadt",GEO,29.0
+DE714,"Wiesbaden, Kreisfreie Stadt",GEO,29.0
+DE715,Bergstraße,GEO,29.0
+DE716,Darmstadt-Dieburg,GEO,29.0
+DE717,Groß-Gerau,GEO,29.0
+DE718,Hochtaunuskreis,GEO,29.0
+DE719,Main-Kinzig-Kreis,GEO,29.0
+DE71A,Main-Taunus-Kreis,GEO,29.0
+DE71B,Odenwaldkreis,GEO,29.0
+DE71C,"Offenbach, Landkreis",GEO,29.0
+DE71D,Rheingau-Taunus-Kreis,GEO,29.0
+DE71E,Wetteraukreis,GEO,29.0
+DE72,Gießen,GEO,29.0
+DE721,"Gießen, Landkreis",GEO,29.0
+DE722,Lahn-Dill-Kreis,GEO,29.0
+DE723,Limburg-Weilburg,GEO,29.0
+DE724,Marburg-Biedenkopf,GEO,29.0
+DE725,Vogelsbergkreis,GEO,29.0
+DE73,Kassel,GEO,29.0
+DE731,"Kassel, Kreisfreie Stadt",GEO,29.0
+DE732,Fulda,GEO,29.0
+DE733,Hersfeld-Rotenburg,GEO,29.0
+DE734,"Kassel, Landkreis",GEO,29.0
+DE735,Schwalm-Eder-Kreis,GEO,29.0
+DE736,Waldeck-Frankenberg,GEO,29.0
+DE737,Werra-Meißner-Kreis,GEO,29.0
+DE7_N,Hessen - North,GEO,29.0
+DE7_S,Hessen - South,GEO,29.0
+DE7HBG,Hessische Bergstraße,GEO,29.0
+DE7RHE,Rheingau,GEO,29.0
+DE8,Mecklenburg-Vorpommern,GEO,29.0
+DE80,Mecklenburg-Vorpommern,GEO,29.0
+DE801,"Greifswald, Kreisfreie Stadt (NUTS 2010)",GEO,29.0
+DE802,"Neubrandenburg, Kreisfreie Stadt (NUTS 2010)",GEO,29.0
+DE803,"Rostock, Kreisfreie Stadt",GEO,29.0
+DE804,"Schwerin, Kreisfreie Stadt",GEO,29.0
+DE805,"Stralsund, Kreisfreie Stadt (NUTS 2010)",GEO,29.0
+DE806,"Wismar, Kreisfreie Stadt (NUTS 2010)",GEO,29.0
+DE807,Bad Doberan (NUTS 2010),GEO,29.0
+DE808,Demmin (NUTS 2010),GEO,29.0
+DE809,Güstrow (NUTS 2010),GEO,29.0
+DE80A,Ludwigslust (NUTS 2010),GEO,29.0
+DE80B,Mecklenburg-Strelitz (NUTS 2010),GEO,29.0
+DE80C,Müritz (NUTS 2010),GEO,29.0
+DE80D,Nordvorpommern (NUTS 2010),GEO,29.0
+DE80E,Nordwestmecklenburg (NUTS 2010),GEO,29.0
+DE80F,Ostvorpommern (NUTS 2010),GEO,29.0
+DE80G,Parchim (NUTS 2010),GEO,29.0
+DE80H,Rügen (NUTS 2010),GEO,29.0
+DE80I,Uecker-Randow (NUTS 2010),GEO,29.0
+DE80J,Mecklenburgische Seenplatte,GEO,29.0
+DE80K,Landkreis Rostock,GEO,29.0
+DE80L,Vorpommern-Rügen,GEO,29.0
+DE80M,Nordwestmecklenburg,GEO,29.0
+DE80N,Vorpommern-Greifswald,GEO,29.0
+DE80O,Ludwigslust-Parchim,GEO,29.0
+DE9,Niedersachsen,GEO,29.0
+DE91,Braunschweig,GEO,29.0
+DE911,"Braunschweig, Kreisfreie Stadt",GEO,29.0
+DE912,"Salzgitter, Kreisfreie Stadt",GEO,29.0
+DE913,"Wolfsburg, Kreisfreie Stadt",GEO,29.0
+DE914,Gifhorn,GEO,29.0
+DE915,Göttingen (NUTS 2013),GEO,29.0
+DE916,Goslar,GEO,29.0
+DE917,Helmstedt,GEO,29.0
+DE918,Northeim,GEO,29.0
+DE919,Osterode am Harz (NUTS 2013),GEO,29.0
+DE91A,Peine,GEO,29.0
+DE91B,Wolfenbüttel,GEO,29.0
+DE91C,Göttingen,GEO,29.0
+DE92,Hannover,GEO,29.0
+DE921,"Hannover, Kreisfreie Stadt (NUTS 1999)",GEO,29.0
+DE922,Diepholz,GEO,29.0
+DE923,Hameln-Pyrmont,GEO,29.0
+DE924,"Hannover, Landkreis (NUTS 1999)",GEO,29.0
+DE925,Hildesheim,GEO,29.0
+DE926,Holzminden,GEO,29.0
+DE927,Nienburg (Weser),GEO,29.0
+DE928,Schaumburg,GEO,29.0
+DE929,Region Hannover,GEO,29.0
+DE93,Lüneburg,GEO,29.0
+DE931,Celle,GEO,29.0
+DE932,Cuxhaven,GEO,29.0
+DE933,Harburg,GEO,29.0
+DE934,Lüchow-Dannenberg,GEO,29.0
+DE935,"Lüneburg, Landkreis",GEO,29.0
+DE936,Osterholz,GEO,29.0
+DE937,Rotenburg (Wümme),GEO,29.0
+DE938,Heidekreis,GEO,29.0
+DE939,Stade,GEO,29.0
+DE93A,Uelzen,GEO,29.0
+DE93B,Verden,GEO,29.0
+DE94,Weser-Ems,GEO,29.0
+DE941,"Delmenhorst, Kreisfreie Stadt",GEO,29.0
+DE942,"Emden, Kreisfreie Stadt",GEO,29.0
+DE943,"Oldenburg (Oldenburg), Kreisfreie Stadt",GEO,29.0
+DE944,"Osnabrück, Kreisfreie Stadt",GEO,29.0
+DE945,"Wilhelmshaven, Kreisfreie Stadt",GEO,29.0
+DE946,Ammerland,GEO,29.0
+DE947,Aurich,GEO,29.0
+DE948,Cloppenburg,GEO,29.0
+DE949,Emsland,GEO,29.0
+DE94A,Friesland (DE),GEO,29.0
+DE94B,Grafschaft Bentheim,GEO,29.0
+DE94C,Leer,GEO,29.0
+DE94D,"Oldenburg, Landkreis",GEO,29.0
+DE94E,"Osnabrück, Landkreis",GEO,29.0
+DE94F,Vechta,GEO,29.0
+DE94G,Wesermarsch,GEO,29.0
+DE94H,Wittmund,GEO,29.0
+DE9_N,Niedersachsen - North,GEO,29.0
+DE9_S_E,Niedersachsen - South East,GEO,29.0
+DE9_W,Niedersachsen - West,GEO,29.0
+DEA-C,"Nordrhein-Westfalen, Rheinland-Pfalz and Saarland",GEO,29.0
+DEA,Nordrhein-Westfalen,GEO,29.0
+DEA1,Düsseldorf,GEO,29.0
+DEA11,"Düsseldorf, Kreisfreie Stadt",GEO,29.0
+DEA12,"Duisburg, Kreisfreie Stadt",GEO,29.0
+DEA13,"Essen, Kreisfreie Stadt",GEO,29.0
+DEA14,"Krefeld, Kreisfreie Stadt",GEO,29.0
+DEA15,"Mönchengladbach, Kreisfreie Stadt",GEO,29.0
+DEA16,"Mülheim an der Ruhr, Kreisfreie Stadt",GEO,29.0
+DEA17,"Oberhausen, Kreisfreie Stadt",GEO,29.0
+DEA18,"Remscheid, Kreisfreie Stadt",GEO,29.0
+DEA19,"Solingen, Kreisfreie Stadt",GEO,29.0
+DEA1A,"Wuppertal, Kreisfreie Stadt",GEO,29.0
+DEA1B,Kleve,GEO,29.0
+DEA1C,Mettmann,GEO,29.0
+DEA1D,Rhein-Kreis Neuss,GEO,29.0
+DEA1E,Viersen,GEO,29.0
+DEA1F,Wesel,GEO,29.0
+DEA2,Köln,GEO,29.0
+DEA21,"Aachen, Kreisfreie Stadt (NUTS 2006)",GEO,29.0
+DEA22,"Bonn, Kreisfreie Stadt",GEO,29.0
+DEA23,"Köln, Kreisfreie Stadt",GEO,29.0
+DEA24,"Leverkusen, Kreisfreie Stadt",GEO,29.0
+DEA25,"Aachen, Kreis (NUTS 2006)",GEO,29.0
+DEA26,Düren,GEO,29.0
+DEA27,Rhein-Erft-Kreis,GEO,29.0
+DEA28,Euskirchen,GEO,29.0
+DEA29,Heinsberg,GEO,29.0
+DEA2A,Oberbergischer Kreis,GEO,29.0
+DEA2B,Rheinisch-Bergischer Kreis,GEO,29.0
+DEA2C,Rhein-Sieg-Kreis,GEO,29.0
+DEA2D,Städteregion Aachen,GEO,29.0
+DEA3,Münster,GEO,29.0
+DEA31,"Bottrop, Kreisfreie Stadt",GEO,29.0
+DEA32,"Gelsenkirchen, Kreisfreie Stadt",GEO,29.0
+DEA33,"Münster, Kreisfreie Stadt",GEO,29.0
+DEA34,Borken,GEO,29.0
+DEA35,Coesfeld,GEO,29.0
+DEA36,Recklinghausen,GEO,29.0
+DEA37,Steinfurt,GEO,29.0
+DEA38,Warendorf,GEO,29.0
+DEA4,Detmold,GEO,29.0
+DEA41,"Bielefeld, Kreisfreie Stadt",GEO,29.0
+DEA42,Gütersloh,GEO,29.0
+DEA43,Herford,GEO,29.0
+DEA44,Höxter,GEO,29.0
+DEA45,Lippe,GEO,29.0
+DEA46,Minden-Lübbecke,GEO,29.0
+DEA47,Paderborn,GEO,29.0
+DEA5,Arnsberg,GEO,29.0
+DEA51,"Bochum, Kreisfreie Stadt",GEO,29.0
+DEA52,"Dortmund, Kreisfreie Stadt",GEO,29.0
+DEA53,"Hagen, Kreisfreie Stadt",GEO,29.0
+DEA54,"Hamm, Kreisfreie Stadt",GEO,29.0
+DEA55,"Herne, Kreisfreie Stadt",GEO,29.0
+DEA56,Ennepe-Ruhr-Kreis,GEO,29.0
+DEA57,Hochsauerlandkreis,GEO,29.0
+DEA58,Märkischer Kreis,GEO,29.0
+DEA59,Olpe,GEO,29.0
+DEA5A,Siegen-Wittgenstein,GEO,29.0
+DEA5B,Soest,GEO,29.0
+DEA5C,Unna,GEO,29.0
+DEA_E,Nordrhein-Westfalen - East,GEO,29.0
+DEA_N,Nordrhein-Westfalen - North,GEO,29.0
+DEA_S_W,Nordrhein-Westfalen - South West,GEO,29.0
+DEA_RUHR,Ruhrgebiet,GEO,29.0
+DEB,Rheinland-Pfalz,GEO,29.0
+DEB1,Koblenz,GEO,29.0
+DEB11,"Koblenz, Kreisfreie Stadt",GEO,29.0
+DEB12,Ahrweiler,GEO,29.0
+DEB13,Altenkirchen (Westerwald),GEO,29.0
+DEB14,Bad Kreuznach,GEO,29.0
+DEB15,Birkenfeld,GEO,29.0
+DEB16,Cochem-Zell (NUTS 2013),GEO,29.0
+DEB17,Mayen-Koblenz,GEO,29.0
+DEB18,Neuwied,GEO,29.0
+DEB19,Rhein-Hunsrück-Kreis (NUTS 2013),GEO,29.0
+DEB1A,Rhein-Lahn-Kreis,GEO,29.0
+DEB1B,Westerwaldkreis,GEO,29.0
+DEB1C,Cochem-Zell,GEO,29.0
+DEB1D,Rhein-Hunsrück-Kreis,GEO,29.0
+DEB2,Trier,GEO,29.0
+DEB21,"Trier, Kreisfreie Stadt",GEO,29.0
+DEB22,Bernkastel-Wittlich,GEO,29.0
+DEB23,Eifelkreis Bitburg-Prüm,GEO,29.0
+DEB24,Vulkaneifel,GEO,29.0
+DEB25,Trier-Saarburg,GEO,29.0
+DEB3,Rheinhessen-Pfalz,GEO,29.0
+DEB31,"Frankenthal (Pfalz), Kreisfreie Stadt",GEO,29.0
+DEB32,"Kaiserslautern, Kreisfreie Stadt",GEO,29.0
+DEB33,"Landau in der Pfalz, Kreisfreie Stadt",GEO,29.0
+DEB34,"Ludwigshafen am Rhein, Kreisfreie Stadt",GEO,29.0
+DEB35,"Mainz, Kreisfreie Stadt",GEO,29.0
+DEB36,"Neustadt an der Weinstraße, Kreisfreie Stadt",GEO,29.0
+DEB37,"Pirmasens, Kreisfreie Stadt",GEO,29.0
+DEB38,"Speyer, Kreisfreie Stadt",GEO,29.0
+DEB39,"Worms, Kreisfreie Stadt",GEO,29.0
+DEB3A,"Zweibrücken, Kreisfreie Stadt",GEO,29.0
+DEB3B,Alzey-Worms,GEO,29.0
+DEB3C,Bad Dürkheim,GEO,29.0
+DEB3D,Donnersbergkreis,GEO,29.0
+DEB3E,Germersheim,GEO,29.0
+DEB3F,"Kaiserslautern, Landkreis",GEO,29.0
+DEB3G,Kusel,GEO,29.0
+DEB3H,Südliche Weinstraße,GEO,29.0
+DEB3I,Rhein-Pfalz-Kreis,GEO,29.0
+DEB3J,Mainz-Bingen,GEO,29.0
+DEB3K,Südwestpfalz,GEO,29.0
+DEB_N,Rheinland-Pfalz - North,GEO,29.0
+DEB_S,Rheinland-Pfalz - South,GEO,29.0
+DEB_AHR,Ahr,GEO,29.0
+DEB_MTR,Mittelrhein,GEO,29.0
+DEB_MSR,Mosel-Saar-Ruwer,GEO,29.0
+DEB_NAH,Nahe,GEO,29.0
+DEB_RHE,Rheinhessen,GEO,29.0
+DEB_RPF,Rhein-Pfalz,GEO,29.0
+DEC,Saarland,GEO,29.0
+DEC0,Saarland,GEO,29.0
+DEC01,Regionalverband Saarbrücken,GEO,29.0
+DEC02,Merzig-Wadern,GEO,29.0
+DEC03,Neunkirchen,GEO,29.0
+DEC04,Saarlouis,GEO,29.0
+DEC05,Saarpfalz-Kreis,GEO,29.0
+DEC06,St. Wendel,GEO,29.0
+DED,Sachsen,GEO,29.0
+DED1,Chemnitz (NUTS 2006),GEO,29.0
+DED11,"Chemnitz, Kreisfreie Stadt (NUTS 2006)",GEO,29.0
+DED12,"Plauen, Kreisfreie Stadt (NUTS 2006)",GEO,29.0
+DED13,"Zwickau, Kreisfreie Stadt (NUTS 2006)",GEO,29.0
+DED14,Annaberg (NUTS 2006),GEO,29.0
+DED15,Chemnitzer Land (NUTS 2006),GEO,29.0
+DED16,Freiberg (NUTS 2006),GEO,29.0
+DED17,Vogtlandkreis (NUTS 2006),GEO,29.0
+DED18,Mittlerer Erzgebirgskreis (NUTS 2006),GEO,29.0
+DED19,Mittweida (NUTS 2006),GEO,29.0
+DED1A,Stollberg (NUTS 2006),GEO,29.0
+DED1B,Aue-Schwarzenberg (NUTS 2006),GEO,29.0
+DED1C,Zwickauer Land (NUTS 2006),GEO,29.0
+DED2,Dresden,GEO,29.0
+DED21,"Dresden, Kreisfreie Stadt",GEO,29.0
+DED22,"Görlitz, Kreisfreie Stadt (NUTS 2006)",GEO,29.0
+DED23,"Hoyerswerda, Kreisfreie Stadt (NUTS 2006)",GEO,29.0
+DED24,Bautzen (NUTS 2006),GEO,29.0
+DED25,Meißen (NUTS 2006),GEO,29.0
+DED26,Niederschlesischer Oberlausitzkreis (NUTS 2006),GEO,29.0
+DED27,Riesa-Großenhain (NUTS 2006),GEO,29.0
+DED28,Löbau-Zittau (NUTS 2006),GEO,29.0
+DED29,Sächsische Schweiz (NUTS 2006),GEO,29.0
+DED2A,Weißeritzkreis (NUTS 2006),GEO,29.0
+DED2B,Kamenz (NUTS 2006),GEO,29.0
+DED2C,Bautzen,GEO,29.0
+DED2D,Görlitz,GEO,29.0
+DED2E,Meißen,GEO,29.0
+DED2F,Sächsische Schweiz-Osterzgebirge,GEO,29.0
+DED3,Leipzig (NUTS 2006),GEO,29.0
+DED31,"Leipzig, Kreisfreie Stadt (NUTS 2006)",GEO,29.0
+DED32,Delitzsch (NUTS 2006),GEO,29.0
+DED33,Döbeln (NUTS 2006),GEO,29.0
+DED34,Leipziger Land (NUTS 2006),GEO,29.0
+DED35,Muldentalkreis (NUTS 2006),GEO,29.0
+DED36,Torgau-Oschatz (NUTS 2006),GEO,29.0
+DED4,Chemnitz,GEO,29.0
+DED41,"Chemnitz, Kreisfreie Stadt",GEO,29.0
+DED42,Erzgebirgskreis,GEO,29.0
+DED43,Mittelsachsen,GEO,29.0
+DED44,Vogtlandkreis,GEO,29.0
+DED45,Zwickau,GEO,29.0
+DED5,Leipzig,GEO,29.0
+DED51,"Leipzig, Kreisfreie Stadt",GEO,29.0
+DED52,Leipzig,GEO,29.0
+DED53,Nordsachsen,GEO,29.0
+DEE,Sachsen-Anhalt,GEO,29.0
+DEE0,Sachsen-Anhalt,GEO,29.0
+DEE01,"Dessau-Roßlau, Kreisfreie Stadt",GEO,29.0
+DEE02,"Halle (Saale), Kreisfreie Stadt",GEO,29.0
+DEE03,"Magdeburg, Kreisfreie Stadt",GEO,29.0
+DEE04,Altmarkkreis Salzwedel,GEO,29.0
+DEE05,Anhalt-Bitterfeld,GEO,29.0
+DEE06,Jerichower Land,GEO,29.0
+DEE07,Börde,GEO,29.0
+DEE08,Burgenlandkreis,GEO,29.0
+DEE09,Harz,GEO,29.0
+DEE0A,Mansfeld-Südharz,GEO,29.0
+DEE0B,Saalekreis,GEO,29.0
+DEE0C,Salzlandkreis,GEO,29.0
+DEE0D,Stendal,GEO,29.0
+DEE0E,Wittenberg,GEO,29.0
+DEE1,Dessau (NUTS 1999),GEO,29.0
+DEE11,"Dessau, Kreisfreie Stadt (NUTS 2003)",GEO,29.0
+DEE12,Anhalt-Zerbst (NUTS 2003),GEO,29.0
+DEE13,Bernburg (NUTS 2003),GEO,29.0
+DEE14,Bitterfeld (NUTS 2003),GEO,29.0
+DEE15,Köthen (NUTS 2003),GEO,29.0
+DEE16,Wittenberg (NUTS 2003),GEO,29.0
+DEE2,Halle (NUTS 2003),GEO,29.0
+DEE22,Burgenlandkreis (NUTS 2003),GEO,29.0
+DEE23,Mansfelder Land (NUTS 2003),GEO,29.0
+DEE24,Merseburg-Querfurt (NUTS 2003),GEO,29.0
+DEE25,Saalkreis (NUTS 2003),GEO,29.0
+DEE26,Sangerhausen (NUTS 2003),GEO,29.0
+DEE27,Weißenfels (NUTS 2003),GEO,29.0
+DEE3,Magdeburg (NUTS 2003),GEO,29.0
+DEE32,Aschersleben-Staßfurt (NUTS 2003),GEO,29.0
+DEE33,Bördekreis (NUTS 2003),GEO,29.0
+DEE34,Halberstadt (NUTS 2003),GEO,29.0
+DEE35,Jerichower Land (NUTS 2003),GEO,29.0
+DEE36,Ohrekreis (NUTS 2003),GEO,29.0
+DEE37,Stendal (NUTS 2003),GEO,29.0
+DEE38,Quedlinburg (NUTS 2003),GEO,29.0
+DEE39,Schönebeck (NUTS 2003),GEO,29.0
+DEE3A,Wernigerode (NUTS 2003),GEO,29.0
+DEE_SAU,Saale-Unstrut,GEO,29.0
+DEF,Schleswig-Holstein,GEO,29.0
+DEF0,Schleswig-Holstein,GEO,29.0
+DEF01,"Flensburg, Kreisfreie Stadt",GEO,29.0
+DEF02,"Kiel, Kreisfreie Stadt",GEO,29.0
+DEF03,"Lübeck, Kreisfreie Stadt",GEO,29.0
+DEF04,"Neumünster, Kreisfreie Stadt",GEO,29.0
+DEF05,Dithmarschen,GEO,29.0
+DEF06,Herzogtum Lauenburg,GEO,29.0
+DEF07,Nordfriesland,GEO,29.0
+DEF08,Ostholstein,GEO,29.0
+DEF09,Pinneberg,GEO,29.0
+DEF0A,Plön,GEO,29.0
+DEF0B,Rendsburg-Eckernförde,GEO,29.0
+DEF0C,Schleswig-Flensburg,GEO,29.0
+DEF0D,Segeberg,GEO,29.0
+DEF0E,Steinburg,GEO,29.0
+DEF0F,Stormarn,GEO,29.0
+DEG,Thüringen,GEO,29.0
+DEG0,Thüringen,GEO,29.0
+DEG01,"Erfurt, Kreisfreie Stadt",GEO,29.0
+DEG02,"Gera, Kreisfreie Stadt",GEO,29.0
+DEG03,"Jena, Kreisfreie Stadt",GEO,29.0
+DEG04,"Suhl, Kreisfreie Stadt (NUTS 2021)",GEO,29.0
+DEG05,"Weimar, Kreisfreie Stadt",GEO,29.0
+DEG06,Eichsfeld,GEO,29.0
+DEG07,Nordhausen,GEO,29.0
+DEG09,Unstrut-Hainich-Kreis,GEO,29.0
+DEG0A,Kyffhäuserkreis,GEO,29.0
+DEG0B,Schmalkalden-Meiningen (NUTS 2021),GEO,29.0
+DEG0C,Gotha,GEO,29.0
+DEG0D,Sömmerda,GEO,29.0
+DEG0E,Hildburghausen,GEO,29.0
+DEG0F,Ilm-Kreis (NUTS 2021),GEO,29.0
+DEG0G,Weimarer Land,GEO,29.0
+DEG0H,Sonneberg (NUTS 2021),GEO,29.0
+DEG0I,Saalfeld-Rudolstadt (NUTS 2021),GEO,29.0
+DEG0J,Saale-Holzland-Kreis,GEO,29.0
+DEG0K,Saale-Orla-Kreis,GEO,29.0
+DEG0L,Greiz,GEO,29.0
+DEG0M,Altenburger Land,GEO,29.0
+DEG0N,"Eisenach, Kreisfreie Stadt (NUTS 2021)",GEO,29.0
+DEG0P,Wartburgkreis (NUTS 2021),GEO,29.0
+DEG0Q,Schmalkalden-Meiningen,GEO,29.0
+DEG0R,Wartburgkreis,GEO,29.0
+DEG0S,"Suhl, Kreisfreie Stadt",GEO,29.0
+DEG0T,Ilm-Kreis,GEO,29.0
+DEG0U,Saalfeld-Rudolstadt,GEO,29.0
+DEG0V,Sonneberg,GEO,29.0
+DEZ,Extra-Regio NUTS 1,GEO,29.0
+DEZZ,Extra-Regio NUTS 2,GEO,29.0
+DEZZZ,Extra-Regio NUTS 3,GEO,29.0
+DE_CAP,Berlin,GEO,29.0
+DE_DEL1,Karlsruhe,GEO,29.0
+DE_DEL2,München,GEO,29.0
+DE_DEL3,Bonn,GEO,29.0
+DEX,Not regionalised/Unknown NUTS 1,GEO,29.0
+DEXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+DEXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+EE,Estonia,GEO,29.0
+EE0,Eesti,GEO,29.0
+EE00,Eesti,GEO,29.0
+EE001,Põhja-Eesti,GEO,29.0
+EE004,Lääne-Eesti,GEO,29.0
+EE006,Kesk-Eesti (NUTS 2016),GEO,29.0
+EE007,Kirde-Eesti (NUTS 2016),GEO,29.0
+EE008,Lõuna-Eesti,GEO,29.0
+EE009,Kesk-Eesti,GEO,29.0
+EE00A,Kirde-Eesti,GEO,29.0
+EEZ,Extra-Regio NUTS 1,GEO,29.0
+EEZZ,Extra-Regio NUTS 2,GEO,29.0
+EEZZZ,Extra-Regio NUTS 3,GEO,29.0
+EE_CAP,Tallinn,GEO,29.0
+EEX,Not regionalised/Unknown NUTS 1,GEO,29.0
+EEXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+EEXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+IE,Ireland,GEO,29.0
+IE0,Ireland,GEO,29.0
+IE04,Northern and Western,GEO,29.0
+IE041,Border,GEO,29.0
+IE042,West,GEO,29.0
+IE05,Southern,GEO,29.0
+IE051,Mid-West,GEO,29.0
+IE052,South-East,GEO,29.0
+IE053,South-West,GEO,29.0
+IE06,Eastern and Midland,GEO,29.0
+IE061,Dublin,GEO,29.0
+IE062,Mid-East,GEO,29.0
+IE063,Midland,GEO,29.0
+IE01,"Border, Midland and Western (NUTS 2013)",GEO,29.0
+IE011,Border (NUTS 2013),GEO,29.0
+IE01101,Cavan,GEO,29.0
+IE01102,Donegal,GEO,29.0
+IE01103,Leitrim,GEO,29.0
+IE01104,Louth,GEO,29.0
+IE01105,Monaghan,GEO,29.0
+IE01106,Sligo,GEO,29.0
+IE012,Midland (NUTS 2013),GEO,29.0
+IE01201,Laois,GEO,29.0
+IE01202,Longford,GEO,29.0
+IE01203,Offaly,GEO,29.0
+IE01204,Westmeath,GEO,29.0
+IE013,West (NUTS 2013),GEO,29.0
+IE01301_01302,Galway,GEO,29.0
+IE01303,Mayo,GEO,29.0
+IE01304,Roscommon,GEO,29.0
+IE02,Southern and Eastern (NUTS 2013),GEO,29.0
+IE021,Dublin (NUTS 2013),GEO,29.0
+IE022,Mid-East (NUTS 2013),GEO,29.0
+IE02201,Kildare,GEO,29.0
+IE02202,Meath,GEO,29.0
+IE02203,Wicklow,GEO,29.0
+IE023,Mid-West (NUTS 2013),GEO,29.0
+IE02301,Clare,GEO,29.0
+IE02302_02303,Limerick,GEO,29.0
+IE02304,Tipperary North Riding,GEO,29.0
+IE024,South-East (NUTS 2013),GEO,29.0
+IE02401,Carlow,GEO,29.0
+IE02402,Kilkenny,GEO,29.0
+IE02403,Tipperary South Riding,GEO,29.0
+IE02404_02405,Waterford,GEO,29.0
+IE02406,Wexford,GEO,29.0
+IE025,South-West (NUTS 2013),GEO,29.0
+IE02501_02502,Cork,GEO,29.0
+IE02503,Kerry,GEO,29.0
+IEZ,Extra-Regio NUTS 1,GEO,29.0
+IEZZ,Extra-Regio NUTS 2,GEO,29.0
+IEZZZ,Extra-Regio NUTS 3,GEO,29.0
+IE_CAP,Dublin,GEO,29.0
+IEX,Not regionalised/Unknown NUTS 1,GEO,29.0
+IEXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+IEXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+EL,Greece,GEO,29.0
+EL1,Voreia Ellada (NUTS 2010),GEO,29.0
+EL11,"Anatoliki Makedonia, Thraki (NUTS 2010)",GEO,29.0
+EL111,Evros (NUTS 2010),GEO,29.0
+EL112,Xanthi (NUTS 2010),GEO,29.0
+EL113,Rodopi (NUTS 2010),GEO,29.0
+EL114,Drama (NUTS 2010),GEO,29.0
+EL115,Kavala (NUTS 2010),GEO,29.0
+EL12,Kentriki Makedonia (NUTS 2010),GEO,29.0
+EL121,Imathia (NUTS 2010),GEO,29.0
+EL122,Thessaloniki (NUTS 2010),GEO,29.0
+EL123,Kilkis (NUTS 2010),GEO,29.0
+EL124,Pella (NUTS 2010),GEO,29.0
+EL125,Pieria (NUTS 2010),GEO,29.0
+EL126,Serres (NUTS 2010),GEO,29.0
+EL127,Chalkidiki (NUTS 2010),GEO,29.0
+EL13,Dytiki Makedonia (NUTS 2010),GEO,29.0
+EL131,Grevena (NUTS 2010),GEO,29.0
+EL132,Kastoria (NUTS 2010),GEO,29.0
+EL133,Kozani (NUTS 2010),GEO,29.0
+EL134,Florina (NUTS 2010),GEO,29.0
+EL14,Thessalia (NUTS 2010),GEO,29.0
+EL141,Karditsa (NUTS 2010),GEO,29.0
+EL142,Larisa (NUTS 2010),GEO,29.0
+EL143,Magnisia (NUTS 2010),GEO,29.0
+EL144,Trikala (NUTS 2010),GEO,29.0
+EL_MAK,Makedonia,GEO,29.0
+EL_TRA,Thraki,GEO,29.0
+EL2,Kentriki Ellada (NUTS 2010),GEO,29.0
+EL21,Ipeiros (NUTS 2010),GEO,29.0
+EL211,Arta (NUTS 2010),GEO,29.0
+EL212,Thesprotia (NUTS 2010),GEO,29.0
+EL213,Ioannina (NUTS 2010),GEO,29.0
+EL214,Preveza (NUTS 2010),GEO,29.0
+EL22,Ionia Nisia (NUTS 2010),GEO,29.0
+EL221,Zakynthos (NUTS 2010),GEO,29.0
+EL222,Kerkyra (NUTS 2010),GEO,29.0
+EL223,Kefallinia (NUTS 2010),GEO,29.0
+EL224,Lefkada (NUTS 2010),GEO,29.0
+EL23,Dytiki Ellada (NUTS 2010),GEO,29.0
+EL231,Aitoloakarnania (NUTS 2010),GEO,29.0
+EL232,Achaia (NUTS 2010),GEO,29.0
+EL233,Ileia (NUTS 2010),GEO,29.0
+EL24,Sterea Ellada (NUTS 2010),GEO,29.0
+EL241,Voiotia (NUTS 2010),GEO,29.0
+EL242,Evvoia (NUTS 2010),GEO,29.0
+EL243,Evrytania (NUTS 2010),GEO,29.0
+EL244,Fthiotida (NUTS 2010),GEO,29.0
+EL245,Fokida (NUTS 2010),GEO,29.0
+EL25,Peloponnisos (NUTS 2010),GEO,29.0
+EL251,Argolida (NUTS 2010),GEO,29.0
+EL252,Arkadia (NUTS 2010),GEO,29.0
+EL253,Korinthia (NUTS 2010),GEO,29.0
+EL254,Lakonia (NUTS 2010),GEO,29.0
+EL255,Messinia (NUTS 2010),GEO,29.0
+EL2ATT,"Kentriki Ellada, Attiki",GEO,29.0
+EL2EV,"Kentriki Ellada, Evvoia",GEO,29.0
+EL3,Attiki,GEO,29.0
+EL30,Attiki,GEO,29.0
+EL300,Attiki (NUTS 2010),GEO,29.0
+EL301,Voreios Tomeas Athinon,GEO,29.0
+EL302,Dytikos Tomeas Athinon,GEO,29.0
+EL303,Kentrikos Tomeas Athinon,GEO,29.0
+EL304,Notios Tomeas Athinon,GEO,29.0
+EL305,Anatoliki Attiki,GEO,29.0
+EL306,Dytiki Attiki,GEO,29.0
+EL307,"Peiraias, Nisoi",GEO,29.0
+EL300A,Attiki -East,GEO,29.0
+EL300B,Pireas,GEO,29.0
+EL300C,Attiki - West,GEO,29.0
+EL4,"Nisia Aigaiou, Kriti",GEO,29.0
+EL41_42,Nisia Aigaiou,GEO,29.0
+EL41,Voreio Aigaio,GEO,29.0
+EL411,"Lesvos, Limnos",GEO,29.0
+EL412,"Ikaria, Samos",GEO,29.0
+EL413,Chios,GEO,29.0
+EL42,Notio Aigaio,GEO,29.0
+EL421,"Kalymnos, Karpathos – Iroiki Nisos Kasos, Kos, Rodos",GEO,29.0
+EL422,"Andros, Thira, Kea, Milos, Mykonos, Naxos, Paros, Syros, Tinos",GEO,29.0
+EL43,Kriti,GEO,29.0
+EL431,Irakleio,GEO,29.0
+EL432,Lasithi,GEO,29.0
+EL433,Rethymni,GEO,29.0
+EL434,Chania,GEO,29.0
+EL5,Voreia Elláda,GEO,29.0
+EL51,"Anatoliki Makedonia, Thraki",GEO,29.0
+EL511,Evros,GEO,29.0
+EL512,Xanthi,GEO,29.0
+EL513,Rodopi,GEO,29.0
+EL514,Drama,GEO,29.0
+EL515,"Thasos, Kavala",GEO,29.0
+EL52,Kentriki Makedonia,GEO,29.0
+EL521,Imathia,GEO,29.0
+EL522,Thessaloniki,GEO,29.0
+EL523,Kilkis,GEO,29.0
+EL524,Pella,GEO,29.0
+EL525,Pieria,GEO,29.0
+EL526,Serres,GEO,29.0
+EL527,Chalkidiki,GEO,29.0
+EL53,Dytiki Makedonia,GEO,29.0
+EL531,"Grevena, Kozani",GEO,29.0
+EL532,Kastoria,GEO,29.0
+EL533,Florina,GEO,29.0
+EL54,Ipeiros,GEO,29.0
+EL541,"Arta, Preveza",GEO,29.0
+EL542,Thesprotia,GEO,29.0
+EL543,Ioannina,GEO,29.0
+EL6,Kentriki Elláda,GEO,29.0
+EL61,Thessalia,GEO,29.0
+EL611,"Karditsa, Trikala",GEO,29.0
+EL612,Larisa,GEO,29.0
+EL613,"Magnisia, Sporades",GEO,29.0
+EL62,Ionia Nisia,GEO,29.0
+EL621,Zakynthos,GEO,29.0
+EL622,Kerkyra,GEO,29.0
+EL623,"Ithaki, Kefallinia",GEO,29.0
+EL624,Lefkada,GEO,29.0
+EL63,Dytiki Elláda,GEO,29.0
+EL631,Aitoloakarnania,GEO,29.0
+EL632,Achaia,GEO,29.0
+EL633,Ileia,GEO,29.0
+EL64,Sterea Elláda,GEO,29.0
+EL641,Voiotia,GEO,29.0
+EL642,Evvoia,GEO,29.0
+EL643,Evrytania,GEO,29.0
+EL644,Fthiotida,GEO,29.0
+EL645,Fokida,GEO,29.0
+EL65,Peloponnisos,GEO,29.0
+EL651,"Argolida, Arkadia",GEO,29.0
+EL652,Korinthia,GEO,29.0
+EL653,"Lakonia, Messinia",GEO,29.0
+ELS,Self Governed Region NUTS 1,GEO,29.0
+ELSS,Self Governed Region NUTS 2,GEO,29.0
+ELSSS,Self Governed Region NUTS 3,GEO,29.0
+ELZ,Extra-Regio NUTS 1,GEO,29.0
+ELZZ,Extra-Regio NUTS 2,GEO,29.0
+ELZZZ,Extra-Regio NUTS 3,GEO,29.0
+EL_CAP,Athina,GEO,29.0
+ELX,Not regionalised/Unknown NUTS 1,GEO,29.0
+ELXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+ELXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+EL_NAL,"Greece, not allocated",GEO,29.0
+ES,Spain,GEO,29.0
+ES1,Noroeste,GEO,29.0
+ES11,Galicia,GEO,29.0
+ES111,A Coruña,GEO,29.0
+ES112,Lugo,GEO,29.0
+ES113,Ourense,GEO,29.0
+ES114,Pontevedra,GEO,29.0
+ES12,Principado de Asturias,GEO,29.0
+ES120,Asturias,GEO,29.0
+ES13,Cantabria,GEO,29.0
+ES130,Cantabria,GEO,29.0
+ES2,Noreste,GEO,29.0
+ES21,País Vasco,GEO,29.0
+ES211,Araba/Álava,GEO,29.0
+ES212_213,"Gipuzkoa, Bizkaia",GEO,29.0
+ES212,Gipuzkoa,GEO,29.0
+ES213,Bizkaia,GEO,29.0
+ES22,Comunidad Foral de Navarra,GEO,29.0
+ES220,Navarra,GEO,29.0
+ES23,La Rioja,GEO,29.0
+ES230,La Rioja,GEO,29.0
+ES24,Aragón,GEO,29.0
+ES241_242,"Huesca, Teruel",GEO,29.0
+ES241,Huesca,GEO,29.0
+ES242,Teruel,GEO,29.0
+ES243,Zaragoza,GEO,29.0
+ES3,Comunidad de Madrid,GEO,29.0
+ES30,Comunidad de Madrid,GEO,29.0
+ES300,Madrid,GEO,29.0
+ES4,Centro (ES),GEO,29.0
+ES41,Castilla y León,GEO,29.0
+ES411_414-417,"Ávila, Palencia, Salamanca, Segovia, Soria",GEO,29.0
+ES411,Ávila,GEO,29.0
+ES412,Burgos,GEO,29.0
+ES413,León,GEO,29.0
+ES414,Palencia,GEO,29.0
+ES415,Salamanca,GEO,29.0
+ES416,Segovia,GEO,29.0
+ES417,Soria,GEO,29.0
+ES418,Valladolid,GEO,29.0
+ES419,Zamora,GEO,29.0
+ES42,Castilla-La Mancha,GEO,29.0
+ES421,Albacete,GEO,29.0
+ES422,Ciudad Real,GEO,29.0
+ES423,Cuenca,GEO,29.0
+ES424,Guadalajara,GEO,29.0
+ES425,Toledo,GEO,29.0
+ES43,Extremadura,GEO,29.0
+ES431,Badajoz,GEO,29.0
+ES432,Cáceres,GEO,29.0
+ES5,Este,GEO,29.0
+ES51,Cataluña,GEO,29.0
+ES511,Barcelona,GEO,29.0
+ES512_513,"Girona, Lleida",GEO,29.0
+ES512,Girona,GEO,29.0
+ES513,Lleida,GEO,29.0
+ES514,Tarragona,GEO,29.0
+ES52,Comunitat Valenciana,GEO,29.0
+ES521,Alicante/Alacant,GEO,29.0
+ES522,Castellón/Castelló,GEO,29.0
+ES523,Valencia/València,GEO,29.0
+ES53,Illes Balears,GEO,29.0
+ES530,Illes Balears (NUTS 1999),GEO,29.0
+ES531,Eivissa y Formentera,GEO,29.0
+ES532,Mallorca,GEO,29.0
+ES533,Menorca,GEO,29.0
+ES6,Sur,GEO,29.0
+ES61_63_64,"Andalucía, Ceuta, Melilla",GEO,29.0
+ES61,Andalucía,GEO,29.0
+ES611_614_616_618,"Almería, Granada, Jaén, Sevilla",GEO,29.0
+ES611,Almería,GEO,29.0
+ES612_630,"Cádiz, Ceuta",GEO,29.0
+ES612,Cádiz,GEO,29.0
+ES613,Córdoba,GEO,29.0
+ES614,Granada,GEO,29.0
+ES615,Huelva,GEO,29.0
+ES616,Jaén,GEO,29.0
+ES617_640,"Málaga, Melilla",GEO,29.0
+ES617,Málaga,GEO,29.0
+ES618,Sevilla,GEO,29.0
+ES62,Región de Murcia,GEO,29.0
+ES620,Murcia,GEO,29.0
+ES63,Ciudad de Ceuta,GEO,29.0
+ES630,Ceuta,GEO,29.0
+ES64,Ciudad de Melilla,GEO,29.0
+ES640,Melilla,GEO,29.0
+ES7,Canarias,GEO,29.0
+ES70,Canarias,GEO,29.0
+ES701,Las Palmas (NUTS 1999),GEO,29.0
+ES702,Santa Cruz De Tenerife (NUTS 1999),GEO,29.0
+ES703,El Hierro,GEO,29.0
+ES704,Fuerteventura,GEO,29.0
+ES705,Gran Canaria,GEO,29.0
+ES706,La Gomera,GEO,29.0
+ES707,La Palma,GEO,29.0
+ES708,Lanzarote,GEO,29.0
+ES709,Tenerife,GEO,29.0
+ESZ,Extra-Regio NUTS 1,GEO,29.0
+ESZZ,Extra-Regio NUTS 2,GEO,29.0
+ESZZZ,Extra-Regio NUTS 3,GEO,29.0
+ES_CAP,Madrid,GEO,29.0
+ESX,Not regionalised/Unknown NUTS 1,GEO,29.0
+ESXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+ESXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+ES_NAL,"Spain, not allocated",GEO,29.0
+FR,France,GEO,29.0
+FX,Metropolitan France,GEO,29.0
+FR1,Ile de France,GEO,29.0
+FR10,Ile de France,GEO,29.0
+FR101,Paris,GEO,29.0
+FR102,Seine-et-Marne,GEO,29.0
+FR103,Yvelines,GEO,29.0
+FR104,Essonne,GEO,29.0
+FR105,Hauts-de-Seine,GEO,29.0
+FR106,Seine-Saint-Denis,GEO,29.0
+FR107,Val-de-Marne,GEO,29.0
+FR108,Val-d'Oise,GEO,29.0
+FRB,Centre — Val de Loire,GEO,29.0
+FRB0,Centre — Val de Loire,GEO,29.0
+FRB01,Cher,GEO,29.0
+FRB02,Eure-et-Loir,GEO,29.0
+FRB03,Indre,GEO,29.0
+FRB04,Indre-et-Loire,GEO,29.0
+FRB05,Loir-et-Cher,GEO,29.0
+FRB06,Loiret,GEO,29.0
+FRC,Bourgogne-Franche-Comté,GEO,29.0
+FRC1,Bourgogne,GEO,29.0
+FRC11,Côte-d’Or,GEO,29.0
+FRC12,Nièvre,GEO,29.0
+FRC13,Saône-et-Loire,GEO,29.0
+FRC14,Yonne,GEO,29.0
+FRC2,Franche-Comté,GEO,29.0
+FRC21,Doubs,GEO,29.0
+FRC22,Jura,GEO,29.0
+FRC23,Haute-Saône,GEO,29.0
+FRC24,Territoire de Belfort,GEO,29.0
+FRD,Normandie,GEO,29.0
+FRD1,Basse-Normandie,GEO,29.0
+FRD11,Calvados,GEO,29.0
+FRD12,Manche,GEO,29.0
+FRD13,Orne,GEO,29.0
+FRD2,Haute-Normandie,GEO,29.0
+FRD21,Eure,GEO,29.0
+FRD22,Seine-Maritime,GEO,29.0
+FRE,Hauts-de-France,GEO,29.0
+FRE1,Nord-Pas de Calais,GEO,29.0
+FRE11,Nord,GEO,29.0
+FRE12,Pas-de-Calais,GEO,29.0
+FRE2,Picardie,GEO,29.0
+FRE21,Aisne,GEO,29.0
+FRE22,Oise,GEO,29.0
+FRE23,Somme,GEO,29.0
+FRF,Grand Est,GEO,29.0
+FRF1,Alsace,GEO,29.0
+FRF11,Bas-Rhin,GEO,29.0
+FRF12,Haut-Rhin,GEO,29.0
+FRF2,Champagne-Ardenne,GEO,29.0
+FRF21,Ardennes,GEO,29.0
+FRF22,Aube,GEO,29.0
+FRF23,Marne,GEO,29.0
+FRF24,Haute-Marne,GEO,29.0
+FRF3,Lorraine,GEO,29.0
+FRF31,Meurthe-et-Moselle,GEO,29.0
+FRF32,Meuse,GEO,29.0
+FRF33,Moselle,GEO,29.0
+FRF34,Vosges,GEO,29.0
+FRG,Pays de la Loire,GEO,29.0
+FRG0,Pays de la Loire,GEO,29.0
+FRG01,Loire-Atlantique,GEO,29.0
+FRG02,Maine-et-Loire,GEO,29.0
+FRG03,Mayenne,GEO,29.0
+FRG04,Sarthe,GEO,29.0
+FRG05,Vendée,GEO,29.0
+FRH,Bretagne,GEO,29.0
+FRH0,Bretagne,GEO,29.0
+FRH01,Côtes-d’Armor,GEO,29.0
+FRH02,Finistère,GEO,29.0
+FRH03,Ille-et-Vilaine,GEO,29.0
+FRH04,Morbihan,GEO,29.0
+FRI,Nouvelle-Aquitaine,GEO,29.0
+FRI1,Aquitaine,GEO,29.0
+FRI11,Dordogne,GEO,29.0
+FRI12,Gironde,GEO,29.0
+FRI13,Landes,GEO,29.0
+FRI14,Lot-et-Garonne,GEO,29.0
+FRI15,Pyrénées-Atlantiques,GEO,29.0
+FRI2,Limousin,GEO,29.0
+FRI21,Corrèze,GEO,29.0
+FRI22,Creuse,GEO,29.0
+FRI23,Haute-Vienne,GEO,29.0
+FRI3,Poitou-Charentes,GEO,29.0
+FRI31,Charente,GEO,29.0
+FRI32,Charente-Maritime,GEO,29.0
+FRI33,Deux-Sèvres,GEO,29.0
+FRI34,Vienne,GEO,29.0
+FRJ,Occitanie,GEO,29.0
+FRJ1,Languedoc-Roussillon,GEO,29.0
+FRJ11,Aude,GEO,29.0
+FRJ12,Gard,GEO,29.0
+FRJ13,Hérault,GEO,29.0
+FRJ14,Lozère,GEO,29.0
+FRJ15,Pyrénées-Orientales,GEO,29.0
+FRJ2,Midi-Pyrénées,GEO,29.0
+FRJ21,Ariège,GEO,29.0
+FRJ22,Aveyron,GEO,29.0
+FRJ23,Haute-Garonne,GEO,29.0
+FRJ24,Gers,GEO,29.0
+FRJ25,Lot,GEO,29.0
+FRJ26,Hautes-Pyrénées,GEO,29.0
+FRJ27,Tarn,GEO,29.0
+FRJ28,Tarn-et-Garonne,GEO,29.0
+FRK,Auvergne-Rhône-Alpes,GEO,29.0
+FRK1,Auvergne,GEO,29.0
+FRK11,Allier,GEO,29.0
+FRK12,Cantal,GEO,29.0
+FRK13,Haute-Loire,GEO,29.0
+FRK14,Puy-de-Dôme,GEO,29.0
+FRK2,Rhône-Alpes,GEO,29.0
+FRK21,Ain,GEO,29.0
+FRK22,Ardèche,GEO,29.0
+FRK23,Drôme,GEO,29.0
+FRK24,Isère,GEO,29.0
+FRK25,Loire,GEO,29.0
+FRK26,Rhône,GEO,29.0
+FRK27,Savoie,GEO,29.0
+FRK28,Haute-Savoie,GEO,29.0
+FRL,Provence-Alpes-Côte d’Azur,GEO,29.0
+FRL0,Provence-Alpes-Côte d’Azur,GEO,29.0
+FRL01,Alpes-de-Haute-Provence,GEO,29.0
+FRL02,Hautes-Alpes,GEO,29.0
+FRL03,Alpes-Maritimes,GEO,29.0
+FRL04,Bouches-du-Rhône,GEO,29.0
+FRL05,Var,GEO,29.0
+FRL06,Vaucluse,GEO,29.0
+FRM,Corse,GEO,29.0
+FRM0,Corse,GEO,29.0
+FRM01,Corse-du-Sud,GEO,29.0
+FRM02,Haute-Corse,GEO,29.0
+FRY,RUP FR — Régions Ultrapériphériques Françaises,GEO,29.0
+FRY1,Guadeloupe,GEO,29.0
+FRY10,Guadeloupe,GEO,29.0
+FRY2,Martinique,GEO,29.0
+FRY20,Martinique,GEO,29.0
+FRY3,Guyane,GEO,29.0
+FRY30,Guyane,GEO,29.0
+FRY4,La Réunion,GEO,29.0
+FRY40,La Réunion,GEO,29.0
+FRY5,Mayotte,GEO,29.0
+FRY50,Mayotte,GEO,29.0
+FR2,Bassin Parisien (NUTS 2013),GEO,29.0
+FR21,Champagne-Ardenne (NUTS 2013),GEO,29.0
+FR211,Ardennes (NUTS 2013),GEO,29.0
+FR212,Aube (NUTS 2013),GEO,29.0
+FR213,Marne (NUTS 2013),GEO,29.0
+FR214,Haute-Marne (NUTS 2013),GEO,29.0
+FR22,Picardie (NUTS 2013),GEO,29.0
+FR221,Aisne (NUTS 2013),GEO,29.0
+FR222,Oise (NUTS 2013),GEO,29.0
+FR223,Somme (NUTS 2013),GEO,29.0
+FR23,Haute-Normandie (NUTS 2013),GEO,29.0
+FR231,Eure (NUTS 2013),GEO,29.0
+FR232,Seine-Maritime (NUTS 2013),GEO,29.0
+FR24,Centre (FR) (NUTS 2013),GEO,29.0
+FR241,Cher (NUTS 2013),GEO,29.0
+FR242,Eure-et-Loir (NUTS 2013),GEO,29.0
+FR243,Indre (NUTS 2013),GEO,29.0
+FR244,Indre-et-Loire (NUTS 2013),GEO,29.0
+FR245,Loir-et-Cher (NUTS 2013),GEO,29.0
+FR246,Loiret (NUTS 2013),GEO,29.0
+FR25,Basse-Normandie (NUTS 2013),GEO,29.0
+FR251,Calvados (NUTS 2013),GEO,29.0
+FR252,Manche (NUTS 2013),GEO,29.0
+FR253,Orne (NUTS 2013),GEO,29.0
+FR26,Bourgogne (NUTS 2013),GEO,29.0
+FR261,Côte-d'Or (NUTS 2013),GEO,29.0
+FR262,Nièvre (NUTS 2013),GEO,29.0
+FR263,Saône-et-Loire (NUTS 2013),GEO,29.0
+FR264,Yonne (NUTS 2013),GEO,29.0
+FR3,Nord-Pas-de-Calais (NUTS 2013),GEO,29.0
+FR30,Nord-Pas-de-Calais (NUTS 2013),GEO,29.0
+FR301,Nord (FR) (NUTS 2013),GEO,29.0
+FR302,Pas-de-Calais (NUTS 2013),GEO,29.0
+FR4,Est (FR) (NUTS 2013),GEO,29.0
+FR41,Lorraine (NUTS 2013),GEO,29.0
+FR411,Meurthe-et-Moselle (NUTS 2013),GEO,29.0
+FR412,Meuse (NUTS 2013),GEO,29.0
+FR413,Moselle (NUTS 2013),GEO,29.0
+FR414,Vosges (NUTS 2013),GEO,29.0
+FR42,Alsace (NUTS 2013),GEO,29.0
+FR421,Bas-Rhin (NUTS 2013),GEO,29.0
+FR422,Haut-Rhin (NUTS 2013),GEO,29.0
+FR43,Franche-Comté (NUTS 2013),GEO,29.0
+FR431,Doubs (NUTS 2013),GEO,29.0
+FR432,Jura (NUTS 2013),GEO,29.0
+FR433,Haute-Saône (NUTS 2013),GEO,29.0
+FR434,Territoire de Belfort (NUTS 2013),GEO,29.0
+FR5,Ouest (FR) (NUTS 2013),GEO,29.0
+FR51,Pays de la Loire (NUTS 2013),GEO,29.0
+FR51_X_513,Pays-de-la-Loire except Mayenne (NUTS 2013),GEO,29.0
+FR511,Loire-Atlantique (NUTS 2013),GEO,29.0
+FR512,Maine-et-Loire (NUTS 2013),GEO,29.0
+FR513,Mayenne (NUTS 2013),GEO,29.0
+FR514,Sarthe (NUTS 2013),GEO,29.0
+FR515,Vendée (NUTS 2013),GEO,29.0
+FR52,Bretagne (NUTS 2013),GEO,29.0
+FR521,Côtes-d'Armor (NUTS 2013),GEO,29.0
+FR522,Finistère (NUTS 2013),GEO,29.0
+FR523,Ille-et-Vilaine (NUTS 2013),GEO,29.0
+FR524,Morbihan (NUTS 2013),GEO,29.0
+FR53,Poitou-Charentes (NUTS 2013),GEO,29.0
+FR531,Charente (NUTS 2013),GEO,29.0
+FR532,Charente-Maritime (NUTS 2013),GEO,29.0
+FR533_534,"Deux-Sèvres, Vienne (NUTS 2013)",GEO,29.0
+FR533,Deux-Sèvres (NUTS 2013),GEO,29.0
+FR534,Vienne (NUTS 2013),GEO,29.0
+FR6,Sud-Ouest (FR) (NUTS 2013),GEO,29.0
+FR61,Aquitaine (NUTS 2013),GEO,29.0
+FR61_X_612,Aquitaine except Gironde (NUTS 2013),GEO,29.0
+FR611,Dordogne (NUTS 2013),GEO,29.0
+FR612,Gironde (NUTS 2013),GEO,29.0
+FR613,Landes (NUTS 2013),GEO,29.0
+FR614,Lot-et-Garonne (NUTS 2013),GEO,29.0
+FR615,Pyrénées-Atlantiques (NUTS 2013),GEO,29.0
+FR62,Midi-Pyrénées (NUTS 2013),GEO,29.0
+FR62_X_624,Midi-Pyrénées except Gers (NUTS 2013),GEO,29.0
+FR621,Ariège (NUTS 2013),GEO,29.0
+FR622,Aveyron (NUTS 2013),GEO,29.0
+FR623,Haute-Garonne (NUTS 2013),GEO,29.0
+FR624,Gers (NUTS 2013),GEO,29.0
+FR625,Lot (NUTS 2013),GEO,29.0
+FR626,Hautes-Pyrénées (NUTS 2013),GEO,29.0
+FR627,Tarn (NUTS 2013),GEO,29.0
+FR628,Tarn-et-Garonne (NUTS 2013),GEO,29.0
+FR63,Limousin (NUTS 2013),GEO,29.0
+FR631_633,"Corrèze, Haute-Vienne (NUTS 2013)",GEO,29.0
+FR631,Corrèze (NUTS 2013),GEO,29.0
+FR632,Creuse (NUTS 2013),GEO,29.0
+FR633,Haute-Vienne (NUTS 2013),GEO,29.0
+FR7,Centre-Est (FR) (NUTS 2013),GEO,29.0
+FR71,Rhône-Alpes (NUTS 2013),GEO,29.0
+FR71_X_712,Rhône-Alpes except Ardèche (NUTS 2013),GEO,29.0
+FR711,Ain (NUTS 2013),GEO,29.0
+FR712,Ardèche (NUTS 2013),GEO,29.0
+FR713,Drôme (NUTS 2013),GEO,29.0
+FR714,Isère (NUTS 2013),GEO,29.0
+FR715,Loire (NUTS 2013),GEO,29.0
+FR716,Rhône (NUTS 2013),GEO,29.0
+FR717,Savoie (NUTS 2013),GEO,29.0
+FR718,Haute-Savoie (NUTS 2013),GEO,29.0
+FR72,Auvergne (NUTS 2013),GEO,29.0
+FR721,Allier (NUTS 2013),GEO,29.0
+FR722,Cantal (NUTS 2013),GEO,29.0
+FR723,Haute-Loire (NUTS 2013),GEO,29.0
+FR724,Puy-de-Dôme (NUTS 2013),GEO,29.0
+FR8,Méditerranée (NUTS 2013),GEO,29.0
+FR81,Languedoc-Roussillon (NUTS 2013),GEO,29.0
+FR811,Aude (NUTS 2013),GEO,29.0
+FR812,Gard (NUTS 2013),GEO,29.0
+FR813,Hérault (NUTS 2013),GEO,29.0
+FR814,Lozère (NUTS 2013),GEO,29.0
+FR815,Pyrénées-Orientales (NUTS 2013),GEO,29.0
+FR82,Provence-Alpes-Côte d'Azur (NUTS 2013),GEO,29.0
+FR821-823,"Alpes-de-Haute-Provence, Hautes-Alpes, Alpes-Maritimes (NUTS 2013)",GEO,29.0
+FR821,Alpes-de-Haute-Provence (NUTS 2013),GEO,29.0
+FR822,Hautes-Alpes (NUTS 2013),GEO,29.0
+FR823,Alpes-Maritimes (NUTS 2013),GEO,29.0
+FR824,Bouches-du-Rhône (NUTS 2013),GEO,29.0
+FR825,Var (NUTS 2013),GEO,29.0
+FR826,Vaucluse (NUTS 2013),GEO,29.0
+FR83,Corse (NUTS 2013),GEO,29.0
+FR831,Corse-du-Sud (NUTS 2013),GEO,29.0
+FR832,Haute-Corse (NUTS 2013),GEO,29.0
+FRA,Départements d'outre-mer (NUTS 2013),GEO,29.0
+FRA1,Guadeloupe (NUTS 2013),GEO,29.0
+FRA10,Guadeloupe (NUTS 2013),GEO,29.0
+FRA2,Martinique (NUTS 2013),GEO,29.0
+FRA20,Martinique (NUTS 2013),GEO,29.0
+FRA3,Guyane (NUTS 2013),GEO,29.0
+FRA30,Guyane (NUTS 2013),GEO,29.0
+FRA4,La Réunion (NUTS 2013),GEO,29.0
+FRA40,La Réunion (NUTS 2013),GEO,29.0
+FRA5,Mayotte (NUTS 2013),GEO,29.0
+FRA50,Mayotte (NUTS 2013),GEO,29.0
+FR9,Départements d'outre-mer (NUTS 2010),GEO,29.0
+FR91,Guadeloupe (NUTS 2010),GEO,29.0
+FR910,Guadeloupe (NUTS 2010),GEO,29.0
+FR92,Martinique (NUTS 2010),GEO,29.0
+FR920,Martinique (NUTS 2010),GEO,29.0
+FR93,Guyane (NUTS 2010),GEO,29.0
+FR930,Guyane (NUTS 2010),GEO,29.0
+FR94,Réunion (NUTS 2010),GEO,29.0
+FR940,Réunion (NUTS 2010),GEO,29.0
+YT,Mayotte (FR - part of EU as of 01.01.2014),GEO,29.0
+FRZ,Extra-Regio NUTS 1,GEO,29.0
+FRZZ,Extra-Regio NUTS 2,GEO,29.0
+FRZZZ,Extra-Regio NUTS 3,GEO,29.0
+FR_CAP,Paris,GEO,29.0
+FRX,Not regionalised/Unknown NUTS 1,GEO,29.0
+FRXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+FRXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+FR_NAL,"France, not allocated",GEO,29.0
+HR,Croatia,GEO,29.0
+HR0,Hrvatska,GEO,29.0
+HR02,Panonska Hrvatska,GEO,29.0
+HR021,Bjelovarsko-bilogorska županija,GEO,29.0
+HR022,Virovitičko-podravska županija,GEO,29.0
+HR023,Požeško-slavonska županija,GEO,29.0
+HR024,Brodsko-posavska županija,GEO,29.0
+HR025,Osječko-baranjska županija,GEO,29.0
+HR026,Vukovarsko-srijemska županija,GEO,29.0
+HR027,Karlovačka županija,GEO,29.0
+HR028,Sisačko-moslavačka županija,GEO,29.0
+HR03,Jadranska Hrvatska,GEO,29.0
+HR031,Primorsko-goranska županija,GEO,29.0
+HR032,Ličko-senjska županija,GEO,29.0
+HR033,Zadarska županija,GEO,29.0
+HR034,Šibensko-kninska županija,GEO,29.0
+HR035,Splitsko-dalmatinska županija,GEO,29.0
+HR036,Istarska županija,GEO,29.0
+HR037,Dubrovačko-neretvanska županija,GEO,29.0
+HR04,Kontinentalna Hrvatska (NUTS 2016),GEO,29.0
+HR041,Grad Zagreb (NUTS 2016),GEO,29.0
+HR042,Zagrebacka zupanija (NUTS 2016),GEO,29.0
+HR043,Krapinsko-zagorska zupanija (NUTS 2016),GEO,29.0
+HR044,Varazdinska zupanija (NUTS 2016),GEO,29.0
+HR045,Koprivnicko-krizevacka zupanija (NUTS 2016),GEO,29.0
+HR046,Medimurska zupanija (NUTS 2016),GEO,29.0
+HR047,Bjelovarsko-bilogorska zupanija (NUTS 2016),GEO,29.0
+HR048,Viroviticko-podravska zupanija (NUTS 2016),GEO,29.0
+HR049,Pozesko-slavonska zupanija (NUTS 2016),GEO,29.0
+HR04A,Brodsko-posavska zupanija (NUTS 2016),GEO,29.0
+HR04B,Osjecko-baranjska zupanija (NUTS 2016),GEO,29.0
+HR04C,Vukovarsko-srijemska zupanija (NUTS 2016),GEO,29.0
+HR04D,Karlovacka zupanija (NUTS 2016),GEO,29.0
+HR04E,Sisacko-moslavacka zupanija (NUTS 2016),GEO,29.0
+HR05,Grad Zagreb,GEO,29.0
+HR050,Grad Zagreb,GEO,29.0
+HR06,Sjeverna Hrvatska,GEO,29.0
+HR061,Međimurska županija,GEO,29.0
+HR062,Varaždinska županija,GEO,29.0
+HR063,Koprivničko-križevačka županija,GEO,29.0
+HR064,Krapinsko-zagorska županija,GEO,29.0
+HR065,Zagrebačka županija,GEO,29.0
+HRZ,Extra-Regio NUTS 1,GEO,29.0
+HRZZ,Extra-Regio NUTS 2,GEO,29.0
+HRZZZ,Extra-Regio NUTS 3,GEO,29.0
+HR_CAP,Zagreb,GEO,29.0
+HRX,Not regionalised/Unknown NUTS 1,GEO,29.0
+HRXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+HRXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+HR01,Sjeverozapadna Hrvatska (former statistical region),GEO,29.0
+HR011,Grad Zagreb (former statistical region),GEO,29.0
+HR012,Zagrebacka zupanija (former statistical region),GEO,29.0
+HR013,Krapinsko-zagorska zupanija (former statistical region),GEO,29.0
+HR014,Varazdinska zupanija (former statistical region),GEO,29.0
+HR015,Koprivnicko-krizevacka zupanija (former statistical region),GEO,29.0
+HR016,Medimurska zupanija (former statistical region),GEO,29.0
+IT,Italy,GEO,29.0
+ITC,Nord-Ovest,GEO,29.0
+ITC1,Piemonte,GEO,29.0
+ITC11,Torino,GEO,29.0
+ITC12,Vercelli,GEO,29.0
+ITC13,Biella,GEO,29.0
+ITC14,Verbano-Cusio-Ossola,GEO,29.0
+ITC15,Novara,GEO,29.0
+ITC16,Cuneo,GEO,29.0
+ITC17,Asti,GEO,29.0
+ITC18,Alessandria,GEO,29.0
+ITC2,Valle d’Aosta/Vallée d’Aoste,GEO,29.0
+ITC20,Valle d’Aosta/Vallée d’Aoste,GEO,29.0
+ITC3,Liguria,GEO,29.0
+ITC31,Imperia,GEO,29.0
+ITC32,Savona,GEO,29.0
+ITC33,Genova,GEO,29.0
+ITC34,La Spezia,GEO,29.0
+ITC4,Lombardia,GEO,29.0
+ITC41,Varese,GEO,29.0
+ITC42,Como,GEO,29.0
+ITC43,Lecco,GEO,29.0
+ITC44,Sondrio,GEO,29.0
+ITC45,Milano (NUTS 2006),GEO,29.0
+ITC46,Bergamo,GEO,29.0
+ITC47,Brescia,GEO,29.0
+ITC48,Pavia,GEO,29.0
+ITC49,Lodi,GEO,29.0
+ITC4A,Cremona,GEO,29.0
+ITC4B,Mantova,GEO,29.0
+ITC4C,Milano,GEO,29.0
+ITC4D,Monza e della Brianza,GEO,29.0
+ITD,Nord-Est (NUTS 2006),GEO,29.0
+ITD1_D2,"Province Autonome Bolzano/Bozen, Trento (NUTS 2006)",GEO,29.0
+ITD1,Provincia Autonoma Bolzano/Bozen (NUTS 2006),GEO,29.0
+ITD10,Bolzano-Bozen (NUTS 2006),GEO,29.0
+ITD2,Provincia Autonoma Trento (NUTS 2006),GEO,29.0
+ITD20,Trento (NUTS 2006),GEO,29.0
+ITD3,Veneto (NUTS 2006),GEO,29.0
+ITD31,Verona (NUTS 2006),GEO,29.0
+ITD32,Vicenza (NUTS 2006),GEO,29.0
+ITD33,Belluno (NUTS 2006),GEO,29.0
+ITD34,Treviso (NUTS 2006),GEO,29.0
+ITD35,Venezia (NUTS 2006),GEO,29.0
+ITD36,Padova (NUTS 2006),GEO,29.0
+ITD37,Rovigo (NUTS 2006),GEO,29.0
+ITD4,Friuli-Venezia Giulia (NUTS 2006),GEO,29.0
+ITD41,Pordenone (NUTS 2006),GEO,29.0
+ITD42,Udine (NUTS 2006),GEO,29.0
+ITD43,Gorizia (NUTS 2006),GEO,29.0
+ITD44,Trieste (NUTS 2006),GEO,29.0
+ITD5,Emilia-Romagna (NUTS 2006),GEO,29.0
+ITD51,Piacenza (NUTS 2006),GEO,29.0
+ITD52,Parma (NUTS 2006),GEO,29.0
+ITD53,Reggio nell'Emilia (NUTS 2006),GEO,29.0
+ITD54,Modena (NUTS 2006),GEO,29.0
+ITD55,Bologna (NUTS 2006),GEO,29.0
+ITD56,Ferrara (NUTS 2006),GEO,29.0
+ITD57,Ravenna (NUTS 2006),GEO,29.0
+ITD58,Forlì-Cesena (NUTS 2006),GEO,29.0
+ITD59,Rimini (NUTS 2006),GEO,29.0
+ITE,Centro (I) (NUTS 2006),GEO,29.0
+ITE1,Toscana (NUTS 2006),GEO,29.0
+ITE11,Massa-Carrara (NUTS 2006),GEO,29.0
+ITE12,Lucca (NUTS 2006),GEO,29.0
+ITE13,Pistoia (NUTS 2006),GEO,29.0
+ITE14,Firenze (NUTS 2006),GEO,29.0
+ITE15,Prato (NUTS 2006),GEO,29.0
+ITE16,Livorno (NUTS 2006),GEO,29.0
+ITE17,Pisa (NUTS 2006),GEO,29.0
+ITE18,Arezzo (NUTS 2006),GEO,29.0
+ITE19,Siena (NUTS 2006),GEO,29.0
+ITE1A,Grosseto (NUTS 2006),GEO,29.0
+ITE2,Umbria (NUTS 2006),GEO,29.0
+ITE21,Perugia (NUTS 2006),GEO,29.0
+ITE22,Terni (NUTS 2006),GEO,29.0
+ITE3,Marche (NUTS 2006),GEO,29.0
+ITE31,Pesaro e Urbino (NUTS 2006),GEO,29.0
+ITE32,Ancona (NUTS 2006),GEO,29.0
+ITE33,Macerata (NUTS 2006),GEO,29.0
+ITE34,Ascoli Piceno (NUTS 2006),GEO,29.0
+ITE4,Lazio (NUTS 2006),GEO,29.0
+ITE41,Viterbo (NUTS 2006),GEO,29.0
+ITE42,Rieti (NUTS 2006),GEO,29.0
+ITE43,Roma (NUTS 2006),GEO,29.0
+ITE44,Latina (NUTS 2006),GEO,29.0
+ITE45,Frosinone (NUTS 2006),GEO,29.0
+ITF,Sud,GEO,29.0
+ITF1,Abruzzo,GEO,29.0
+ITF11,L’Aquila,GEO,29.0
+ITF12,Teramo,GEO,29.0
+ITF13,Pescara,GEO,29.0
+ITF14,Chieti,GEO,29.0
+ITF2,Molise,GEO,29.0
+ITF21,Isernia,GEO,29.0
+ITF22,Campobasso,GEO,29.0
+ITF3,Campania,GEO,29.0
+ITF31,Caserta,GEO,29.0
+ITF32,Benevento,GEO,29.0
+ITF33,Napoli,GEO,29.0
+ITF34,Avellino,GEO,29.0
+ITF35,Salerno,GEO,29.0
+ITF4,Puglia,GEO,29.0
+ITF41,Foggia (NUTS 2006),GEO,29.0
+ITF42,Bari (NUTS 2006),GEO,29.0
+ITF43,Taranto,GEO,29.0
+ITF44,Brindisi,GEO,29.0
+ITF45,Lecce,GEO,29.0
+ITF46,Foggia,GEO,29.0
+ITF47,Bari,GEO,29.0
+ITF48,Barletta-Andria-Trani,GEO,29.0
+ITF5,Basilicata,GEO,29.0
+ITF51,Potenza,GEO,29.0
+ITF52,Matera,GEO,29.0
+ITF6,Calabria,GEO,29.0
+ITF61,Cosenza,GEO,29.0
+ITF62,Crotone,GEO,29.0
+ITF63,Catanzaro,GEO,29.0
+ITF64,Vibo Valentia,GEO,29.0
+ITF65,Reggio Calabria,GEO,29.0
+ITG,Isole,GEO,29.0
+ITG1,Sicilia,GEO,29.0
+ITG11,Trapani,GEO,29.0
+ITG12,Palermo,GEO,29.0
+ITG13,Messina,GEO,29.0
+ITG14,Agrigento,GEO,29.0
+ITG15,Caltanissetta,GEO,29.0
+ITG16,Enna,GEO,29.0
+ITG17,Catania,GEO,29.0
+ITG18,Ragusa,GEO,29.0
+ITG19,Siracusa,GEO,29.0
+ITG2,Sardegna,GEO,29.0
+ITG21,Sassari (NUTS 2003),GEO,29.0
+ITG22,Nuoro (NUTS 2003),GEO,29.0
+ITG23,Oristano (NUTS 2003),GEO,29.0
+ITG24,Cagliari (NUTS 2003),GEO,29.0
+ITG25,Sassari (NUTS 2016),GEO,29.0
+ITG26,Nuoro (NUTS 2016),GEO,29.0
+ITG27,Cagliari (NUTS 2016),GEO,29.0
+ITG28,Oristano (NUTS 2016),GEO,29.0
+ITG29,Olbia-Tempio (NUTS 2016),GEO,29.0
+ITG2A,Ogliastra (NUTS 2016),GEO,29.0
+ITG2B,Medio Campidano (NUTS 2016),GEO,29.0
+ITG2C,Carbonia-Iglesias (NUTS 2016),GEO,29.0
+ITG2D,Sassari,GEO,29.0
+ITG2E,Nuoro,GEO,29.0
+ITG2F,Cagliari,GEO,29.0
+ITG2G,Oristano,GEO,29.0
+ITG2H,Sud Sardegna,GEO,29.0
+ITH,Nord-Est,GEO,29.0
+ITH1,Provincia Autonoma di Bolzano/Bozen,GEO,29.0
+ITH10,Bolzano-Bozen,GEO,29.0
+ITH2,Provincia Autonoma di Trento,GEO,29.0
+ITH20,Trento,GEO,29.0
+ITH3,Veneto,GEO,29.0
+ITH31,Verona,GEO,29.0
+ITH32,Vicenza,GEO,29.0
+ITH33,Belluno,GEO,29.0
+ITH34,Treviso,GEO,29.0
+ITH35,Venezia,GEO,29.0
+ITH36,Padova,GEO,29.0
+ITH37,Rovigo,GEO,29.0
+ITH4,Friuli-Venezia Giulia,GEO,29.0
+ITH41,Pordenone,GEO,29.0
+ITH42,Udine,GEO,29.0
+ITH43,Gorizia,GEO,29.0
+ITH44,Trieste,GEO,29.0
+ITH5,Emilia-Romagna,GEO,29.0
+ITH51,Piacenza,GEO,29.0
+ITH52,Parma,GEO,29.0
+ITH53,Reggio nell’Emilia,GEO,29.0
+ITH54,Modena,GEO,29.0
+ITH55,Bologna,GEO,29.0
+ITH56,Ferrara,GEO,29.0
+ITH57,Ravenna,GEO,29.0
+ITH58,Forlì-Cesena,GEO,29.0
+ITH59,Rimini,GEO,29.0
+ITI,Centro (IT),GEO,29.0
+ITI1,Toscana,GEO,29.0
+ITI11,Massa-Carrara,GEO,29.0
+ITI12,Lucca,GEO,29.0
+ITI13,Pistoia,GEO,29.0
+ITI14,Firenze,GEO,29.0
+ITI15,Prato,GEO,29.0
+ITI16,Livorno,GEO,29.0
+ITI17,Pisa,GEO,29.0
+ITI18,Arezzo,GEO,29.0
+ITI19,Siena,GEO,29.0
+ITI1A,Grosseto,GEO,29.0
+ITI2,Umbria,GEO,29.0
+ITI21,Perugia,GEO,29.0
+ITI22,Terni,GEO,29.0
+ITI3,Marche,GEO,29.0
+ITI31,Pesaro e Urbino,GEO,29.0
+ITI32,Ancona,GEO,29.0
+ITI33,Macerata,GEO,29.0
+ITI34,Ascoli Piceno,GEO,29.0
+ITI35,Fermo,GEO,29.0
+ITI4,Lazio,GEO,29.0
+ITI41,Viterbo,GEO,29.0
+ITI42,Rieti,GEO,29.0
+ITI43,Roma,GEO,29.0
+ITI44,Latina,GEO,29.0
+ITI45,Frosinone,GEO,29.0
+ITZ,Extra-Regio NUTS 1,GEO,29.0
+ITZZ,Extra-Regio NUTS 2,GEO,29.0
+ITZZZ,Extra-Regio NUTS 3,GEO,29.0
+IT_CAP,Roma,GEO,29.0
+IT_DEL,Varese,GEO,29.0
+ITX,Not regionalised/Unknown NUTS 1,GEO,29.0
+ITXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+ITXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+IT_NAL,"Italy, not allocated",GEO,29.0
+CY,Cyprus,GEO,29.0
+CY0,Kýpros,GEO,29.0
+CY00,Kýpros,GEO,29.0
+CY000,Kýpros,GEO,29.0
+CYZ,Extra-Regio NUTS 1,GEO,29.0
+CYZZ,Extra-Regio NUTS 2,GEO,29.0
+CYZZZ,Extra-Regio NUTS 3,GEO,29.0
+CY_CAP,Lefkosia,GEO,29.0
+CYX,Not regionalised/Unknown NUTS 1,GEO,29.0
+CYXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+CYXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+LV,Latvia,GEO,29.0
+LV0,Latvija,GEO,29.0
+LV00,Latvija,GEO,29.0
+LV001,Riga (statistical region 2001),GEO,29.0
+LV002,Vidzeme (statistical region 2001),GEO,29.0
+LV003,Kurzeme (NUTS 2021),GEO,29.0
+LV004,Zemgale (statistical region 2001),GEO,29.0
+LV005,Latgale,GEO,29.0
+LV006,Rīga (NUTS 2021),GEO,29.0
+LV007,Pieriga (NUTS 2021),GEO,29.0
+LV008,Vidzeme (NUTS 2021),GEO,29.0
+LV009,Zemgale,GEO,29.0
+LV00A,Rīga,GEO,29.0
+LV00B,Kurzeme,GEO,29.0
+LV00C,Vidzeme,GEO,29.0
+LVZ,Extra-Regio NUTS 1,GEO,29.0
+LVZZ,Extra-Regio NUTS 2,GEO,29.0
+LVZZZ,Extra-Regio NUTS 3,GEO,29.0
+LV_CAP,Riga,GEO,29.0
+LVX,Not regionalised/Unknown NUTS 1,GEO,29.0
+LVXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+LVXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+LT,Lithuania,GEO,29.0
+LT0,Lietuva,GEO,29.0
+LT01,Sostinės regionas,GEO,29.0
+LT011,Vilniaus apskritis,GEO,29.0
+LT02,Vidurio ir vakarų Lietuvos regionas,GEO,29.0
+LT021,Alytaus apskritis,GEO,29.0
+LT022,Kauno apskritis,GEO,29.0
+LT023,Klaipėdos apskritis,GEO,29.0
+LT024,Marijampolės apskritis,GEO,29.0
+LT025,Panevėžio apskritis,GEO,29.0
+LT026,Šiaulių apskritis,GEO,29.0
+LT027,Tauragės apskritis,GEO,29.0
+LT028,Telšių apskritis,GEO,29.0
+LT029,Utenos apskritis,GEO,29.0
+LT00,Lietuva (NUTS 2013),GEO,29.0
+LT001,Alytaus apskritis (NUTS 2013),GEO,29.0
+LT002,Kauno apskritis (NUTS 2013),GEO,29.0
+LT003,Klaipedos apskritis (NUTS 2013),GEO,29.0
+LT004,Marijampoles apskritis (NUTS 2013),GEO,29.0
+LT005,Panevezio apskritis (NUTS 2013),GEO,29.0
+LT006,Siauliu apskritis (NUTS 2013),GEO,29.0
+LT007,Taurages apskritis (NUTS 2013),GEO,29.0
+LT008,Telsiu apskritis (NUTS 2013),GEO,29.0
+LT009,Utenos apskritis (NUTS 2013),GEO,29.0
+LT00A,Vilniaus apskritis (NUTS 2013),GEO,29.0
+LTZ,Extra-Regio NUTS 1,GEO,29.0
+LTZZ,Extra-Regio NUTS 2,GEO,29.0
+LTZZZ,Extra-Regio NUTS 3,GEO,29.0
+LT_CAP,Vilnius,GEO,29.0
+LTX,Not regionalised/Unknown NUTS 1,GEO,29.0
+LTXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+LTXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+LU,Luxembourg,GEO,29.0
+LU0,Luxembourg,GEO,29.0
+LU00,Luxembourg,GEO,29.0
+LU000,Luxembourg,GEO,29.0
+LUZ,Extra-Regio NUTS 1,GEO,29.0
+LUZZ,Extra-Regio NUTS 2,GEO,29.0
+LUZZZ,Extra-Regio NUTS 3,GEO,29.0
+LU_CAP,Luxembourg,GEO,29.0
+LUX,Not regionalised/Unknown NUTS 1,GEO,29.0
+LUXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+LUXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+HU,Hungary,GEO,29.0
+HU1,Közép-Magyarország,GEO,29.0
+HU11,Budapest,GEO,29.0
+HU110,Budapest,GEO,29.0
+HU12,Pest,GEO,29.0
+HU120,Pest,GEO,29.0
+HU10,Közép-Magyarország (NUTS 2013),GEO,29.0
+HU101,Budapest (NUTS 2013),GEO,29.0
+HU102,Pest (NUTS 2013),GEO,29.0
+HU2,Dunántúl,GEO,29.0
+HU21,Közép-Dunántúl,GEO,29.0
+HU211,Fejér,GEO,29.0
+HU212,Komárom-Esztergom,GEO,29.0
+HU213,Veszprém,GEO,29.0
+HU22,Nyugat-Dunántúl,GEO,29.0
+HU221,Győr-Moson-Sopron,GEO,29.0
+HU222,Vas,GEO,29.0
+HU223,Zala,GEO,29.0
+HU23,Dél-Dunántúl,GEO,29.0
+HU231,Baranya,GEO,29.0
+HU232,Somogy,GEO,29.0
+HU233,Tolna,GEO,29.0
+HU3,Alföld és Észak,GEO,29.0
+HU31,Észak-Magyarország,GEO,29.0
+HU311,Borsod-Abaúj-Zemplén,GEO,29.0
+HU312,Heves,GEO,29.0
+HU313,Nógrád,GEO,29.0
+HU32,Észak-Alföld,GEO,29.0
+HU321,Hajdú-Bihar,GEO,29.0
+HU322,Jász-Nagykun-Szolnok,GEO,29.0
+HU323,Szabolcs-Szatmár-Bereg,GEO,29.0
+HU33,Dél-Alföld,GEO,29.0
+HU331,Bács-Kiskun,GEO,29.0
+HU332,Békés,GEO,29.0
+HU333,Csongrád-Csanád,GEO,29.0
+HUZ,Extra-Regio NUTS 1,GEO,29.0
+HUZZ,Extra-Regio NUTS 2,GEO,29.0
+HUZZZ,Extra-Regio NUTS 3,GEO,29.0
+HU_CAP,Budapest,GEO,29.0
+HUX,Not regionalised/Unknown NUTS 1,GEO,29.0
+HUXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+HUXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+HU_ALF,Alföld,GEO,29.0
+HU_ESDU,Észak-Dunántúl,GEO,29.0
+MT,Malta,GEO,29.0
+MT0,Malta,GEO,29.0
+MT00,Malta,GEO,29.0
+MT001,Malta,GEO,29.0
+MT002,Gozo and Comino/Għawdex u Kemmuna,GEO,29.0
+MTZ,Extra-Regio NUTS 1,GEO,29.0
+MTZZ,Extra-Regio NUTS 2,GEO,29.0
+MTZZZ,Extra-Regio NUTS 3,GEO,29.0
+MT_CAP,Valletta,GEO,29.0
+MTX,Not regionalised/Unknown NUTS 1,GEO,29.0
+MTXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+MTXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+NL,Netherlands,GEO,29.0
+NL1,Noord-Nederland,GEO,29.0
+NL11,Groningen,GEO,29.0
+NL111,Oost-Groningen (NUTS 2021),GEO,29.0
+NL112,Delfzijl en omgeving,GEO,29.0
+NL113,Overig Groningen (NUTS 2021),GEO,29.0
+NL114,Oost-Groningen,GEO,29.0
+NL115,Overig Groningen,GEO,29.0
+NL12,Friesland (NL),GEO,29.0
+NL121,Noord-Friesland (NUTS 2013),GEO,29.0
+NL122,Zuidwest-Friesland (NUTS 2013),GEO,29.0
+NL123,Zuidoost-Friesland (NUTS 2013),GEO,29.0
+NL124,Noord-Friesland (NUTS 2021),GEO,29.0
+NL125,Zuidwest-Friesland (NUTS 2021),GEO,29.0
+NL126,Zuidoost-Friesland,GEO,29.0
+NL127,Noord-Friesland,GEO,29.0
+NL128,Zuidwest-Friesland,GEO,29.0
+NL13,Drenthe,GEO,29.0
+NL131,Noord-Drenthe,GEO,29.0
+NL132,Zuidoost-Drenthe,GEO,29.0
+NL133,Zuidwest-Drenthe,GEO,29.0
+NL2,Oost-Nederland,GEO,29.0
+NL21,Overijssel,GEO,29.0
+NL211,Noord-Overijssel,GEO,29.0
+NL212,Zuidwest-Overijssel,GEO,29.0
+NL213,Twente,GEO,29.0
+NL22,Gelderland,GEO,29.0
+NL221,Veluwe,GEO,29.0
+NL222,Achterhoek (NUTS 2003),GEO,29.0
+NL223,Arnhem/Nijmegen (NUTS 2003),GEO,29.0
+NL224,Zuidwest-Gelderland,GEO,29.0
+NL225,Achterhoek,GEO,29.0
+NL226,Arnhem/Nijmegen,GEO,29.0
+NL23,Flevoland,GEO,29.0
+NL230,Flevoland,GEO,29.0
+NL3,West-Nederland,GEO,29.0
+NL31,Utrecht (NUTS 2021),GEO,29.0
+NL310,Utrecht (NUTS 2021),GEO,29.0
+NL32,Noord-Holland,GEO,29.0
+NL321,Kop van Noord-Holland,GEO,29.0
+NL322,Alkmaar en omgeving (NUTS 2013),GEO,29.0
+NL323,IJmond,GEO,29.0
+NL324,Agglomeratie Haarlem (NUTS 2021),GEO,29.0
+NL325,Zaanstreek,GEO,29.0
+NL326,Groot-Amsterdam (NUTS 2013),GEO,29.0
+NL327,Het Gooi en Vechtstreek,GEO,29.0
+NL328,Alkmaar en omgeving,GEO,29.0
+NL329,Groot-Amsterdam (NUTS 2021),GEO,29.0
+NL32A,Agglomeratie Haarlem,GEO,29.0
+NL32B,Groot-Amsterdam,GEO,29.0
+NL33,Zuid-Holland (NUTS 2021),GEO,29.0
+NL331,Agglomeratie Leiden en Bollenstreek (NUTS 2006),GEO,29.0
+NL332,Agglomeratie 's-Gravenhage (NUTS 2021),GEO,29.0
+NL333,Delft en Westland (NUTS 2021),GEO,29.0
+NL334,Oost-Zuid-Holland (NUTS 2006),GEO,29.0
+NL335,Groot-Rijnmond (NUTS 2006),GEO,29.0
+NL336,Zuidoost-Zuid-Holland (NUTS 2006),GEO,29.0
+NL337,Agglomeratie Leiden en Bollenstreek (NUTS 2021),GEO,29.0
+NL338,Oost-Zuid-Holland (NUTS 2013),GEO,29.0
+NL339,Groot-Rijnmond (NUTS 2013),GEO,29.0
+NL33A,Zuidoost-Zuid-Holland (NUTS 2021),GEO,29.0
+NL33B,Oost-Zuid-Holland (NUTS 2021),GEO,29.0
+NL33C,Groot-Rijnmond (NUTS 2021),GEO,29.0
+NL34,Zeeland,GEO,29.0
+NL341,Zeeuwsch-Vlaanderen,GEO,29.0
+NL342,Overig Zeeland,GEO,29.0
+NL35,Utrecht,GEO,29.0
+NL350,Utrecht,GEO,29.0
+NL36,Zuid-Holland,GEO,29.0
+NL361,Agglomeratie ’s-Gravenhage,GEO,29.0
+NL362,Delft en Westland,GEO,29.0
+NL363,Agglomeratie Leiden en Bollenstreek,GEO,29.0
+NL364,Zuidoost-Zuid-Holland,GEO,29.0
+NL365,Oost-Zuid-Holland,GEO,29.0
+NL366,Groot-Rijnmond,GEO,29.0
+NL4,Zuid-Nederland,GEO,29.0
+NL41,Noord-Brabant,GEO,29.0
+NL411,West-Noord-Brabant,GEO,29.0
+NL412,Midden-Noord-Brabant (NUTS 2021),GEO,29.0
+NL413,Noordoost-Noord-Brabant (NUTS 2021),GEO,29.0
+NL414,Zuidoost-Noord-Brabant,GEO,29.0
+NL415,Midden-Noord-Brabant,GEO,29.0
+NL416,Noordoost-Noord-Brabant,GEO,29.0
+NL42,Limburg (NL),GEO,29.0
+NL421,Noord-Limburg,GEO,29.0
+NL422,Midden-Limburg,GEO,29.0
+NL423,Zuid-Limburg,GEO,29.0
+NLZ,Extra-Regio NUTS 1,GEO,29.0
+NLZZ,Extra-Regio NUTS 2,GEO,29.0
+NLZZZ,Extra-Regio NUTS 3,GEO,29.0
+NL_S_W,Zuidwest,GEO,29.0
+NL_RMD,Rijnmond,GEO,29.0
+NL_NZKG,Noordzeekanaalgebied,GEO,29.0
+NL_CAP,Amsterdam,GEO,29.0
+NL_DEL,Den Haag,GEO,29.0
+NLX,Not regionalised/Unknown NUTS 1,GEO,29.0
+NLXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+NLXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+NL_NAL,"Netherlands, not allocated",GEO,29.0
+AT,Austria,GEO,29.0
+AT1,Ostösterreich,GEO,29.0
+AT11,Burgenland,GEO,29.0
+AT111,Mittelburgenland,GEO,29.0
+AT112,Nordburgenland,GEO,29.0
+AT113,Südburgenland,GEO,29.0
+AT12,Niederösterreich,GEO,29.0
+AT121,Mostviertel-Eisenwurzen,GEO,29.0
+AT122,Niederösterreich-Süd,GEO,29.0
+AT123,Sankt Pölten,GEO,29.0
+AT124,Waldviertel,GEO,29.0
+AT125,Weinviertel,GEO,29.0
+AT126,Wiener Umland/Nordteil,GEO,29.0
+AT127,Wiener Umland/Südteil,GEO,29.0
+AT13_OTHBL,Wien and other Bundesländer,GEO,29.0
+AT13,Wien,GEO,29.0
+AT130,Wien,GEO,29.0
+AT2,Südösterreich,GEO,29.0
+AT21,Kärnten,GEO,29.0
+AT211,Klagenfurt-Villach,GEO,29.0
+AT212,Oberkärnten,GEO,29.0
+AT213,Unterkärnten,GEO,29.0
+AT22,Steiermark,GEO,29.0
+AT221,Graz,GEO,29.0
+AT222,Liezen,GEO,29.0
+AT223,Östliche Obersteiermark,GEO,29.0
+AT224,Oststeiermark,GEO,29.0
+AT225,West- und Südsteiermark,GEO,29.0
+AT226,Westliche Obersteiermark,GEO,29.0
+AT3,Westösterreich,GEO,29.0
+AT31,Oberösterreich,GEO,29.0
+AT311,Innviertel,GEO,29.0
+AT312,Linz-Wels,GEO,29.0
+AT313,Mühlviertel,GEO,29.0
+AT314,Steyr-Kirchdorf,GEO,29.0
+AT315,Traunviertel,GEO,29.0
+AT32,Salzburg,GEO,29.0
+AT321,Lungau,GEO,29.0
+AT322,Pinzgau-Pongau,GEO,29.0
+AT323,Salzburg und Umgebung,GEO,29.0
+AT33,Tirol,GEO,29.0
+AT331,Außerfern,GEO,29.0
+AT332,Innsbruck,GEO,29.0
+AT333,Osttirol,GEO,29.0
+AT334,Tiroler Oberland,GEO,29.0
+AT335,Tiroler Unterland,GEO,29.0
+AT34,Vorarlberg,GEO,29.0
+AT341,Bludenz-Bregenzer Wald,GEO,29.0
+AT342,Rheintal-Bodenseegebiet,GEO,29.0
+ATZ,Extra-Regio NUTS 1,GEO,29.0
+ATZZ,Extra-Regio NUTS 2,GEO,29.0
+ATZZZ,Extra-Regio NUTS 3,GEO,29.0
+AT_CAP,Wien,GEO,29.0
+ATX,Not regionalised/Unknown NUTS 1,GEO,29.0
+ATXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+ATXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+PL,Poland,GEO,29.0
+PL1,Region Centralny (NUTS 2013),GEO,29.0
+PL11,Lódzkie (NUTS 2013),GEO,29.0
+PL111,Lódzki (NUTS 2003),GEO,29.0
+PL112,Piotrkowsko-skierniewicki (NUTS 2003),GEO,29.0
+PL113,Miasto Lódz (NUTS 2013),GEO,29.0
+PL114,Lódzki (NUTS 2013),GEO,29.0
+PL115,Piotrkowski (NUTS 2013),GEO,29.0
+PL116,Sieradzki (NUTS 2013),GEO,29.0
+PL117,Skierniewicki (NUTS 2013),GEO,29.0
+PL12,Mazowieckie (NUTS 2013),GEO,29.0
+PL121,Ciechanowsko-plocki (NUTS 2010),GEO,29.0
+PL122,Ostrolecko-siedlecki (NUTS 2010),GEO,29.0
+PL124,Radomski (NUTS 2003),GEO,29.0
+PL126,Warszawski (NUTS 2003),GEO,29.0
+PL127,Miasto Warszawa (NUTS 2013),GEO,29.0
+PL128,Radomski (NUTS 2013),GEO,29.0
+PL129,Warszawski wschodni (NUTS 2013),GEO,29.0
+PL12A,Warszawski zachodni (NUTS 2013),GEO,29.0
+PL12B,Ciechanowski (NUTS 2013),GEO,29.0
+PL12C,Plocki (NUTS 2013),GEO,29.0
+PL12D,Ostrolecki (NUTS 2013),GEO,29.0
+PL12E,Siedlecki (NUTS 2013),GEO,29.0
+PL2,Makroregion południowy,GEO,29.0
+PL21,Małopolskie,GEO,29.0
+PL211,Krakowsko-tarnowski (NUTS 2003),GEO,29.0
+PL212,Nowosadecki (NUTS 2003),GEO,29.0
+PL213,Miasto Kraków,GEO,29.0
+PL214,Krakowski,GEO,29.0
+PL215,Nowosadecki (NUTS 2010),GEO,29.0
+PL216,Oswiecimski (NUTS 2010),GEO,29.0
+PL217,Tarnowski,GEO,29.0
+PL218,Nowosądecki,GEO,29.0
+PL219,Nowotarski,GEO,29.0
+PL21A,Oświęcimski,GEO,29.0
+PL22,Śląskie,GEO,29.0
+PL224,Częstochowski,GEO,29.0
+PL225,Bielski,GEO,29.0
+PL226,Centralny slaski (NUTS 2003),GEO,29.0
+PL227,Rybnicki,GEO,29.0
+PL228,Bytomski,GEO,29.0
+PL229,Gliwicki,GEO,29.0
+PL22A,Katowicki,GEO,29.0
+PL22B,Sosnowiecki,GEO,29.0
+PL22C,Tyski,GEO,29.0
+PL3,Region Wschodni (NUTS 2013),GEO,29.0
+PL31,Lubelskie (NUTS 2013),GEO,29.0
+PL311,Bialski (NUTS 2013),GEO,29.0
+PL312,Chelmsko-zamojski (NUTS 2013),GEO,29.0
+PL313,Lubelski (NUTS 2003),GEO,29.0
+PL314,Lubelski (NUTS 2013),GEO,29.0
+PL315,Pulawski (NUTS 2013),GEO,29.0
+PL32,Podkarpackie (NUTS 2013),GEO,29.0
+PL321,Rzeszowsko-tarnobrzeski (NUTS 2003),GEO,29.0
+PL322,Krosniensko-przemyski (NUTS 2003),GEO,29.0
+PL323,Krosnienski (NUTS 2013),GEO,29.0
+PL324,Przemyski (NUTS 2013),GEO,29.0
+PL325,Rzeszowski (NUTS 2013),GEO,29.0
+PL326,Tarnobrzeski (NUTS 2013),GEO,29.0
+PL33,Swietokrzyskie (NUTS 2013),GEO,29.0
+PL330,Swietokrzyski (NUTS 2003),GEO,29.0
+PL331,Kielecki (NUTS 2013),GEO,29.0
+PL332,Sandomiersko-jedrzejowski (NUTS 2013),GEO,29.0
+PL34,Podlaskie (NUTS 2013),GEO,29.0
+PL341,Bialostocko-suwalski (NUTS 2003),GEO,29.0
+PL342,Lomzynski (NUTS 2003),GEO,29.0
+PL343,Bialostocki (NUTS 2013),GEO,29.0
+PL344,Lomzynski (NUTS 2013),GEO,29.0
+PL345,Suwalski (NUTS 2013),GEO,29.0
+PL4,Makroregion północno-zachodni,GEO,29.0
+PL41,Wielkopolskie,GEO,29.0
+PL411,Pilski,GEO,29.0
+PL412,Poznanski (NUTS 2003),GEO,29.0
+PL413,Kaliski (NUTS 2003),GEO,29.0
+PL414,Koniński,GEO,29.0
+PL415,Miasto Poznań,GEO,29.0
+PL416,Kaliski,GEO,29.0
+PL417,Leszczyński,GEO,29.0
+PL418,Poznański,GEO,29.0
+PL42,Zachodniopomorskie,GEO,29.0
+PL421,Szczecinski (NUTS 2003),GEO,29.0
+PL422,Koszalinski (NUTS 2010),GEO,29.0
+PL423,Stargardzki (NUTS 2010),GEO,29.0
+PL424,Miasto Szczecin,GEO,29.0
+PL425,Szczecinski (NUTS 2010),GEO,29.0
+PL426,Koszaliński,GEO,29.0
+PL427,Szczecinecko-pyrzycki,GEO,29.0
+PL428,Szczeciński,GEO,29.0
+PL43,Lubuskie,GEO,29.0
+PL431,Gorzowski,GEO,29.0
+PL432,Zielonogórski,GEO,29.0
+PL5,Makroregion południowo-zachodni,GEO,29.0
+PL51,Dolnośląskie,GEO,29.0
+PL511,Jeleniogórsko-walbrzyski (NUTS 2003),GEO,29.0
+PL512,Legnicki (NUTS 2003),GEO,29.0
+PL513,Wroclawski (NUTS 2003),GEO,29.0
+PL514,Miasto Wrocław,GEO,29.0
+PL515,Jeleniogórski,GEO,29.0
+PL516,Legnicko-głogowski,GEO,29.0
+PL517,Wałbrzyski,GEO,29.0
+PL518,Wrocławski,GEO,29.0
+PL52,Opolskie,GEO,29.0
+PL520,Opolski (NUTS 2003),GEO,29.0
+PL521,Nyski (NUTS 2010),GEO,29.0
+PL522,Opolski (NUTS 2010),GEO,29.0
+PL523,Nyski,GEO,29.0
+PL524,Opolski,GEO,29.0
+PL6,Makroregion północny,GEO,29.0
+PL61,Kujawsko-pomorskie,GEO,29.0
+PL611,Bydgoski (NUTS 2003),GEO,29.0
+PL612,Torunsko-wloclawski (NUTS 2003),GEO,29.0
+PL613,Bydgosko-toruński,GEO,29.0
+PL614,Grudziadzki (NUTS 2010),GEO,29.0
+PL615,Wloclawski (NUTS 2010),GEO,29.0
+PL616,Grudziądzki,GEO,29.0
+PL617,Inowrocławski,GEO,29.0
+PL618,Świecki,GEO,29.0
+PL619,Włocławski,GEO,29.0
+PL62,Warmińsko-mazurskie,GEO,29.0
+PL621,Elbląski,GEO,29.0
+PL622,Olsztyński,GEO,29.0
+PL623,Ełcki,GEO,29.0
+PL63,Pomorskie,GEO,29.0
+PL631,Slupski (NUTS 2010),GEO,29.0
+PL632,Gdanski (NUTS 2003),GEO,29.0
+PL633,Trójmiejski,GEO,29.0
+PL634,Gdański,GEO,29.0
+PL635,Starogardzki (NUTS 2010),GEO,29.0
+PL636,Słupski,GEO,29.0
+PL637,Chojnicki,GEO,29.0
+PL638,Starogardzki,GEO,29.0
+PL7,Makroregion centralny,GEO,29.0
+PL71,Łódzkie,GEO,29.0
+PL711,Miasto Łódź,GEO,29.0
+PL712,Łódzki,GEO,29.0
+PL713,Piotrkowski,GEO,29.0
+PL714,Sieradzki,GEO,29.0
+PL715,Skierniewicki,GEO,29.0
+PL72,Świętokrzyskie,GEO,29.0
+PL721,Kielecki,GEO,29.0
+PL722,Sandomiersko-jędrzejowski,GEO,29.0
+PL8,Makroregion wschodni,GEO,29.0
+PL81,Lubelskie,GEO,29.0
+PL811,Bialski,GEO,29.0
+PL812,Chełmsko-zamojski,GEO,29.0
+PL814,Lubelski,GEO,29.0
+PL815,Puławski,GEO,29.0
+PL82,Podkarpackie,GEO,29.0
+PL821,Krośnieński,GEO,29.0
+PL822,Przemyski,GEO,29.0
+PL823,Rzeszowski,GEO,29.0
+PL824,Tarnobrzeski,GEO,29.0
+PL84,Podlaskie,GEO,29.0
+PL841,Białostocki,GEO,29.0
+PL842,Łomżyński,GEO,29.0
+PL843,Suwalski,GEO,29.0
+PL9,Makroregion województwo mazowieckie,GEO,29.0
+PL91,Warszawski stołeczny,GEO,29.0
+PL911,Miasto Warszawa,GEO,29.0
+PL912,Warszawski wschodni,GEO,29.0
+PL913,Warszawski zachodni,GEO,29.0
+PL92,Mazowiecki regionalny,GEO,29.0
+PL921,Radomski,GEO,29.0
+PL922,Ciechanowski,GEO,29.0
+PL923,Płocki,GEO,29.0
+PL924,Ostrołęcki,GEO,29.0
+PL925,Siedlecki,GEO,29.0
+PL926,Żyrardowski,GEO,29.0
+PL01,Dolnoslaskie (statistical region 2001),GEO,29.0
+PL02,Kujawsko-Pomorskie (statistical region 2001),GEO,29.0
+PL03,Lubelskie (statistical region 2001),GEO,29.0
+PL04,Lubuskie (statistical region 2001),GEO,29.0
+PL05,Lódzkie (statistical region 2001),GEO,29.0
+PL06,Malopolskie (statistical region 2001),GEO,29.0
+PL07,Mazowieckie (statistical region 2001),GEO,29.0
+PL08,Opolskie (statistical region 2001),GEO,29.0
+PL09,Podkarpackie (statistical region 2001),GEO,29.0
+PL0A,Podlaskie (statistical region 2001),GEO,29.0
+PL0B,Pomorskie (statistical region 2001),GEO,29.0
+PL0C,Slaskie (statistical region 2001),GEO,29.0
+PL0D,Swietokrzyskie (statistical region 2001),GEO,29.0
+PL0E,Warminsko-Mazurskie (statistical region 2001),GEO,29.0
+PL0F,Wielkopolskie (statistical region 2001),GEO,29.0
+PL0G,Zachodniopomorskie (statistical region 2001),GEO,29.0
+PLZ,Extra-Regio NUTS 1,GEO,29.0
+PLZZ,Extra-Regio NUTS 2,GEO,29.0
+PLZZZ,Extra-Regio NUTS 3,GEO,29.0
+PL_CAP,Warszawa,GEO,29.0
+PLX,Not regionalised/Unknown NUTS 1,GEO,29.0
+PLXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+PLXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+PT,Portugal,GEO,29.0
+PT1,Continente,GEO,29.0
+PT11,Norte,GEO,29.0
+PT111,Alto Minho,GEO,29.0
+PT112,Cávado,GEO,29.0
+PT113,Ave (NUTS 2010),GEO,29.0
+PT114,Grande Porto (NUTS 2010),GEO,29.0
+PT115,Tâmega (NUTS 2010),GEO,29.0
+PT116,Entre Douro e Vouga (NUTS 2010),GEO,29.0
+PT117,Douro (NUTS 2010),GEO,29.0
+PT118,Alto Trás-os-Montes (NUTS 2010),GEO,29.0
+PT119,Ave,GEO,29.0
+PT11A,Área Metropolitana do Porto,GEO,29.0
+PT11B,Alto Tâmega e Barroso,GEO,29.0
+PT11C,Tâmega e Sousa,GEO,29.0
+PT11D,Douro,GEO,29.0
+PT11E,Terras de Trás-os-Montes,GEO,29.0
+PT11EDM,Entre Douro e Minho,GEO,29.0
+PT12,Centro (PT) (NUTS 1995),GEO,29.0
+PT12BL,Beira Litoral,GEO,29.0
+PT12BI,Beira Interior,GEO,29.0
+PT13,Lisboa e Vale do Tejo (NUTS 1995),GEO,29.0
+PT13RO,Ribatejo e Oeste,GEO,29.0
+PT14,Alentejo (NUTS 1995),GEO,29.0
+PT15,Algarve,GEO,29.0
+PT150,Algarve,GEO,29.0
+PT16,Centro (PT) (NUTS 2021),GEO,29.0
+PT161,Baixo Vouga (NUTS 2010),GEO,29.0
+PT162,Baixo Mondego (NUTS 2010),GEO,29.0
+PT163,Pinhal Litoral (NUTS 2010),GEO,29.0
+PT164,Pinhal Interior Norte (NUTS 2010),GEO,29.0
+PT165,Dão-Lafões (NUTS 2010),GEO,29.0
+PT166,Pinhal Interior Sul (NUTS 2010),GEO,29.0
+PT167,Serra da Estrela (NUTS 2010),GEO,29.0
+PT168,Beira Interior Norte (NUTS 2010),GEO,29.0
+PT169,Beira Interior Sul (NUTS 2010),GEO,29.0
+PT16A,Cova da Beira (NUTS 2010),GEO,29.0
+PT16B,Oeste (NUTS 2021),GEO,29.0
+PT16C,Médio Tejo (NUTS 2010),GEO,29.0
+PT16D,Região de Aveiro (NUTS 2021),GEO,29.0
+PT16E,Região de Coimbra (NUTS 2021),GEO,29.0
+PT16F,Região de Leiria (NUTS 2021),GEO,29.0
+PT16G,Viseu Dão Lafões (NUTS 2021),GEO,29.0
+PT16H,Beira Baixa (NUTS 2021),GEO,29.0
+PT16I,Médio Tejo (NUTS 2021),GEO,29.0
+PT16J,Beiras e Serra da Estrela (NUTS 2021),GEO,29.0
+PT17,Área Metropolitana de Lisboa (NUTS 2021),GEO,29.0
+PT170,Área Metropolitana de Lisboa (NUTS 2021),GEO,29.0
+PT171,Grande Lisboa (NUTS 2010),GEO,29.0
+PT172,Península de Setúbal (NUTS 2010),GEO,29.0
+PT18,Alentejo (NUTS 2021),GEO,29.0
+PT181,Alentejo Litoral (NUTS 2021),GEO,29.0
+PT182,Alto Alentejo (NUTS 2010),GEO,29.0
+PT183,Alentejo Central (NUTS 2010),GEO,29.0
+PT184,Baixo Alentejo (NUTS 2021),GEO,29.0
+PT185,Lezíria do Tejo (NUTS 2021),GEO,29.0
+PT186,Alto Alentejo (NUTS 2021),GEO,29.0
+PT187,Alentejo Central (NUTS 2021),GEO,29.0
+PT19,Centro (PT),GEO,29.0
+PT191,Região de Aveiro,GEO,29.0
+PT192,Região de Coimbra,GEO,29.0
+PT193,Região de Leiria,GEO,29.0
+PT194,Viseu Dão Lafões,GEO,29.0
+PT195,Beira Baixa,GEO,29.0
+PT196,Beiras e Serra da Estrela,GEO,29.0
+PT1A,Grande Lisboa,GEO,29.0
+PT1A0,Grande Lisboa,GEO,29.0
+PT1B,Península de Setúbal,GEO,29.0
+PT1B0,Península de Setúbal,GEO,29.0
+PT1C,Alentejo,GEO,29.0
+PT1C1,Alentejo Litoral,GEO,29.0
+PT1C2,Baixo Alentejo,GEO,29.0
+PT1C3,Alto Alentejo,GEO,29.0
+PT1C4,Alentejo Central,GEO,29.0
+PT1D,Oeste e Vale do Tejo,GEO,29.0
+PT1D1,Oeste,GEO,29.0
+PT1D2,Médio Tejo,GEO,29.0
+PT1D3,Lezíria do Tejo,GEO,29.0
+PT2,Região Autónoma dos Açores,GEO,29.0
+PT20,Região Autónoma dos Açores,GEO,29.0
+PT200,Região Autónoma dos Açores,GEO,29.0
+PT3,Região Autónoma da Madeira,GEO,29.0
+PT30,Região Autónoma da Madeira,GEO,29.0
+PT300,Região Autónoma da Madeira,GEO,29.0
+PTZ,Extra-Regio NUTS 1,GEO,29.0
+PTZZ,Extra-Regio NUTS 2,GEO,29.0
+PTZZZ,Extra-Regio NUTS 3,GEO,29.0
+PT_CAP,Lisboa,GEO,29.0
+PTX,Not regionalised/Unknown NUTS 1,GEO,29.0
+PTXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+PTXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+RO,Romania,GEO,29.0
+RO1,Macroregiunea Unu,GEO,29.0
+RO11,Nord-Vest,GEO,29.0
+RO111,Bihor,GEO,29.0
+RO112,Bistriţa-Năsăud,GEO,29.0
+RO113,Cluj,GEO,29.0
+RO114,Maramureş,GEO,29.0
+RO115,Satu Mare,GEO,29.0
+RO116,Sălaj,GEO,29.0
+RO12,Centru,GEO,29.0
+RO121,Alba,GEO,29.0
+RO122,Braşov,GEO,29.0
+RO123,Covasna,GEO,29.0
+RO124,Harghita,GEO,29.0
+RO125,Mureş,GEO,29.0
+RO126,Sibiu,GEO,29.0
+RO2,Macroregiunea Doi,GEO,29.0
+RO21,Nord-Est,GEO,29.0
+RO211,Bacău,GEO,29.0
+RO212,Botoşani,GEO,29.0
+RO213,Iaşi,GEO,29.0
+RO214,Neamţ,GEO,29.0
+RO215,Suceava,GEO,29.0
+RO216,Vaslui,GEO,29.0
+RO22,Sud-Est,GEO,29.0
+RO221,Brăila,GEO,29.0
+RO222,Buzău,GEO,29.0
+RO223,Constanţa,GEO,29.0
+RO224,Galaţi,GEO,29.0
+RO225,Tulcea,GEO,29.0
+RO226,Vrancea,GEO,29.0
+RO3,Macroregiunea Trei,GEO,29.0
+RO31,Sud-Muntenia,GEO,29.0
+RO311,Argeş,GEO,29.0
+RO312,Călăraşi,GEO,29.0
+RO313,Dâmboviţa,GEO,29.0
+RO314,Giurgiu,GEO,29.0
+RO315,Ialomiţa,GEO,29.0
+RO316,Prahova,GEO,29.0
+RO317,Teleorman,GEO,29.0
+RO32,Bucureşti-Ilfov,GEO,29.0
+RO321,Bucureşti,GEO,29.0
+RO322,Ilfov,GEO,29.0
+RO4,Macroregiunea Patru,GEO,29.0
+RO41,Sud-Vest Oltenia,GEO,29.0
+RO411,Dolj,GEO,29.0
+RO412,Gorj,GEO,29.0
+RO413,Mehedinţi,GEO,29.0
+RO414,Olt,GEO,29.0
+RO415,Vâlcea,GEO,29.0
+RO42,Vest,GEO,29.0
+RO421,Arad,GEO,29.0
+RO422,Caraş-Severin,GEO,29.0
+RO423,Hunedoara,GEO,29.0
+RO424,Timiş,GEO,29.0
+ROZ,Extra-Regio NUTS 1,GEO,29.0
+ROZZ,Extra-Regio NUTS 2,GEO,29.0
+ROZZZ,Extra-Regio NUTS 3,GEO,29.0
+RO0,Romania (statistical region 2002),GEO,29.0
+RO01,Nord-Est (statistical region 2002),GEO,29.0
+RO011,Bacau (statistical region 2002),GEO,29.0
+RO012,Botosani (statistical region 2002),GEO,29.0
+RO013,Iasi (statistical region 2002),GEO,29.0
+RO014,Neamt (statistical region 2002),GEO,29.0
+RO015,Suceava (statistical region 2002),GEO,29.0
+RO016,Vaslui (statistical region 2002),GEO,29.0
+RO02,Sud-Est (statistical region 2002),GEO,29.0
+RO021,Braila (statistical region 2002),GEO,29.0
+RO022,Buzau (statistical region 2002),GEO,29.0
+RO023,Constanta (statistical region 2002),GEO,29.0
+RO024,Galati (statistical region 2002),GEO,29.0
+RO025,Tulcea (statistical region 2002),GEO,29.0
+RO026,Vrancea (statistical region 2002),GEO,29.0
+RO03,Sud (statistical region 2002),GEO,29.0
+RO031,Arges (statistical region 2002),GEO,29.0
+RO032,Calarasi (statistical region 2002),GEO,29.0
+RO033,Dâmbovita (statistical region 2002),GEO,29.0
+RO034,Giurgiu (statistical region 2002),GEO,29.0
+RO035,Ialomita (statistical region 2002),GEO,29.0
+RO036,Prahova (statistical region 2002),GEO,29.0
+RO037,Teleorman (statistical region 2002),GEO,29.0
+RO04,Sud-Vest (statistical region 2002),GEO,29.0
+RO041,Dolj (statistical region 2002),GEO,29.0
+RO042,Gorj (statistical region 2002),GEO,29.0
+RO043,Mehedinti (statistical region 2002),GEO,29.0
+RO044,Olt (statistical region 2002),GEO,29.0
+RO045,Vâlcea (statistical region 2002),GEO,29.0
+RO05,Vest (statistical region 2002),GEO,29.0
+RO051,Arad (statistical region 2002),GEO,29.0
+RO052,Caras-Severin (statistical region 2002),GEO,29.0
+RO053,Hunedoara (statistical region 2002),GEO,29.0
+RO054,Timis (statistical region 2002),GEO,29.0
+RO06,Nord-Vest (statistical region 2002),GEO,29.0
+RO061,Bihor (statistical region 2002),GEO,29.0
+RO062,Bistrita-Nasaud (statistical region 2002),GEO,29.0
+RO063,Cluj (statistical region 2002),GEO,29.0
+RO064,Maramures (statistical region 2002),GEO,29.0
+RO065,Satu Mare (statistical region 2002),GEO,29.0
+RO066,Salaj (statistical region 2002),GEO,29.0
+RO07,Centru (statistical region 2002),GEO,29.0
+RO071,Alba (statistical region 2002),GEO,29.0
+RO072,Brasov (statistical region 2002),GEO,29.0
+RO073,Covasna (statistical region 2002),GEO,29.0
+RO074,Harghita (statistical region 2002),GEO,29.0
+RO075,Mures (statistical region 2002),GEO,29.0
+RO076,Sibiu (statistical region 2002),GEO,29.0
+RO08,Bucuresti (statistical region 2002),GEO,29.0
+RO081,Bucuresti (capital) (statistical region 2002),GEO,29.0
+RO082,Ilfov (statistical region 2002),GEO,29.0
+RO_CAP,Bucuresti,GEO,29.0
+ROX,Not regionalised/Unknown NUTS 1,GEO,29.0
+ROXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+ROXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+SI,Slovenia,GEO,29.0
+SI0,Slovenija,GEO,29.0
+SI03,Vzhodna Slovenija,GEO,29.0
+SI031,Pomurska,GEO,29.0
+SI032,Podravska,GEO,29.0
+SI033,Koroška,GEO,29.0
+SI034,Savinjska,GEO,29.0
+SI035,Zasavska,GEO,29.0
+SI036,Posavska,GEO,29.0
+SI037,Jugovzhodna Slovenija,GEO,29.0
+SI038,Primorsko-notranjska,GEO,29.0
+SI01,Vzhodna Slovenija (NUTS 2010),GEO,29.0
+SI011,Pomurska (NUTS 2010),GEO,29.0
+SI012,Podravska (NUTS 2010),GEO,29.0
+SI013,Koroska (NUTS 2010),GEO,29.0
+SI014,Savinjska (NUTS 2010),GEO,29.0
+SI015,Zasavska (NUTS 2010),GEO,29.0
+SI016,Spodnjeposavska (NUTS 2010),GEO,29.0
+SI017,Jugovzhodna Slovenija (NUTS 2010),GEO,29.0
+SI018,Notranjsko-kraska (NUTS 2010),GEO,29.0
+SI04,Zahodna Slovenija,GEO,29.0
+SI041,Osrednjeslovenska,GEO,29.0
+SI042,Gorenjska,GEO,29.0
+SI043,Goriška,GEO,29.0
+SI044,Obalno-kraška,GEO,29.0
+SI02,Zahodna Slovenija (NUTS 2010),GEO,29.0
+SI021,Osrednjeslovenska (NUTS 2010),GEO,29.0
+SI022,Gorenjska (NUTS 2010),GEO,29.0
+SI023,Goriska (NUTS 2010),GEO,29.0
+SI024,Obalno-kraska (NUTS 2010),GEO,29.0
+SIZ,Extra-Regio NUTS 1,GEO,29.0
+SIZZ,Extra-Regio NUTS 2,GEO,29.0
+SIZZZ,Extra-Regio NUTS 3,GEO,29.0
+SI_CAP,Ljubljana,GEO,29.0
+SIX,Not regionalised/Unknown NUTS 1,GEO,29.0
+SIXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+SIXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+SI_POD1,Podravje - Stajerska Slovenija,GEO,29.0
+SI_POD2,Podravje - Prekmurje,GEO,29.0
+SI_POS1,Posavje - Dolenjska,GEO,29.0
+SI_POS2,Posavje - Bela krajina,GEO,29.0
+SI_POS3,Posavje - Bizeljsko Sremic,GEO,29.0
+SI_PRI1,Primorje - Kras,GEO,29.0
+SI_PRI2,Primorje - Slovenska Istra,GEO,29.0
+SI_PRI3,Primorje - Vipavska dolina (Vipava),GEO,29.0
+SI_PRI4,Primorje - Goriska brda (Brda),GEO,29.0
+SI_OUTW,Outside wine-growing districts,GEO,29.0
+SK,Slovakia,GEO,29.0
+SK0,Slovensko,GEO,29.0
+SK01,Bratislavský kraj,GEO,29.0
+SK010,Bratislavský kraj,GEO,29.0
+SK02,Západné Slovensko,GEO,29.0
+SK021,Trnavský kraj,GEO,29.0
+SK022,Trenčiansky kraj,GEO,29.0
+SK023,Nitriansky kraj,GEO,29.0
+SK03,Stredné Slovensko,GEO,29.0
+SK031,Žilinský kraj,GEO,29.0
+SK032,Banskobystrický kraj,GEO,29.0
+SK04,Východné Slovensko,GEO,29.0
+SK041,Prešovský kraj,GEO,29.0
+SK042,Košický kraj,GEO,29.0
+SKZ,Extra-Regio NUTS 1,GEO,29.0
+SKZZ,Extra-Regio NUTS 2,GEO,29.0
+SKZZZ,Extra-Regio NUTS 3,GEO,29.0
+SK_CAP,Bratislava,GEO,29.0
+SKX,Not regionalised/Unknown NUTS 1,GEO,29.0
+SKXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+SKXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+SK_MAL,Malokarpatská,GEO,29.0
+SK_JUZ,Juznoslovenská,GEO,29.0
+SK_STR,Stredoslovenská,GEO,29.0
+SK_NIT,Nitrianska,GEO,29.0
+SK_VYC,Východoslovenská,GEO,29.0
+SK_TOK,Tokajská,GEO,29.0
+FI,Finland,GEO,29.0
+FI1,Manner-Suomi,GEO,29.0
+FI11_12_2,"Uusimaa, Etelä-Suomi, Åland (NUTS 1995)",GEO,29.0
+FI11,Uusimaa (NUTS 1995),GEO,29.0
+FI12,Etelä-Suomi (NUTS 1995),GEO,29.0
+FI13,Itä-Suomi (NUTS 2006),GEO,29.0
+FI131,Etelä-Savo (NUTS 2006),GEO,29.0
+FI132,Pohjois-Savo (NUTS 2006),GEO,29.0
+FI133,Pohjois-Karjala (NUTS 2006),GEO,29.0
+FI134,Kainuu (NUTS 2006),GEO,29.0
+FI14,Väli-Suomi (NUTS 1995),GEO,29.0
+FI15,Pohjois-Suomi (NUTS 1995),GEO,29.0
+FI16,Uusimaa (suuralue)(NUTS 1995),GEO,29.0
+FI18_20,"Etelä-Suomi, Åland (NUTS 2006)",GEO,29.0
+FI18,Etelä-Suomi (NUTS 2006),GEO,29.0
+FI181_182,"Uusimaa, Itä-Uusimaa (NUTS 2006)",GEO,29.0
+FI181,Uusimaa (NUTS 2006),GEO,29.0
+FI182,Itä-Uusimaa (NUTS 2006),GEO,29.0
+FI183,Varsinais-Suomi (NUTS 2006),GEO,29.0
+FI184,Kanta-Häme (NUTS 2006),GEO,29.0
+FI185,Päijät-Häme (NUTS 2006),GEO,29.0
+FI186,Kymenlaakso (NUTS 2006),GEO,29.0
+FI187,Etelä-Karjala (NUTS 2006),GEO,29.0
+FI19_20,"Länsi-Suomi, Åland",GEO,29.0
+FI19,Länsi-Suomi,GEO,29.0
+FI191,Satakunta (NUTS 2003),GEO,29.0
+FI192,Pirkanmaa (NUTS 2003),GEO,29.0
+FI193,Keski-Suomi (NUTS 2021),GEO,29.0
+FI194,Etelä-Pohjanmaa (NUTS 2021),GEO,29.0
+FI195,Pohjanmaa (NUTS 2021),GEO,29.0
+FI196,Satakunta,GEO,29.0
+FI197,Pirkanmaa (NUTS 2021),GEO,29.0
+FI198,Keski-Suomi,GEO,29.0
+FI199,Etelä-Pohjanmaa,GEO,29.0
+FI19A,Pohjanmaa,GEO,29.0
+FI19B,Pirkanmaa,GEO,29.0
+FI1A,Pohjois-Suomi (NUTS 2006),GEO,29.0
+FI1A1,Keski-Pohjanmaa (NUTS 2006),GEO,29.0
+FI1A2,Pohjois-Pohjanmaa (NUTS 2006),GEO,29.0
+FI1A3,Lappi (NUTS 2006),GEO,29.0
+FI1B,Helsinki-Uusimaa,GEO,29.0
+FI1B1,Helsinki-Uusimaa,GEO,29.0
+FI1C,Etelä-Suomi,GEO,29.0
+FI1C1,Varsinais-Suomi,GEO,29.0
+FI1C2,Kanta-Häme,GEO,29.0
+FI1C3,Päijät-Häme (NUTS 2021),GEO,29.0
+FI1C4,Kymenlaakso (NUTS 2021),GEO,29.0
+FI1C5,Etelä-Karjala,GEO,29.0
+FI1C6,Päijät-Häme,GEO,29.0
+FI1C7,Kymenlaakso,GEO,29.0
+FI1D,Pohjois- ja Itä-Suomi,GEO,29.0
+FI1D1,Etelä-Savo (NUTS 2021),GEO,29.0
+FI1D2,Pohjois-Savo (NUTS 2021),GEO,29.0
+FI1D3,Pohjois-Karjala (NUTS 2021),GEO,29.0
+FI1D4,Kainuu (NUTS 2013),GEO,29.0
+FI1D5,Keski-Pohjanmaa,GEO,29.0
+FI1D6,Pohjois-Pohjanmaa (NUTS 2013),GEO,29.0
+FI1D7,Lappi,GEO,29.0
+FI1D8,Kainuu,GEO,29.0
+FI1D9,Pohjois-Pohjanmaa,GEO,29.0
+FI1DA,Etelä-Savo,GEO,29.0
+FI1DB,Pohjois-Savo,GEO,29.0
+FI1DC,Pohjois-Karjala,GEO,29.0
+FI2,Åland,GEO,29.0
+FI20,Åland,GEO,29.0
+FI200,Åland,GEO,29.0
+FIZ,Extra-Regio NUTS 1,GEO,29.0
+FIZZ,Extra-Regio NUTS 2,GEO,29.0
+FIZZZ,Extra-Regio NUTS 3,GEO,29.0
+FI_CAP,Helsinki,GEO,29.0
+FIX,Not regionalised/Unknown NUTS 1,GEO,29.0
+FIXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+FIXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+FI_NAL,"Finland, not allocated",GEO,29.0
+SE,Sweden,GEO,29.0
+SE1,Östra Sverige,GEO,29.0
+SE11,Stockholm,GEO,29.0
+SE110,Stockholms län,GEO,29.0
+SE12,Östra Mellansverige,GEO,29.0
+SE121,Uppsala län,GEO,29.0
+SE122,Södermanlands län,GEO,29.0
+SE123,Östergötlands län,GEO,29.0
+SE124,Örebro län,GEO,29.0
+SE125,Västmanlands län,GEO,29.0
+SE2,Södra Sverige,GEO,29.0
+SE21,Småland med öarna,GEO,29.0
+SE211,Jönköpings län,GEO,29.0
+SE212,Kronobergs län,GEO,29.0
+SE213,Kalmar län,GEO,29.0
+SE214,Gotlands län,GEO,29.0
+SE22,Sydsverige,GEO,29.0
+SE221,Blekinge län,GEO,29.0
+SE224,Skåne län,GEO,29.0
+SE23,Västsverige,GEO,29.0
+SE231,Hallands län,GEO,29.0
+SE232,Västra Götalands län,GEO,29.0
+SE3,Norra Sverige,GEO,29.0
+SE31,Norra Mellansverige,GEO,29.0
+SE311,Värmlands län,GEO,29.0
+SE312,Dalarnas län,GEO,29.0
+SE313,Gävleborgs län,GEO,29.0
+SE32,Mellersta Norrland,GEO,29.0
+SE321,Västernorrlands län,GEO,29.0
+SE322,Jämtlands län,GEO,29.0
+SE33,Övre Norrland,GEO,29.0
+SE331,Västerbottens län,GEO,29.0
+SE332,Norrbottens län,GEO,29.0
+SEZ,Extra-Regio NUTS 1,GEO,29.0
+SEZZ,Extra-Regio NUTS 2,GEO,29.0
+SEZZZ,Extra-Regio NUTS 3,GEO,29.0
+SE021,Uppsala län (NUTS 2003),GEO,29.0
+SE025,Västmanlands län (NUTS 2003),GEO,29.0
+SE03,Småland med öarna (NUTS 1995),GEO,29.0
+SE05,Västsverige (NUTS 1995),GEO,29.0
+SE_CAP,Stockholm,GEO,29.0
+SEX,Not regionalised/Unknown NUTS 1,GEO,29.0
+SEXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+SEXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+BLEU,Belgo-Luxembourg Economic Union,GEO,29.0
+BAL,Baltic countries,GEO,29.0
+CHUNNEL,Channel Tunnel,GEO,29.0
+EU_NEU,EU countries and non-EU countries (aggregate changing according to the context),GEO,29.0
+EU27_2020_NEU27_2020,EU27 countries (from 2020) and non-EU27 countries (from 2020),GEO,29.0
+EU28_NEU28,EU28 countries (2013-2020) and non-EU28 countries (2013-2020),GEO,29.0
+EU27_2020_NEA21,EU27 countries (from 2020) not in EA21 (from 2026) - 6 countries,GEO,29.0
+EU27_2020_NEA20,EU27 countries (from 2020) not in EA20 (2023-2025) - 7 countries,GEO,29.0
+EU27_2020_NEA21_X_DK_SE,"EU27 countries (from 2020) not in EA21 (from 2026), except Denmark and Sweden",GEO,29.0
+EU27_2020_NEA20_X_DK_SE,"EU27 countries (from 2020) not in EA20 (2023-2025), except Denmark and Sweden",GEO,29.0
+EU27_2020_NEA19,EU27 countries (from 2020) not in EA19 (2015-2022) - 8 countries,GEO,29.0
+NMS_NEA20,New Member States not in EA20 (from 2023) - 5 countries,GEO,29.0
+NMS_NEA19,New Member States not in EA19 (from 2015) - 6 countries,GEO,29.0
+EU_OTH,Other EU countries,GEO,29.0
+EU25_OTH,Other EU25 countries (2004-2006),GEO,29.0
+EU15_OTH,Other EU15 countries (1995-2004),GEO,29.0
+INT_EU,Intra-EU,GEO,29.0
+INT_EU27_2020,Intra-EU27 (from 2020),GEO,29.0
+INT_EU28,Intra-EU28 (2013-2020),GEO,29.0
+INT_EU27_2007,Intra-EU27 (2007-2013),GEO,29.0
+INT_EU25,Intra-EU25 (2004-2006),GEO,29.0
+INT_EU15,Intra-EU15 (1995-2004),GEO,29.0
+INT_NMS10,Intra-New Member States - 10 countries (2004-2006),GEO,29.0
+INT_NMS12,Intra-New Member States - 12 countries (2007-2013),GEO,29.0
+INT_EA,Intra-euro area,GEO,29.0
+INT_EU_NAL,"Intra-EU, not allocated",GEO,29.0
+INT_EU15_NAL,"Intra-EU15 (1995-2004), not allocated",GEO,29.0
+INT_EA_NAL,"Intra-euro area, not allocated",GEO,29.0
+EU27_2020_EFTA_FOR,EU27 countries (from 2020) or EFTA countries except reporting country,GEO,29.0
+EU28_EFTA_FOR,EU28 countries (2013-2020) or EFTA countries except reporting country,GEO,29.0
+EU_FOR,EU-countries except reporting country,GEO,29.0
+EU27_2020_FOR,EU27 countries (from 2020) except reporting country,GEO,29.0
+EU28_FOR,EU28 countries (2013-2020) except reporting country,GEO,29.0
+EU27_2007_FOR,EU27 countries (2007-2013) except reporting country,GEO,29.0
+EU25_FOR,EU25 countries (2004-2006) except reporting country,GEO,29.0
+EU15_FOR,EU15 countries (1995-2004) except reporting country,GEO,29.0
+EU12_FOR,EU12 countries (1986-1994) except reporting country,GEO,29.0
+EEA,"European Economic Area (EEA18-1995, EEA28-2004, EEA30-2007, EEA31-2013, EEA30-2020)",GEO,29.0
+EEA30_2020,"European Economic Area (EU27 from 2020 and IS, LI, NO)",GEO,29.0
+EEA31,"European Economic Area (EU28 - 2013-2020 and IS, LI, NO)",GEO,29.0
+EEA30_2007,"European Economic Area (EU27 - 2007-2013 and IS, LI, NO)",GEO,29.0
+EEA28,"European Economic Area (EU25 - 2004-2006 and IS, LI, NO)",GEO,29.0
+EEA18,"European Economic Area (EU15 - 1995-2004 and IS, LI, NO)",GEO,29.0
+EEA_X_LI,European Economic Area except Liechtenstein,GEO,29.0
+EEA_NEU,EEA-countries except the EU-countries,GEO,29.0
+EEA18_OTH,"Other European Economic Area (EU15 - 1995-2004 and IS, LI, NO)",GEO,29.0
+EFTA,European Free Trade Association,GEO,29.0
+EFTA_X_LI,European Free Trade Association except Liechtenstein,GEO,29.0
+IS,Iceland,GEO,29.0
+IS0,Ísland,GEO,29.0
+IS00,Ísland,GEO,29.0
+IS001,Höfuðborgarsvæði,GEO,29.0
+IS002,Landsbyggð,GEO,29.0
+ISZ,Extra-Regio level 1,GEO,29.0
+ISZZ,Extra-Regio level 2,GEO,29.0
+ISZZZ,Extra-Regio level 3,GEO,29.0
+IS_CAP,Reykjavik,GEO,29.0
+ISX,Not regionalised/Unknown level 1,GEO,29.0
+ISXX,Not regionalised/Unknown level 2,GEO,29.0
+ISXXX,Not regionalised/Unknown level 3,GEO,29.0
+CH_LI,Switzerland and Liechtenstein,GEO,29.0
+LI,Liechtenstein,GEO,29.0
+LI0,Liechtenstein,GEO,29.0
+LI00,Liechtenstein,GEO,29.0
+LI000,Liechtenstein,GEO,29.0
+LIZ,Extra-Regio level 1,GEO,29.0
+LIZZ,Extra-Regio level 2,GEO,29.0
+LIZZZ,Extra-Regio level 3,GEO,29.0
+LI_CAP,Vaduz,GEO,29.0
+LIX,Not regionalised/Unknown level 1,GEO,29.0
+LIXX,Not regionalised/Unknown level 2,GEO,29.0
+LIXXX,Not regionalised/Unknown level 3,GEO,29.0
+NO,Norway,GEO,29.0
+NO0,Norge,GEO,29.0
+NO01_02_031-033,"Østlandet (Oslo og Akershus, Hedmark og Oppland, Østfold, Buskerud, Vestfold) (statistical region 2016)",GEO,29.0
+NO01,Oslo og Akershus (statistical region 2016),GEO,29.0
+NO011,Oslo (statistical region 2016),GEO,29.0
+NO012,Akershus (statistical region 2016),GEO,29.0
+NO02,Innlandet,GEO,29.0
+NO020,Innlandet,GEO,29.0
+NO021,Hedmark (statistical region 2016),GEO,29.0
+NO022,Oppland (statistical region 2016),GEO,29.0
+NO03,Sør-Østlandet (statistical region 2016),GEO,29.0
+NO031,Østfold (statistical region 2016),GEO,29.0
+NO032,Buskerud (statistical region 2016),GEO,29.0
+NO033,Vestfold (statistical region 2016),GEO,29.0
+NO034_041_042,"Telemark, Aust-Agder, Vest-Agder (statistical region 2016)",GEO,29.0
+NO034,Telemark (statistical region 2016),GEO,29.0
+NO04,Agder og Rogaland (statistical region 2016),GEO,29.0
+NO041,Aust-Agder (statistical region 2016),GEO,29.0
+NO042,Vest-Agder (statistical region 2016),GEO,29.0
+NO043,Rogaland (statistical region 2016),GEO,29.0
+NO05,Vestlandet (statistical region 2016),GEO,29.0
+NO051,Hordaland (statistical region 2016),GEO,29.0
+NO052,Sogn og Fjordane (statistical region 2016),GEO,29.0
+NO053,Møre og Romsdal (statistical region 2016),GEO,29.0
+NO06,Trøndelag,GEO,29.0
+NO060,Trøndelag/Trööndelage,GEO,29.0
+NO061,Sør-Trøndelag (statistical region 2016),GEO,29.0
+NO062,Nord-Trøndelag (statistical region 2016),GEO,29.0
+NO07,Nord-Norge,GEO,29.0
+NO071,Nordland/Nordlánnda,GEO,29.0
+NO072,Troms/Romsa/Tromssa,GEO,29.0
+NO073,Finnmark/Finnmárku/Finmarkku,GEO,29.0
+NO074,Troms og Finnmark/Romsa ja Finnmárku/Tromssa ja Finmarkku (statistical region 2021),GEO,29.0
+NO08,Oslo og Viken,GEO,29.0
+NO081,Oslo,GEO,29.0
+NO082,Viken (statistical region 2021),GEO,29.0
+NO083,Østfold,GEO,29.0
+NO084,Akershus,GEO,29.0
+NO085,Buskerud,GEO,29.0
+NO09,Agder og Sør-Østlandet,GEO,29.0
+NO091,Vestfold og Telemark (statistical region 2021),GEO,29.0
+NO092,Agder,GEO,29.0
+NO093,Vestfold,GEO,29.0
+NO094,Telemark,GEO,29.0
+NO0A,Vestlandet,GEO,29.0
+NO0A1,Rogaland,GEO,29.0
+NO0A2,Vestland,GEO,29.0
+NO0A3,Møre og Romsdal,GEO,29.0
+NO0B,Svalbard og Jan Mayen,GEO,29.0
+NO0B1,Jan Mayen,GEO,29.0
+NO0B2,Svalbard,GEO,29.0
+NOZ,Extra-Regio level 1,GEO,29.0
+NOZZ,Extra-Regio level 2,GEO,29.0
+NOZZZ,Extra-Regio level 3,GEO,29.0
+NO_CAP,Oslo,GEO,29.0
+NOX,Not regionalised/Unknown level 1,GEO,29.0
+NOXX,Not regionalised/Unknown level 2,GEO,29.0
+NOXXX,Not regionalised/Unknown level 3,GEO,29.0
+CH,Switzerland,GEO,29.0
+CH0,Schweiz/Suisse/Svizzera,GEO,29.0
+CH01,Région lémanique,GEO,29.0
+CH011,Vaud,GEO,29.0
+CH012,Valais / Wallis,GEO,29.0
+CH013,Genève,GEO,29.0
+CH02,Espace Mittelland,GEO,29.0
+CH021,Bern / Berne,GEO,29.0
+CH022,Fribourg / Freiburg,GEO,29.0
+CH023,Solothurn,GEO,29.0
+CH024,Neuchâtel,GEO,29.0
+CH025,Jura,GEO,29.0
+CH03,Nordwestschweiz,GEO,29.0
+CH031,Basel-Stadt,GEO,29.0
+CH032,Basel-Landschaft,GEO,29.0
+CH033,Aargau,GEO,29.0
+CH04,Zürich,GEO,29.0
+CH040,Zürich,GEO,29.0
+CH05,Ostschweiz,GEO,29.0
+CH051,Glarus,GEO,29.0
+CH052,Schaffhausen,GEO,29.0
+CH053,Appenzell Ausserrhoden,GEO,29.0
+CH054,Appenzell Innerrhoden,GEO,29.0
+CH055,St. Gallen,GEO,29.0
+CH056,Graubünden / Grigioni / Grischun,GEO,29.0
+CH057,Thurgau,GEO,29.0
+CH06,Zentralschweiz,GEO,29.0
+CH061,Luzern,GEO,29.0
+CH062,Uri,GEO,29.0
+CH063,Schwyz,GEO,29.0
+CH064,Obwalden,GEO,29.0
+CH065,Nidwalden,GEO,29.0
+CH066,Zug,GEO,29.0
+CH07,Ticino,GEO,29.0
+CH070,Ticino,GEO,29.0
+CHZ,Extra-Regio level 1,GEO,29.0
+CHZZ,Extra-Regio level 2,GEO,29.0
+CHZZZ,Extra-Regio level 3,GEO,29.0
+CH_CAP,Bern,GEO,29.0
+CH_DEL,Genève,GEO,29.0
+CHX,Not regionalised/Unknown level 1,GEO,29.0
+CHXX,Not regionalised/Unknown level 2,GEO,29.0
+CHXXX,Not regionalised/Unknown level 3,GEO,29.0
+EFTA_FOR,European Free Trade Association except reporting country,GEO,29.0
+EFTA_OTH,Other European Free Trade Association countries,GEO,29.0
+UK,United Kingdom,GEO,29.0
+UKC-M,Great Britain,GEO,29.0
+UKC-L,England and Wales,GEO,29.0
+UKC,North East (UK) (NUTS 2021),GEO,29.0
+UKC1,Tees Valley and Durham (NUTS 2021),GEO,29.0
+UKC11,Hartlepool and Stockton-on-Tees (NUTS 2021),GEO,29.0
+UKC12,South Teesside (NUTS 2021),GEO,29.0
+UKC13,Darlington (NUTS 2021),GEO,29.0
+UKC14,Durham CC (NUTS 2021),GEO,29.0
+UKC2,Northumberland and Tyne and Wear (NUTS 2021),GEO,29.0
+UKC21,Northumberland (NUTS 2021),GEO,29.0
+UKC22,Tyneside (NUTS 2021),GEO,29.0
+UKC23,Sunderland (NUTS 2021),GEO,29.0
+UKD,North West (UK) (NUTS 2021),GEO,29.0
+UKD1,Cumbria (NUTS 2021),GEO,29.0
+UKD11,West Cumbria (NUTS 2021),GEO,29.0
+UKD12,East Cumbria (NUTS 2021),GEO,29.0
+UKD2,Cheshire (NUTS 2006),GEO,29.0
+UKD21,Halton and Warrington (NUTS 2006),GEO,29.0
+UKD22,Cheshire CC (NUTS 2006),GEO,29.0
+UKD3-D5,"Greater Manchester, Lancashire, Merseyside (NUTS 2006)",GEO,29.0
+UKD3,Greater Manchester (NUTS 2021),GEO,29.0
+UKD31,Greater Manchester South (NUTS 2010),GEO,29.0
+UKD32,Greater Manchester North (NUTS 2010),GEO,29.0
+UKD33,Manchester (NUTS 2021),GEO,29.0
+UKD34,Greater Manchester South West (NUTS 2021),GEO,29.0
+UKD35,Greater Manchester South East (NUTS 2021),GEO,29.0
+UKD36,Greater Manchester North West (NUTS 2021),GEO,29.0
+UKD37,Greater Manchester North East (NUTS 2021),GEO,29.0
+UKD4,Lancashire (NUTS 2021),GEO,29.0
+UKD41,Blackburn with Darwen (NUTS 2021),GEO,29.0
+UKD42,Blackpool (NUTS 2021),GEO,29.0
+UKD43,Lancashire CC (NUTS 2010),GEO,29.0
+UKD44,Lancaster & Wyre (NUTS 2021),GEO,29.0
+UKD45,Mid Lancashire (NUTS 2021),GEO,29.0
+UKD46,East Lancashire (NUTS 2021),GEO,29.0
+UKD47,Chorley & West Lancashire (NUTS 2021),GEO,29.0
+UKD5,Merseyside (NUTS 2006),GEO,29.0
+UKD51,East Merseyside (NUTS 2006),GEO,29.0
+UKD52,Liverpool (NUTS 2006),GEO,29.0
+UKD53,Sefton (NUTS 2006),GEO,29.0
+UKD54,Wirral (NUTS 2006),GEO,29.0
+UKD6,Cheshire (NUTS 2021),GEO,29.0
+UKD61,Warrington (NUTS 2021),GEO,29.0
+UKD62,Cheshire East (NUTS 2021),GEO,29.0
+UKD63,Cheshire West and Chester (NUTS 2021),GEO,29.0
+UKD7,Merseyside (NUTS 2021),GEO,29.0
+UKD71,East Merseyside (NUTS 2021),GEO,29.0
+UKD72,Liverpool (NUTS 2021),GEO,29.0
+UKD73,Sefton (NUTS 2021),GEO,29.0
+UKD74,Wirral (NUTS 2021),GEO,29.0
+UKE,Yorkshire and The Humber (NUTS 2021),GEO,29.0
+UKE1,East Yorkshire and Northern Lincolnshire (NUTS 2021),GEO,29.0
+UKE11,"Kingston upon Hull, City of (NUTS 2021)",GEO,29.0
+UKE12,East Riding of Yorkshire (NUTS 2021),GEO,29.0
+UKE13,North and North East Lincolnshire (NUTS 2021),GEO,29.0
+UKE2,North Yorkshire (NUTS 2021),GEO,29.0
+UKE21,York (NUTS 2021),GEO,29.0
+UKE22,North Yorkshire CC (NUTS 2021),GEO,29.0
+UKE3_E4,South and West Yorkshire (NUTS 2021),GEO,29.0
+UKE3,South Yorkshire (NUTS 2021),GEO,29.0
+UKE31,"Barnsley, Doncaster and Rotherham (NUTS 2021)",GEO,29.0
+UKE32,Sheffield (NUTS 2021),GEO,29.0
+UKE4,West Yorkshire (NUTS 2021),GEO,29.0
+UKE41,Bradford (NUTS 2021),GEO,29.0
+UKE42,Leeds (NUTS 2021),GEO,29.0
+UKE43,"Calderdale, Kirklees and Wakefield (NUTS 2006)",GEO,29.0
+UKE44,Calderdale and Kirklees (NUTS 2021),GEO,29.0
+UKE45,Wakefield (NUTS 2021),GEO,29.0
+UKF,East Midlands (UK) (NUTS 2021),GEO,29.0
+UKF1,Derbyshire and Nottinghamshire (NUTS 2021),GEO,29.0
+UKF11,Derby (NUTS 2021),GEO,29.0
+UKF12,East Derbyshire (NUTS 2021),GEO,29.0
+UKF13,South and West Derbyshire (NUTS 2021),GEO,29.0
+UKF14,Nottingham (NUTS 2021),GEO,29.0
+UKF15,North Nottinghamshire (NUTS 2021),GEO,29.0
+UKF16,South Nottinghamshire (NUTS 2021),GEO,29.0
+UKF2,"Leicestershire, Rutland and Northamptonshire (NUTS 2021)",GEO,29.0
+UKF21,Leicester (NUTS 2021),GEO,29.0
+UKF22,Leicestershire CC and Rutland (NUTS 2021),GEO,29.0
+UKF23,Northamptonshire (NUTS 2006),GEO,29.0
+UKF24,West Northamptonshire (NUTS 2021),GEO,29.0
+UKF25,North Northamptonshire (NUTS 2021),GEO,29.0
+UKF3,Lincolnshire (NUTS 2021),GEO,29.0
+UKF30,Lincolnshire (NUTS 2021),GEO,29.0
+UKG,West Midlands (UK) (NUTS 2021),GEO,29.0
+UKG1_G3,"Herefordshire, Worcestershire and Warwickshire, West Midlands (NUTS 2021)",GEO,29.0
+UKG1,"Herefordshire, Worcestershire and Warwickshire (NUTS 2021)",GEO,29.0
+UKG11,"Herefordshire, County of (NUTS 2021)",GEO,29.0
+UKG12,Worcestershire (NUTS 2021),GEO,29.0
+UKG13,Warwickshire (NUTS 2021),GEO,29.0
+UKG2,Shropshire and Staffordshire (NUTS 2021),GEO,29.0
+UKG21,Telford and Wrekin (NUTS 2021),GEO,29.0
+UKG22,Shropshire CC (NUTS 2021),GEO,29.0
+UKG23,Stoke-on-Trent (NUTS 2021),GEO,29.0
+UKG24,Staffordshire CC (NUTS 2021),GEO,29.0
+UKG3,West Midlands (NUTS 2021),GEO,29.0
+UKG31,Birmingham (NUTS 2021),GEO,29.0
+UKG32,Solihull (NUTS 2021),GEO,29.0
+UKG33,Coventry (NUTS 2021),GEO,29.0
+UKG34,Dudley and Sandwell (NUTS 2006),GEO,29.0
+UKG35,Walsall and Wolverhampton (NUTS 2006),GEO,29.0
+UKG36,Dudley (NUTS 2021),GEO,29.0
+UKG37,Sandwell (NUTS 2021),GEO,29.0
+UKG38,Walsall (NUTS 2021),GEO,29.0
+UKG39,Wolverhampton (NUTS 2021),GEO,29.0
+UKH,East of England (NUTS 2021),GEO,29.0
+UKH1,East Anglia (NUTS 2021),GEO,29.0
+UKH11,Peterborough (NUTS 2021),GEO,29.0
+UKH12,Cambridgeshire CC (NUTS 2021),GEO,29.0
+UKH13,Norfolk (NUTS 2010),GEO,29.0
+UKH14,Suffolk (NUTS 2021),GEO,29.0
+UKH15,Norwich & East Norfolk (NUTS 2021),GEO,29.0
+UKH16,North & West Norfolk (NUTS 2021),GEO,29.0
+UKH17,Breckland & South Norfolk (NUTS 2021),GEO,29.0
+UKH2,Bedfordshire and Hertfordshire (NUTS 2021),GEO,29.0
+UKH21,Luton (NUTS 2021),GEO,29.0
+UKH22,Bedfordshire CC (NUTS 2006),GEO,29.0
+UKH23,Hertfordshire (NUTS 2021),GEO,29.0
+UKH24,Bedford (NUTS 2021),GEO,29.0
+UKH25,Central Bedfordshire (NUTS 2021),GEO,29.0
+UKH3,Essex (NUTS 2021),GEO,29.0
+UKH31,Southend-on-Sea (NUTS 2021),GEO,29.0
+UKH32,Thurrock (NUTS 2021),GEO,29.0
+UKH33,Essex CC (NUTS 2010),GEO,29.0
+UKH34,Essex Haven Gateway (NUTS 2021),GEO,29.0
+UKH35,West Essex (NUTS 2021),GEO,29.0
+UKH36,Heart of Essex (NUTS 2021),GEO,29.0
+UKH37,Essex Thames Gateway (NUTS 2021),GEO,29.0
+UKI_J,"London, South East (NUTS 2021)",GEO,29.0
+UKI_J1,"London, Berkshire, Buckinghamshire and Oxfordshire (NUTS 2021)",GEO,29.0
+UKI,London (NUTS 2021),GEO,29.0
+UKI1,Inner London (NUTS 2010),GEO,29.0
+UKI11,Inner London - West (NUTS 2010),GEO,29.0
+UKI12,Inner London - East (NUTS 2010),GEO,29.0
+UKI2,Outer London (NUTS 2010),GEO,29.0
+UKI21,Outer London - East and North East (NUTS 2010),GEO,29.0
+UKI22,Outer London - South (NUTS 2010),GEO,29.0
+UKI23,Outer London - West and North West (NUTS 2010),GEO,29.0
+UKI3,Inner London - West (NUTS 2021),GEO,29.0
+UKI31,Camden & City of London (NUTS 2021),GEO,29.0
+UKI32,Westminster (NUTS 2021),GEO,29.0
+UKI33,Kensington and Chelsea & Hammersmith and Fulham (NUTS 2021),GEO,29.0
+UKI34,Wandsworth (NUTS 2021),GEO,29.0
+UKI4,Inner London - East (NUTS 2021),GEO,29.0
+UKI41,Hackney & Newham (NUTS 2021),GEO,29.0
+UKI42,Tower Hamlets (NUTS 2021),GEO,29.0
+UKI43,Haringey & Islington (NUTS 2021),GEO,29.0
+UKI44,Lewisham & Southwark (NUTS 2021),GEO,29.0
+UKI45,Lambeth (NUTS 2021),GEO,29.0
+UKI5,Outer London - East and North East (NUTS 2021),GEO,29.0
+UKI51,Bexley & Greenwich (NUTS 2021),GEO,29.0
+UKI52,Barking & Dagenham and Havering (NUTS 2021),GEO,29.0
+UKI53,Redbridge & Waltham Forest (NUTS 2021),GEO,29.0
+UKI54,Enfield (NUTS 2021),GEO,29.0
+UKI6,Outer London - South (NUTS 2021),GEO,29.0
+UKI61,Bromley (NUTS 2021),GEO,29.0
+UKI62,Croydon (NUTS 2021),GEO,29.0
+UKI63,"Merton, Kingston upon Thames & Sutton (NUTS 2021)",GEO,29.0
+UKI7,Outer London - West and North West (NUTS 2021),GEO,29.0
+UKI71,Barnet (NUTS 2021),GEO,29.0
+UKI72,Brent (NUTS 2021),GEO,29.0
+UKI73,Ealing (NUTS 2021),GEO,29.0
+UKI74,Harrow & Hillingdon (NUTS 2021),GEO,29.0
+UKI75,Hounslow & Richmond upon Thames (NUTS 2021),GEO,29.0
+UKJ,South East (UK) (NUTS 2021),GEO,29.0
+UKJ1,"Berkshire, Buckinghamshire and Oxfordshire (NUTS 2021)",GEO,29.0
+UKJ11,Berkshire (NUTS 2021),GEO,29.0
+UKJ12,Milton Keynes (NUTS 2021),GEO,29.0
+UKJ13,Buckinghamshire CC (NUTS 2021),GEO,29.0
+UKJ14,Oxfordshire (NUTS 2021),GEO,29.0
+UKJ2,"Surrey, East and West Sussex (NUTS 2021)",GEO,29.0
+UKJ21,Brighton and Hove (NUTS 2021),GEO,29.0
+UKJ22,East Sussex CC (NUTS 2021),GEO,29.0
+UKJ23,Surrey (NUTS 2010),GEO,29.0
+UKJ24,West Sussex (NUTS 2010),GEO,29.0
+UKJ25,West Surrey (NUTS 2021),GEO,29.0
+UKJ26,East Surrey (NUTS 2021),GEO,29.0
+UKJ27,West Sussex (South West) (NUTS 2021),GEO,29.0
+UKJ28,West Sussex (North East) (NUTS 2021),GEO,29.0
+UKJ3,Hampshire and Isle of Wight (NUTS 2021),GEO,29.0
+UKJ31,Portsmouth (NUTS 2021),GEO,29.0
+UKJ32,Southampton (NUTS 2021),GEO,29.0
+UKJ33,Hampshire CC (NUTS 2010),GEO,29.0
+UKJ34,Isle of Wight (NUTS 2021),GEO,29.0
+UKJ35,South Hampshire (NUTS 2021),GEO,29.0
+UKJ36,Central Hampshire (NUTS 2021),GEO,29.0
+UKJ37,North Hampshire (NUTS 2021),GEO,29.0
+UKJ4,Kent (NUTS 2021),GEO,29.0
+UKJ41,Medway (NUTS 2021),GEO,29.0
+UKJ42,Kent CC (NUTS 2010),GEO,29.0
+UKJ43,Kent Thames Gateway (NUTS 2021),GEO,29.0
+UKJ44,East Kent (NUTS 2021),GEO,29.0
+UKJ45,Mid Kent (NUTS 2021),GEO,29.0
+UKJ46,West Kent (NUTS 2021),GEO,29.0
+UKK,South West (UK) (NUTS 2021),GEO,29.0
+UKK1,"Gloucestershire, Wiltshire and Bristol/Bath area (NUTS 2021)",GEO,29.0
+UKK11,"Bristol, City of (NUTS 2021)",GEO,29.0
+UKK12,"Bath and North East Somerset, North Somerset and South Gloucestershire (NUTS 2021)",GEO,29.0
+UKK13,Gloucestershire (NUTS 2021),GEO,29.0
+UKK14,Swindon (NUTS 2021),GEO,29.0
+UKK15,Wiltshire CC (NUTS 2021),GEO,29.0
+UKK2,Dorset and Somerset (NUTS 2021),GEO,29.0
+UKK21,Bournemouth and Poole (NUTS 2016),GEO,29.0
+UKK22,Dorset CC (NUTS 2016),GEO,29.0
+UKK23,Somerset (NUTS 2021),GEO,29.0
+UKK24,"Bournemouth, Christchurch and Poole (NUTS 2021)",GEO,29.0
+UKK25,Dorset (NUTS 2021),GEO,29.0
+UKK3,Cornwall and Isles of Scilly (NUTS 2021),GEO,29.0
+UKK30,Cornwall and Isles of Scilly (NUTS 2021),GEO,29.0
+UKK4,Devon (NUTS 2021),GEO,29.0
+UKK41,Plymouth (NUTS 2021),GEO,29.0
+UKK42,Torbay (NUTS 2021),GEO,29.0
+UKK43,Devon CC (NUTS 2021),GEO,29.0
+UKL,Wales (NUTS 2021),GEO,29.0
+UKL1,West Wales and The Valleys (NUTS 2021),GEO,29.0
+UKL11,Isle of Anglesey (NUTS 2021),GEO,29.0
+UKL12,Gwynedd (NUTS 2021),GEO,29.0
+UKL13,Conwy and Denbighshire (NUTS 2021),GEO,29.0
+UKL14,South West Wales (NUTS 2021),GEO,29.0
+UKL15,Central Valleys (NUTS 2021),GEO,29.0
+UKL16,Gwent Valleys (NUTS 2021),GEO,29.0
+UKL17,Bridgend and Neath Port Talbot (NUTS 2021),GEO,29.0
+UKL18,Swansea (NUTS 2021),GEO,29.0
+UKL2,East Wales (NUTS 2021),GEO,29.0
+UKL21,Monmouthshire and Newport (NUTS 2021),GEO,29.0
+UKL22,Cardiff and Vale of Glamorgan (NUTS 2021),GEO,29.0
+UKL23,Flintshire and Wrexham (NUTS 2021),GEO,29.0
+UKL24,Powys (NUTS 2021),GEO,29.0
+UKM,Scotland (NUTS 2021),GEO,29.0
+UKM1,North Eastern Scotland (NUTS 2003),GEO,29.0
+UKM10,"Aberdeen City, Aberdeenshire and North East Moray (NUTS 2003)",GEO,29.0
+UKM2,Eastern Scotland (NUTS 2013),GEO,29.0
+UKM21,Angus and Dundee City (NUTS 2013),GEO,29.0
+UKM22,Clackmannanshire and Fife (NUTS 2013),GEO,29.0
+UKM23,East Lothian and Midlothian (NUTS 2013),GEO,29.0
+UKM24,Scottish Borders (NUTS 2013),GEO,29.0
+UKM25,"Edinburgh, City of (NUTS 2013)",GEO,29.0
+UKM26,Falkirk (NUTS 2013),GEO,29.0
+UKM27,Perth & Kinross and Stirling (NUTS 2013),GEO,29.0
+UKM28,West Lothian (NUTS 2013),GEO,29.0
+UKM3,South Western Scotland (NUTS 2013),GEO,29.0
+UKM31,"East Dunbartonshire, West Dunbartonshire and Helensburgh & Lomond (NUTS 2013)",GEO,29.0
+UKM32,Dumfries & Galloway (NUTS 2013),GEO,29.0
+UKM33,East Ayrshire and North Ayrshire mainland (NUTS 2013),GEO,29.0
+UKM34,Glasgow City (NUTS 2013),GEO,29.0
+UKM35,"Inverclyde, East Renfrewshire and Renfrewshire (NUTS 2013)",GEO,29.0
+UKM36,North Lanarkshire (NUTS 2013),GEO,29.0
+UKM37,South Ayrshire (NUTS 2013),GEO,29.0
+UKM38,South Lanarkshire (NUTS 2013),GEO,29.0
+UKM4,Highlands and Islands (NUTS 2003),GEO,29.0
+UKM42,"Inverness and Nairn, Moray, Badenoch and Strathspey (NUTS 2003)",GEO,29.0
+UKM5,North Eastern Scotland (NUTS 2021),GEO,29.0
+UKM50,Aberdeen City and Aberdeenshire (NUTS 2021),GEO,29.0
+UKM6,Highlands and Islands (NUTS 2021),GEO,29.0
+UKM61,Caithness & Sutherland and Ross & Cromarty (NUTS 2021),GEO,29.0
+UKM62,"Inverness & Nairn and Moray, Badenoch & Strathspey (NUTS 2021)",GEO,29.0
+UKM63,"Lochaber, Skye & Lochalsh, Arran & Cumbrae and Argyll & Bute (NUTS 2021)",GEO,29.0
+UKM64,Eilean Siar (Western Isles) (NUTS 2021),GEO,29.0
+UKM65,Orkney Islands (NUTS 2021),GEO,29.0
+UKM66,Shetland Islands (NUTS 2021),GEO,29.0
+UKM7,Eastern Scotland (NUTS 2021),GEO,29.0
+UKM71,Angus and Dundee City (NUTS 2021),GEO,29.0
+UKM72,Clackmannanshire and Fife (NUTS 2021),GEO,29.0
+UKM73,East Lothian and Midlothian (NUTS 2021),GEO,29.0
+UKM75,"Edinburgh, City of (NUTS 2021)",GEO,29.0
+UKM76,Falkirk (NUTS 2021),GEO,29.0
+UKM77,Perth & Kinross and Stirling (NUTS 2021),GEO,29.0
+UKM78,West Lothian (NUTS 2021),GEO,29.0
+UKM8,West Central Scotland (NUTS 2021),GEO,29.0
+UKM81,"East Dunbartonshire, West Dunbartonshire and Helensburgh & Lomond (NUTS 2021)",GEO,29.0
+UKM82,Glasgow City (NUTS 2021),GEO,29.0
+UKM83,"Inverclyde, East Renfrewshire and Renfrewshire (NUTS 2021)",GEO,29.0
+UKM84,North Lanarkshire (NUTS 2021),GEO,29.0
+UKM9,Southern Scotland (NUTS 2021),GEO,29.0
+UKM91,Scottish Borders (NUTS 2021),GEO,29.0
+UKM92,Dumfries & Galloway (NUTS 2021),GEO,29.0
+UKM93,East Ayrshire and North Ayrshire mainland (NUTS 2021),GEO,29.0
+UKM94,South Ayrshire (NUTS 2021),GEO,29.0
+UKM95,South Lanarkshire (NUTS 2021),GEO,29.0
+UKN,Northern Ireland (UK) (NUTS 2021),GEO,29.0
+UKN0,Northern Ireland (UK) (NUTS 2021),GEO,29.0
+UKN01,Belfast (NUTS 2013),GEO,29.0
+UKN02,Outer Belfast (NUTS 2013),GEO,29.0
+UKN03,East of Northern Ireland (NUTS 2013),GEO,29.0
+UKN04,North of Northern Ireland (NUTS 2013),GEO,29.0
+UKN05,West and South of Northern Ireland (NUTS 2013),GEO,29.0
+UKN06,Belfast (NUTS 2021),GEO,29.0
+UKN07,"Armagh City, Banbridge and Craigavon (NUTS 2021)",GEO,29.0
+UKN08,"Newry, Mourne and Down (NUTS 2021)",GEO,29.0
+UKN09,Ards and North Down (NUTS 2021),GEO,29.0
+UKN0A,Derry City and Strabane (NUTS 2021),GEO,29.0
+UKN0B,Mid Ulster (NUTS 2021),GEO,29.0
+UKN0C,Causeway Coast and Glens (NUTS 2021),GEO,29.0
+UKN0D,Antrim and Newtownabbey (NUTS 2021),GEO,29.0
+UKN0E,Lisburn and Castlereagh (NUTS 2021),GEO,29.0
+UKN0F,Mid and East Antrim (NUTS 2021),GEO,29.0
+UKN0G,Fermanagh and Omagh (NUTS 2021),GEO,29.0
+UKN10,Derry City and Strabane (NUTS 2016),GEO,29.0
+UKN11,Mid Ulster (NUTS 2016),GEO,29.0
+UKN12,Causeway Coast and Glens (NUTS 2016),GEO,29.0
+UKN13,Antrim and Newtownabbey (NUTS 2016),GEO,29.0
+UKN14,Lisburn and Castlereagh (NUTS 2016),GEO,29.0
+UKN15,Mid and East Antrim (NUTS 2016),GEO,29.0
+UKN16,Fermanagh and Omagh (NUTS 2016),GEO,29.0
+UKZ,Extra-Regio NUTS 1 (NUTS 2021),GEO,29.0
+UKZZ,Extra-Regio NUTS 2 (NUTS 2021),GEO,29.0
+UKZZZ,Extra-Regio NUTS 3 (NUTS 2021),GEO,29.0
+UK1,North (NUTS 1995),GEO,29.0
+UK11,"Cleveland, Durham (NUTS 1995)",GEO,29.0
+UK111,Cleveland (NUTS 1995),GEO,29.0
+UK112,Durham (NUTS 1995),GEO,29.0
+UK12,Cumbria (NUTS 1995),GEO,29.0
+UK13,"Northumberland,Tyne and Wear (NUTS 1995)",GEO,29.0
+UK131,Northumberland (NUTS 1995),GEO,29.0
+UK132,Tyne and Wear (NUTS 1995),GEO,29.0
+UK2,Yorkshire and Humberside (NUTS 1995),GEO,29.0
+UK21,Humberside (NUTS 1995),GEO,29.0
+UK22,North Yorkshire (NUTS 1995),GEO,29.0
+UK23,South Yorkshire (NUTS 1995),GEO,29.0
+UK24,West Yorkshire (NUTS 1995),GEO,29.0
+UK3,East Midlands (NUTS 1995),GEO,29.0
+UK31,"Derbyshire, Nottinghamshire (NUTS 1995)",GEO,29.0
+UK311,Derbyshire (NUTS 1995),GEO,29.0
+UK312,Nottinghamshire (NUTS 1995),GEO,29.0
+UK32,"Leicestershire, Northamptonshire (NUTS 1995)",GEO,29.0
+UK321,Leicestershire (NUTS 1995),GEO,29.0
+UK322,Northamptonshire (NUTS 1995),GEO,29.0
+UK33,Lincolnshire (NUTS 1995),GEO,29.0
+UK4,East Anglia (NUTS 1995),GEO,29.0
+UK401,Cambridgeshire (NUTS 1995),GEO,29.0
+UK402,Norfolk (NUTS 1995),GEO,29.0
+UK403,Suffolk (NUTS 1995),GEO,29.0
+UK5,South East (UK) (NUTS 1995),GEO,29.0
+UK51,"Bedfordshire, Hertfordshire (NUTS 1995)",GEO,29.0
+UK511,Bedfordshire (NUTS 1995),GEO,29.0
+UK512,Hertfordshire (NUTS 1995),GEO,29.0
+UK52,"Berkshire, Buckinghamshire, Oxfordshire (NUTS 1995)",GEO,29.0
+UK521,Berkshire (NUTS 1995),GEO,29.0
+UK522,Buckinghamshire (NUTS 1995),GEO,29.0
+UK523,Oxfordshire (NUTS 1995),GEO,29.0
+UK53,"Surrey, East-West Sussex (NUTS 1995)",GEO,29.0
+UK531,East Sussex (NUTS 1995),GEO,29.0
+UK532,Surrey (NUTS 1995),GEO,29.0
+UK533,West Sussex (NUTS 1995),GEO,29.0
+UK54,Essex (NUTS 1995),GEO,29.0
+UK55,Greater London (NUTS 1995),GEO,29.0
+UK56,"Hampshire, Isle of Wight (NUTS 1995)",GEO,29.0
+UK561,Hampshire (NUTS 1995),GEO,29.0
+UK562,Isle of Wight (NUTS 1995),GEO,29.0
+UK57,Kent (NUTS 1995),GEO,29.0
+UK6,South West (UK) (NUTS 1995),GEO,29.0
+UK61,"Avon, Gloucestershire, Wiltshire (NUTS 1995)",GEO,29.0
+UK611,Avon (NUTS 1995),GEO,29.0
+UK612,Gloucestershire (NUTS 1995),GEO,29.0
+UK613,Wiltshire (NUTS 1995),GEO,29.0
+UK62,"Cornwall, Devon (NUTS 1995)",GEO,29.0
+UK621,Cornwall (NUTS 1995),GEO,29.0
+UK622,Devon (NUTS 1995),GEO,29.0
+UK63,"Dorset, Somerset (NUTS 1995)",GEO,29.0
+UK631,Dorset (NUTS 1995),GEO,29.0
+UK632,Somerset (NUTS 1995),GEO,29.0
+UK7,West Midlands (NUTS 1995),GEO,29.0
+UK71,"Hereford and Worcester, Warwickshire (NUTS 1995)",GEO,29.0
+UK711,Hereford and Worcester (NUTS 1995),GEO,29.0
+UK712,Warwickshire (NUTS 1995),GEO,29.0
+UK72,"Shropshire, Staffordshire (NUTS 1995)",GEO,29.0
+UK721,Shropshire (NUTS 1995),GEO,29.0
+UK722,Staffordshire (NUTS 1995),GEO,29.0
+UK73,West Midlands (County) (NUTS 1995),GEO,29.0
+UK8,North West (UK) (NUTS 1995),GEO,29.0
+UK81,Cheshire (NUTS 1995),GEO,29.0
+UK82,Greater Manchester (NUTS 1995),GEO,29.0
+UK83,Lancashire (NUTS 1995),GEO,29.0
+UK84,Merseyside (NUTS 1995),GEO,29.0
+UK9,Wales (NUTS 1995),GEO,29.0
+UK91,"Clwyd, Dyfed, Gwynedd, Powys (NUTS 1995)",GEO,29.0
+UK911,Clwyd (NUTS 1995),GEO,29.0
+UK912,Dyfed (NUTS 1995),GEO,29.0
+UK913,Gwynedd (NUTS 1995),GEO,29.0
+UK914,Powys (NUTS 1995),GEO,29.0
+UK92,"Gwent, Mid-South-West Glamorgan (NUTS 1995)",GEO,29.0
+UK921,Gwent (NUTS 1995),GEO,29.0
+UK922,Mid Glamorgan (NUTS 1995),GEO,29.0
+UK923,South Glamorgan (NUTS 1995),GEO,29.0
+UK924,West Glamorgan (NUTS 1995),GEO,29.0
+UKA,Scotland (NUTS 1995),GEO,29.0
+UKA1,Borders-Central-Fife-Lothian-Tayside (NUTS 1995),GEO,29.0
+UKA11,Borders (NUTS 1995),GEO,29.0
+UKA12,Central (NUTS 1995),GEO,29.0
+UKA13,Fife (NUTS 1995),GEO,29.0
+UKA14,Lothian (NUTS 1995),GEO,29.0
+UKA15,Tayside (NUTS 1995),GEO,29.0
+UKA2,"Dumfries and Galloway, Strathclyde (NUTS 1995)",GEO,29.0
+UKA21,Dumfries and Galloway (NUTS 1995),GEO,29.0
+UKA22,Strathclyde (NUTS 1995),GEO,29.0
+UKA3,"Highlands, Islands (NUTS 1995)",GEO,29.0
+UKA31,Highlands (NUTS 1995),GEO,29.0
+UKA32,Islands (NUTS 1995),GEO,29.0
+UKA4,Grampian (NUTS 1995),GEO,29.0
+UKB,Northern Ireland (UK)(NUTS 1995),GEO,29.0
+UK_CAP,London,GEO,29.0
+UK_DEL,Culham,GEO,29.0
+UKX,Not regionalised/Unknown NUTS 1,GEO,29.0
+UKXX,Not regionalised/Unknown NUTS 2,GEO,29.0
+UKXXX,Not regionalised/Unknown NUTS 3,GEO,29.0
+UK_NAL,"United Kingdom, not allocated",GEO,29.0
+UK_OCT,British overseas countries and territories,GEO,29.0
+CPC1,Candidate and potential candidate countries except Türkiye and Kosovo* (under United Nations Security Council Resolution 1244/99),GEO,29.0
+CC_V,Candidate countries (aggregate changing according to the context),GEO,29.0
+CC9_23,Candidate countries from 2023 (9 countries),GEO,29.0
+CC9_23_FOR,Candidate countries from 2023 (9 countries) except reporting country,GEO,29.0
+CC8_22,Candidate countries from 2022 (8 countries),GEO,29.0
+CC8_22_FOR,Candidate countries from 2022 (8 countries) except reporting country,GEO,29.0
+CC7_22,Candidate countries from 2022 (7 countries),GEO,29.0
+CC7_22_FOR,Candidate countries from 2022 (7 countries) except reporting country,GEO,29.0
+CC5_15,Candidate countries from 2015 (5 countries),GEO,29.0
+CC5_15_FOR,Candidate countries from 2015 (5 countries) except reporting country,GEO,29.0
+CC6_14,Candidate countries in 2014 (6 countries),GEO,29.0
+CC5_13,Candidate countries in 2013 (5 countries),GEO,29.0
+CC5_13_FOR_X_IS,Candidate countries in 2013 (5 countries) except reporting country and Iceland,GEO,29.0
+CC6_12,Candidate countries in 2012 (6 countries),GEO,29.0
+CC5_10,Candidate countries in 2010 (5 countries),GEO,29.0
+CC4_10,Candidate countries in 2010 (4 countries),GEO,29.0
+CC3_07,Candidate countries in 2007 (3 countries),GEO,29.0
+CC5_06,Candidate countries in 2006 (5 countries),GEO,29.0
+CC4_05,Candidate countries in 2005 (4 countries),GEO,29.0
+BA,Bosnia and Herzegovina,GEO,29.0
+BA0,Bosna i Hercegovina,GEO,29.0
+BA01,Federacija Bosne i Hercegovine,GEO,29.0
+BA02,Republika Srpska,GEO,29.0
+BA03,Brčko District BiH,GEO,29.0
+BAZ,Extra-Regio level 1,GEO,29.0
+BAZZ,Extra-Regio level 2,GEO,29.0
+BA_CAP,Sarajevo,GEO,29.0
+BA_DEL,Banja Luka,GEO,29.0
+ME,Montenegro,GEO,29.0
+ME0,Crna Gora,GEO,29.0
+ME00,Crna Gora,GEO,29.0
+ME000,Crna Gora,GEO,29.0
+MEZ,Extra-Regio level 1,GEO,29.0
+MEZZ,Extra-Regio level 2,GEO,29.0
+MEZZZ,Extra-Regio level 3,GEO,29.0
+ME_CAP,Podgorica,GEO,29.0
+MEX,Not regionalised/Unknown level 1,GEO,29.0
+MEXX,Not regionalised/Unknown level 2,GEO,29.0
+MEXXX,Not regionalised/Unknown level 3,GEO,29.0
+MD,Moldova,GEO,29.0
+MD_CAP,Chisinau,GEO,29.0
+MK,North Macedonia,GEO,29.0
+MK0,Severna Makedonija,GEO,29.0
+MK00,Severna Makedonija,GEO,29.0
+MK001,Vardarski,GEO,29.0
+MK002,Istočen,GEO,29.0
+MK003,Jugozapaden,GEO,29.0
+MK004,Jugoistočen,GEO,29.0
+MK005,Pelagoniski,GEO,29.0
+MK006,Pološki,GEO,29.0
+MK007,Severoistočen,GEO,29.0
+MK008,Skopski,GEO,29.0
+MKZ,Extra-Regio level 1,GEO,29.0
+MKZZ,Extra-Regio level 2,GEO,29.0
+MKZZZ,Extra-Regio level 3,GEO,29.0
+MK_CAP,Skopje,GEO,29.0
+MKX,Not regionalised/Unknown level 1,GEO,29.0
+MKXX,Not regionalised/Unknown level 2,GEO,29.0
+MKXXX,Not regionalised/Unknown level 3,GEO,29.0
+GE,Georgia,GEO,29.0
+GE_CAP,Tbilisi,GEO,29.0
+AL,Albania,GEO,29.0
+AL0,Shqipëria,GEO,29.0
+AL01,Veri,GEO,29.0
+AL011,Dibër,GEO,29.0
+AL012,Durrës,GEO,29.0
+AL013,Kukës,GEO,29.0
+AL014,Lezhë,GEO,29.0
+AL015,Shkodër,GEO,29.0
+AL02,Qender,GEO,29.0
+AL021,Elbasan,GEO,29.0
+AL022,Tiranë,GEO,29.0
+AL03,Jug,GEO,29.0
+AL031,Berat,GEO,29.0
+AL032,Fier,GEO,29.0
+AL033,Gjirokastër,GEO,29.0
+AL034,Korçë,GEO,29.0
+AL035,Vlorë,GEO,29.0
+ALZ,Extra-Regio level 1,GEO,29.0
+ALZZ,Extra-Regio level 2,GEO,29.0
+ALZZZ,Extra-Regio level 3,GEO,29.0
+AL_CAP,Tiranë (Tirana),GEO,29.0
+ALX,Not regionalised/Unknown level 1,GEO,29.0
+ALXX,Not regionalised/Unknown level 2,GEO,29.0
+ALXXX,Not regionalised/Unknown level 3,GEO,29.0
+RS,Serbia,GEO,29.0
+RS1,Srbija - sever,GEO,29.0
+RS11,Beogradski region,GEO,29.0
+RS110,Beogradska oblast,GEO,29.0
+RS12,Region Vojvodine,GEO,29.0
+RS121,Zapadnobacka oblast,GEO,29.0
+RS122,Juznobanatska oblast,GEO,29.0
+RS123,Juznobacka oblast,GEO,29.0
+RS124,Severnobanatska oblast,GEO,29.0
+RS125,Severnobacka oblast,GEO,29.0
+RS126,Srednjobanatska oblast,GEO,29.0
+RS127,Sremska oblast,GEO,29.0
+RS2,Srbija - jug,GEO,29.0
+RS21,Region Sumadije i Zapadne Srbije,GEO,29.0
+RS211,Zlatiborska oblast,GEO,29.0
+RS212,Kolubarska oblast,GEO,29.0
+RS213,Macvanska oblast,GEO,29.0
+RS214,Moravicka oblast,GEO,29.0
+RS215,Pomoravska oblast,GEO,29.0
+RS216,Rasinska oblast,GEO,29.0
+RS217,Raska oblast,GEO,29.0
+RS218,Sumadijska oblast,GEO,29.0
+RS22,Region Juzne i Istocne Srbije,GEO,29.0
+RS221,Borska oblast,GEO,29.0
+RS222,Branicevska oblast,GEO,29.0
+RS223,Zajecarska oblast,GEO,29.0
+RS224,Jablanicka oblast,GEO,29.0
+RS225,Nisavska oblast,GEO,29.0
+RS226,Pirotska oblast,GEO,29.0
+RS227,Podunavska oblast,GEO,29.0
+RS228,Pcinjska oblast,GEO,29.0
+RS229,Toplicka oblast,GEO,29.0
+RSZ,Extra-Regio level 1,GEO,29.0
+RSZZ,Extra-Regio level 2,GEO,29.0
+RSZZZ,Extra-Regio level 3,GEO,29.0
+RS_CAP,Beograd (Belgrade),GEO,29.0
+RSX,Not regionalised/Unknown level 1,GEO,29.0
+RSXX,Not regionalised/Unknown level 2,GEO,29.0
+RSXXX,Not regionalised/Unknown level 3,GEO,29.0
+TR,Türkiye,GEO,29.0
+TR1,İstanbul,GEO,29.0
+TR10,İstanbul,GEO,29.0
+TR100,İstanbul,GEO,29.0
+TR2,Batı Marmara,GEO,29.0
+TR21,"Tekirdağ, Edirne, Kırklareli",GEO,29.0
+TR211,Tekirdağ,GEO,29.0
+TR212,Edirne,GEO,29.0
+TR213,Kırklareli,GEO,29.0
+TR22,"Balıkesir, Çanakkale",GEO,29.0
+TR221,Balıkesir,GEO,29.0
+TR222,Çanakkale,GEO,29.0
+TR3,Ege,GEO,29.0
+TR31,İzmir,GEO,29.0
+TR310,İzmir,GEO,29.0
+TR32,"Aydın, Denizli, Muğla",GEO,29.0
+TR321,Aydın,GEO,29.0
+TR322,Denizli,GEO,29.0
+TR323,Muğla,GEO,29.0
+TR33,"Manisa, Afyonkarahisar, Kütahya, Uşak",GEO,29.0
+TR331,Manisa,GEO,29.0
+TR332,Afyonkarahisar,GEO,29.0
+TR333,Kütahya,GEO,29.0
+TR334,Uşak,GEO,29.0
+TR4,Doğu Marmara,GEO,29.0
+TR41,"Bursa, Eskişehir, Bilecik",GEO,29.0
+TR411,Bursa,GEO,29.0
+TR412,Eskişehir,GEO,29.0
+TR413,Bilecik,GEO,29.0
+TR42,"Kocaeli, Sakarya, Düzce, Bolu, Yalova",GEO,29.0
+TR421,Kocaeli,GEO,29.0
+TR422,Sakarya,GEO,29.0
+TR423,Düzce,GEO,29.0
+TR424,Bolu,GEO,29.0
+TR425,Yalova,GEO,29.0
+TR5,Batı Anadolu,GEO,29.0
+TR51,Ankara,GEO,29.0
+TR510,Ankara,GEO,29.0
+TR52,"Konya, Karaman",GEO,29.0
+TR521,Konya,GEO,29.0
+TR522,Karaman,GEO,29.0
+TR6,Akdeniz,GEO,29.0
+TR61,"Antalya, Isparta, Burdur",GEO,29.0
+TR611,Antalya,GEO,29.0
+TR612,Isparta,GEO,29.0
+TR613,Burdur,GEO,29.0
+TR62,"Adana, Mersin",GEO,29.0
+TR621,Adana,GEO,29.0
+TR622,Mersin,GEO,29.0
+TR63,"Hatay, Kahramanmaraş, Osmaniye",GEO,29.0
+TR631,Hatay,GEO,29.0
+TR632,Kahramanmaraş,GEO,29.0
+TR633,Osmaniye,GEO,29.0
+TR7,Orta Anadolu,GEO,29.0
+TR71,"Kırıkkale, Aksaray, Niğde, Nevşehir, Kırşehir",GEO,29.0
+TR711,Kırıkkale,GEO,29.0
+TR712,Aksaray,GEO,29.0
+TR713,Niğde,GEO,29.0
+TR714,Nevşehir,GEO,29.0
+TR715,Kırşehir,GEO,29.0
+TR72,"Kayseri, Sivas, Yozgat",GEO,29.0
+TR721,Kayseri,GEO,29.0
+TR722,Sivas,GEO,29.0
+TR723,Yozgat,GEO,29.0
+TR8,Batı Karadeniz,GEO,29.0
+TR81,"Zonguldak, Karabük, Bartın",GEO,29.0
+TR811,Zonguldak,GEO,29.0
+TR812,Karabük,GEO,29.0
+TR813,Bartın,GEO,29.0
+TR82,"Kastamonu, Çankırı, Sinop",GEO,29.0
+TR821,Kastamonu,GEO,29.0
+TR822,Çankırı,GEO,29.0
+TR823,Sinop,GEO,29.0
+TR83,"Samsun, Tokat, Çorum, Amasya",GEO,29.0
+TR831,Samsun,GEO,29.0
+TR832,Tokat,GEO,29.0
+TR833,Çorum,GEO,29.0
+TR834,Amasya,GEO,29.0
+TR9,Doğu Karadeniz,GEO,29.0
+TR90,"Trabzon, Ordu, Giresun, Rize, Artvin, Gümüşhane",GEO,29.0
+TR901,Trabzon,GEO,29.0
+TR902,Ordu,GEO,29.0
+TR903,Giresun,GEO,29.0
+TR904,Rize,GEO,29.0
+TR905,Artvin,GEO,29.0
+TR906,Gümüşhane,GEO,29.0
+TRA,Kuzeydoğu Anadolu,GEO,29.0
+TRA1,"Erzurum, Erzincan, Bayburt",GEO,29.0
+TRA11,Erzurum,GEO,29.0
+TRA12,Erzincan,GEO,29.0
+TRA13,Bayburt,GEO,29.0
+TRA2,"Ağrı, Kars, Iğdır, Ardahan",GEO,29.0
+TRA21,Ağrı,GEO,29.0
+TRA22,Kars,GEO,29.0
+TRA23,Iğdır,GEO,29.0
+TRA24,Ardahan,GEO,29.0
+TRB,Ortadoğu Anadolu,GEO,29.0
+TRB1,"Malatya, Elazığ, Bingöl, Tunceli",GEO,29.0
+TRB11,Malatya,GEO,29.0
+TRB12,Elazığ,GEO,29.0
+TRB13,Bingöl,GEO,29.0
+TRB14,Tunceli,GEO,29.0
+TRB2,"Van, Muş, Bitlis, Hakkari",GEO,29.0
+TRB21,Van,GEO,29.0
+TRB22,Muş,GEO,29.0
+TRB23,Bitlis,GEO,29.0
+TRB24,Hakkari,GEO,29.0
+TRC,Güneydoğu Anadolu,GEO,29.0
+TRC1,"Gaziantep, Adıyaman, Kilis",GEO,29.0
+TRC11,Gaziantep,GEO,29.0
+TRC12,Adıyaman,GEO,29.0
+TRC13,Kilis,GEO,29.0
+TRC2,"Şanlıurfa, Diyarbakır",GEO,29.0
+TRC21,Şanlıurfa,GEO,29.0
+TRC22,Diyarbakır,GEO,29.0
+TRC3,"Mardin, Batman, Şırnak, Siirt",GEO,29.0
+TRC31,Mardin,GEO,29.0
+TRC32,Batman,GEO,29.0
+TRC33,Şırnak,GEO,29.0
+TRC34,Siirt,GEO,29.0
+TRZ,Extra-Regio level 1,GEO,29.0
+TRZZ,Extra-Regio level 2,GEO,29.0
+TRZZZ,Extra-Regio level 3,GEO,29.0
+TR_CAP,Ankara,GEO,29.0
+TRX,Not regionalised/Unknown level 1,GEO,29.0
+TRXX,Not regionalised/Unknown level 2,GEO,29.0
+TRXXX,Not regionalised/Unknown level 3,GEO,29.0
+UA,Ukraine,GEO,29.0
+UA1,Macroregion_01,GEO,29.0
+UA11,Poltavska Oblast,GEO,29.0
+UA111,Kremenchutskyi Raion,GEO,29.0
+UA112,Lubenskyi Raion,GEO,29.0
+UA113,Myrhorodskyi Raion,GEO,29.0
+UA114,Poltavskyi Raion,GEO,29.0
+UA12,Sumska Oblast,GEO,29.0
+UA121,Konotopskyi Raion,GEO,29.0
+UA122,Okhtyrskyi Raion,GEO,29.0
+UA123,Romenskyi Raion,GEO,29.0
+UA124,Sumskyi Raion,GEO,29.0
+UA125,Shostkynskyi Raion,GEO,29.0
+UA13,Kharkivska Oblast,GEO,29.0
+UA131,Bohodukhivskyi Raion,GEO,29.0
+UA132,Iziumskyi Raion,GEO,29.0
+UA133,Krasnohradskyi Raion,GEO,29.0
+UA134,Kupianskyi Raion,GEO,29.0
+UA135,Lozivskyi Raion,GEO,29.0
+UA136,Kharkivskyi Raion,GEO,29.0
+UA137,Chuhuivskyi Raion,GEO,29.0
+UA14,Chernihivska Oblast,GEO,29.0
+UA141,Koriukivskyi Raion,GEO,29.0
+UA142,Nizhynskyi Raion,GEO,29.0
+UA143,Novhorod-Siverskyi Raion,GEO,29.0
+UA144,Prylutskyi Raion,GEO,29.0
+UA145,Chernihivskyi Raion,GEO,29.0
+UA2,Macroregion_02,GEO,29.0
+UA21,Donetska Oblast,GEO,29.0
+UA211,Bakhmutskyi Raion,GEO,29.0
+UA212,Volnovaskyi Raion,GEO,29.0
+UA213,Horlivskyi Raion,GEO,29.0
+UA214,Donetskyi Raion,GEO,29.0
+UA215,Kalmiuskyi Raion,GEO,29.0
+UA216,Kramatorskyi Raion,GEO,29.0
+UA217,Mariupolskyi Raion,GEO,29.0
+UA218,Pokrovskyi Raion,GEO,29.0
+UA22,Luhanska Oblast,GEO,29.0
+UA221,Alchevskyi Raion,GEO,29.0
+UA222,Dovzhanskyi Raion,GEO,29.0
+UA223,Luhanskyi Raion,GEO,29.0
+UA224,Rovenkivskyi Raion,GEO,29.0
+UA225,Svativskyi Raion,GEO,29.0
+UA226,Sievierodonetskyi Raion,GEO,29.0
+UA227,Starobilskyi Raion,GEO,29.0
+UA228,Shchastynskyi Raion,GEO,29.0
+UA3,Macroregion_03,GEO,29.0
+UA31,Dnipropetrovska Oblast,GEO,29.0
+UA311,Dniprovskyi Raion,GEO,29.0
+UA312,Kamianskyi Raion,GEO,29.0
+UA313,Kryvorizkyi Raion,GEO,29.0
+UA314,Nikopolskyi Raion,GEO,29.0
+UA315,Novomoskovskyi Raion,GEO,29.0
+UA316,Pavlohradskyi Raion,GEO,29.0
+UA317,Synelnykivskyi Raion,GEO,29.0
+UA32,Zaporizka Oblast,GEO,29.0
+UA321,Berdianskyi Raion,GEO,29.0
+UA322,Vasylivskyi Raion,GEO,29.0
+UA323,Zaporizkyi Raion,GEO,29.0
+UA324,Melitopolskyi Raion,GEO,29.0
+UA325,Polohivskyi Raion,GEO,29.0
+UA33,Kirovohradska Oblast,GEO,29.0
+UA331,Holovanivskyi Raion,GEO,29.0
+UA332,Kropyvnytskyi Raion,GEO,29.0
+UA333,Novoukrainskyi Raion,GEO,29.0
+UA334,Oleksandriiskyi Raion,GEO,29.0
+UA4,Macroregion_04,GEO,29.0
+UA41,Mykolaivska Oblast,GEO,29.0
+UA411,Bashtanskyi Raion,GEO,29.0
+UA412,Voznesenskyi Raion,GEO,29.0
+UA413,Mykolaivskyi Raion,GEO,29.0
+UA414,Pervomaiskyi Raion,GEO,29.0
+UA42,Odeska Oblast,GEO,29.0
+UA421,Berezivskyi Raion,GEO,29.0
+UA422,Bilhorod-Dnistrovskyi Raion,GEO,29.0
+UA423,Bolhradskyi Raion,GEO,29.0
+UA424,Izmailskyi Raion,GEO,29.0
+UA425,Odeskyi Raion,GEO,29.0
+UA426,Podilskyi Raion,GEO,29.0
+UA427,Rozdilnianskyi Raion,GEO,29.0
+UA43,Khersonska Oblast,GEO,29.0
+UA431,Beryslavskyi Raion,GEO,29.0
+UA432,Henicheskyi Raion,GEO,29.0
+UA433,Kakhovskyi Raion,GEO,29.0
+UA434,Skadovskyi Raion,GEO,29.0
+UA435,Khersonskyi Raion,GEO,29.0
+UA44,Avtonomna Respublika Krym,GEO,29.0
+UA441,Bakhchysaraiskyi Raion,GEO,29.0
+UA442,Bilohirskyi Raion,GEO,29.0
+UA443,Dzhankoiskyi Raion,GEO,29.0
+UA444,Ievpatoriiskyi Raion,GEO,29.0
+UA445,Kerchenskyi Raion,GEO,29.0
+UA446,Kurmanskyi Raion,GEO,29.0
+UA447,Perekopskyi Raion,GEO,29.0
+UA448,Simferopolskyi Raion,GEO,29.0
+UA449,Feodosiiskyi Raion,GEO,29.0
+UA44A,Ialtynskyi Raion,GEO,29.0
+UA45,M. Sevastopol,GEO,29.0
+UA450,M. Sevastopol,GEO,29.0
+UA5,Macroregion_05,GEO,29.0
+UA51,Vinnytska Oblast,GEO,29.0
+UA511,Vinnytskyi Raion,GEO,29.0
+UA512,Haisynskyi Raion,GEO,29.0
+UA513,Zhmerynskyi Raion,GEO,29.0
+UA514,Mohyliv-Podilskyi Raion,GEO,29.0
+UA515,Tulchynskyi Raion,GEO,29.0
+UA516,Khmilnytskyi Raion,GEO,29.0
+UA52,Ternopilska Oblast,GEO,29.0
+UA521,Kremenetskyi Raion,GEO,29.0
+UA522,Ternopilskyi Raion,GEO,29.0
+UA523,Chortkivskyi Raion,GEO,29.0
+UA53,Khmelnytska Oblast,GEO,29.0
+UA531,Kamianets-Podilskyi Raion,GEO,29.0
+UA532,Khmelnytskyi Raion,GEO,29.0
+UA533,Shepetivskyi Raion,GEO,29.0
+UA6,Macroregion_06,GEO,29.0
+UA61,Kyivska Oblast,GEO,29.0
+UA611,Bilotserkivskyi Raion,GEO,29.0
+UA612,Boryspilskyi Raion,GEO,29.0
+UA613,Brovarskyi Raion,GEO,29.0
+UA614,Buchanskyi Raion,GEO,29.0
+UA615,Vyshhorodskyi Raion,GEO,29.0
+UA616,Obukhivskyi Raion,GEO,29.0
+UA617,Fastivskyi Raion,GEO,29.0
+UA62,Cherkaska Oblast,GEO,29.0
+UA621,Zvenyhorodskyi Raion,GEO,29.0
+UA622,Zolotoniskyi Raion,GEO,29.0
+UA623,Umanskyi Raion,GEO,29.0
+UA624,Cherkaskyi Raion,GEO,29.0
+UA63,M. Kyiv,GEO,29.0
+UA630,M. Kyiv,GEO,29.0
+UA7,Macroregion_07,GEO,29.0
+UA71,Zakarpatska Oblast,GEO,29.0
+UA711,Berehivskyi Raion,GEO,29.0
+UA712,Mukachivskyi Raion,GEO,29.0
+UA713,Rakhivskyi Raion,GEO,29.0
+UA714,Tiachivskyi Raion,GEO,29.0
+UA715,Uzhhorodskyi Raion,GEO,29.0
+UA716,Khustskyi Raion,GEO,29.0
+UA72,Ivano-Frankivska Oblast,GEO,29.0
+UA721,Verkhovynskyi Raion,GEO,29.0
+UA722,Ivano-Frankivskyi Raion,GEO,29.0
+UA723,Kaluskyi Raion,GEO,29.0
+UA724,Kolomyiskyi Raion,GEO,29.0
+UA725,Kosivskyi Raion,GEO,29.0
+UA726,Nadvirnianskyi Raion,GEO,29.0
+UA73,Lvivska Oblast,GEO,29.0
+UA731,Drohobytskyi Raion,GEO,29.0
+UA732,Zolochivskyi Raion,GEO,29.0
+UA733,Lvivskyi Raion,GEO,29.0
+UA734,Sambirskyi Raion,GEO,29.0
+UA735,Stryiskyi Raion,GEO,29.0
+UA736,Chervonohradskyi Raion,GEO,29.0
+UA737,Iavorivskyi Raion,GEO,29.0
+UA74,Chernivetska Oblast,GEO,29.0
+UA741,Vyzhnytskyi Raion,GEO,29.0
+UA742,Dnistrovskyi Raion,GEO,29.0
+UA743,Chernivetskyi Raion,GEO,29.0
+UA8,Macroregion_08,GEO,29.0
+UA81,Volynska Oblast,GEO,29.0
+UA811,Volodymyrskyi Raion,GEO,29.0
+UA812,Kamin-Kashyrskyi Raion,GEO,29.0
+UA813,Kovelskyi Raion,GEO,29.0
+UA814,Lutskyi Raion,GEO,29.0
+UA82,Zhytomyrska Oblast,GEO,29.0
+UA821,Berdychivskyi Raion,GEO,29.0
+UA822,Zhytomyrskyi Raion,GEO,29.0
+UA823,Korostenskyi Raion,GEO,29.0
+UA824,Zviahelskyi Raion,GEO,29.0
+UA83,Rivnenska Oblast,GEO,29.0
+UA831,Varaskyi Raion,GEO,29.0
+UA832,Dubenskyi Raion,GEO,29.0
+UA833,Rivnenskyi Raion,GEO,29.0
+UA834,Sarnenskyi Raion,GEO,29.0
+UAZ,Extra-Regio level 1,GEO,29.0
+UAZZ,Extra-Regio level 2,GEO,29.0
+UAZZZ,Extra-Regio level 3,GEO,29.0
+UA_CAP,Kyiv,GEO,29.0
+UAX,Not regionalised/Unknown level 1,GEO,29.0
+UAXX,Not regionalised/Unknown level 2,GEO,29.0
+UAXXX,Not regionalised/Unknown level 3,GEO,29.0
+XK,Kosovo*,GEO,29.0
+XK0,Kosovë/Kosovo,GEO,29.0
+XK00,Kosovë/Kosovo,GEO,29.0
+XK001,Prishtinë/Priština,GEO,29.0
+XK002,Mitrovicë/Mitrovica,GEO,29.0
+XK003,Pejë/Peć,GEO,29.0
+XK004,Prizren/Prizren,GEO,29.0
+XK005,Ferizaj/Uroševac,GEO,29.0
+XK006,Gjilan/Gnjilane,GEO,29.0
+XK007,Gjakovë/Đakovica,GEO,29.0
+XKZ,Extra-Regio level 1,GEO,29.0
+XKZZ,Extra-Regio level 2,GEO,29.0
+XKZZZ,Extra-Regio level 3,GEO,29.0
+XK_CAP,Prishtinë,GEO,29.0
+XKX,Not regionalised/Unknown level 1,GEO,29.0
+XKXX,Not regionalised/Unknown level 2,GEO,29.0
+XKXXX,Not regionalised/Unknown level 3,GEO,29.0
+EUR_C_E,Central and Eastern Europe,GEO,29.0
+EUR_C_E_OTH,Other Central and Eastern European countries,GEO,29.0
+WBC,WBC - Western Balkan Countries (aggregate changing according to the context),GEO,29.0
+AD,Andorra,GEO,29.0
+AM,Armenia,GEO,29.0
+AM_CAP,Yerevan,GEO,29.0
+AZ,Azerbaijan,GEO,29.0
+AZ_CAP,Baki (Baku),GEO,29.0
+BY,Belarus,GEO,29.0
+BY_CAP,Minsk,GEO,29.0
+GG_JE,Channel Islands (Guernsey and Jersey),GEO,29.0
+GG,Guernsey,GEO,29.0
+JE,Jersey,GEO,29.0
+CQ,Sark,GEO,29.0
+FO,Faroes,GEO,29.0
+GI,Gibraltar,GEO,29.0
+VA,Holy See,GEO,29.0
+IM,Isle of Man,GEO,29.0
+MC,Monaco,GEO,29.0
+RU,Russia,GEO,29.0
+RU_CAP,Moskva (Moscow),GEO,29.0
+SM,San Marino,GEO,29.0
+SJ,Svalbard and Jan Mayen,GEO,29.0
+NCL,Not classifiable according to current borders,GEO,29.0
+CZ_SK,Czechoslovakia,GEO,29.0
+RS_ME,Serbia and Montenegro,GEO,29.0
+EX_YU,Yugoslavia,GEO,29.0
+EX_YU_OTH,Other countries of former Yugoslavia (before 1992),GEO,29.0
+EX_SU,Soviet Union,GEO,29.0
+EX_SU_EUR,European Republics of the former Soviet Union,GEO,29.0
+EX_SU_OTH,Other countries of former Soviet Union (before 1991),GEO,29.0
+NCL_OTH,Other entity not classifiable,GEO,29.0
+CIS,Commonwealth of Independent States (Former Soviet Union except BAL),GEO,29.0
+EXT,"Countries other than EU, EFTA and Candidate countries",GEO,29.0
+HDC_EXT,"Highly developed countries (other than EU, EFTA and Candidate countries)",GEO,29.0
+MDC_EXT,"Medium developed countries (other than EU, EFTA and Candidate countries)",GEO,29.0
+LDC_EXT,"Less developed countries (other than EU, EFTA and Candidate countries)",GEO,29.0
+EXT_EU,Extra-EU,GEO,29.0
+EXT_EU27_2020,Extra-EU27 (from 2020),GEO,29.0
+EXT_EU28,Extra-EU28 (2013-2020),GEO,29.0
+EXT_EU27_2007,Extra-EU27 (2007-2013),GEO,29.0
+EXT_EU25,Extra-EU25 (2004-2006),GEO,29.0
+EXT_EU15,Extra-EU15 (1995-2004),GEO,29.0
+EXT_EU12,Extra-EU12 (1986-1994),GEO,29.0
+EXT_EA,Extra-euro area,GEO,29.0
+EXT_EA21,Extra-euro area - 21 countries (from 2026),GEO,29.0
+EXT_EA20,Extra-euro area - 20 countries (2023-2025),GEO,29.0
+EXT_EA19,Extra-euro area - 19 countries (2015-2022),GEO,29.0
+EXT_EA18,Extra-euro area - 18 countries (2014),GEO,29.0
+EXT_EA17,Extra-euro area - 17 countries (2011-2013),GEO,29.0
+EXT_EA16,Extra-euro area - 16 countries (2009-2010),GEO,29.0
+EXT_EA15,Extra-euro area - 15 countries (2008)),GEO,29.0
+EXT_EA13,Extra-euro area - 13 countries (2007),GEO,29.0
+EXT_EA12,Extra-euro area - 12 countries (2001-2006),GEO,29.0
+EXT_EA11,Extra-euro area - 11 countries (1999-2000),GEO,29.0
+EXT_EU_NAL,"Extra-EU, not allocated",GEO,29.0
+EXT_EU27_2007_NAL,"Extra-EU27 (2007-2013), not allocated",GEO,29.0
+EXT_EU25_NAL,"Extra-EU25 (2004-2006), not allocated",GEO,29.0
+EXT_EA_NAL,"Extra-euro area, not allocated",GEO,29.0
+EXT_FOR_HDI,"Countries other than EU, EFTA and Candidate countries with Human Development Index (HDI) ranking",GEO,29.0
+EXT_FOR_HDI_VH,"Countries other than EU, EFTA and Candidate countries with very high Human Development Index (HDI)",GEO,29.0
+EXT_FOR_HDI_H,"Countries other than EU, EFTA and Candidate countries with high Human Development Index (HDI)",GEO,29.0
+EXT_FOR_HDI_M,"Countries other than EU, EFTA and Candidate countries with medium Human Development Index (HDI)",GEO,29.0
+EXT_FOR_HDI_L,"Countries other than EU, EFTA and Candidate countries with low Human Development Index (HDI)",GEO,29.0
+NEU,Non-EU countries (aggregate changing according to the context),GEO,29.0
+NEU_HDI_VH,Non-EU countries with very high Human Development Index (HDI),GEO,29.0
+NEU_HDI_H,Non-EU countries with high Human Development Index (HDI),GEO,29.0
+NEU_HDI_M,Non-EU countries with medium Human Development Index (HDI),GEO,29.0
+NEU_HDI_L,Non-EU countries with low Human Development Index (HDI),GEO,29.0
+NEU_NHDI,Non-EU countries with no Human Development Index (HDI) ranking,GEO,29.0
+NEU27_2020_NEFTA,Non-EU27 countries (from 2020) nor EFTA countries,GEO,29.0
+NEU28_NEFTA,Non-EU28 countries (2013-2020) nor EFTA countries,GEO,29.0
+NEU27_2020,Non-EU27 countries (from 2020),GEO,29.0
+NEU28,Non-EU28 countries (2013-2020),GEO,29.0
+NEU_FOR,Non-EU countries nor reporting country (aggregate changing according to the context),GEO,29.0
+NEU27_2020_FOR,Non-EU27 countries (from 2020) nor reporting country,GEO,29.0
+NEU28_FOR,Non-EU28 countries (2013-2020) nor reporting country,GEO,29.0
+NEU27_2007_FOR,Non-EU27 countries (2007-2013) nor reporting country,GEO,29.0
+NEU27_2007_FOR_STLS,Non-EU27 countries (2007-2013) nor reporting country and stateless,GEO,29.0
+NEU15_FOR,Non-EU15 countries (1995-2004) nor reporting country,GEO,29.0
+EUR_NEU,European non-EU countries (aggregate changing according to the context),GEO,29.0
+EUR_NEU27_2020_NEFTA,European non-EU27 countries (from 2020) and European non-EFTA countries,GEO,29.0
+EUR_NEU27_2020,European non-EU27 countries (from 2020),GEO,29.0
+EUR_NEU28_NEFTA,European non-EU28 countries (up to 2019) and European non-EFTA countries,GEO,29.0
+EUR_NEU28,European non-EU28 countries (2013-2020),GEO,29.0
+EUR_NEU27_2007,European non-EU27 countries (2007-2013),GEO,29.0
+EUR_NEU25,European non-EU25 countries (2004-2006),GEO,29.0
+EUR_NEU15,European non-EU15 countries (1995--2004),GEO,29.0
+EUROTH,European countries not EU nor EFTA (aggregate changing according to the context),GEO,29.0
+EUR_OTH,Other European countries (aggregate changing according to the context),GEO,29.0
+EUR_NSP,"European countries, not specified",GEO,29.0
+AFR_N_ASI_NME,"Northern Africa, Near and Middle East Asia",GEO,29.0
+AFR,Africa,GEO,29.0
+AFR_C_S,Central and South Africa,GEO,29.0
+AFR_C,Central Africa,GEO,29.0
+AO,Angola,GEO,29.0
+AO_CAP,Luanda,GEO,29.0
+CM,Cameroon,GEO,29.0
+CM_CAP,Yaoundé,GEO,29.0
+CF,Central African Republic,GEO,29.0
+CF_CAP,Bangui,GEO,29.0
+TD,Chad,GEO,29.0
+TD_CAP,N'Djamena,GEO,29.0
+CG,Congo,GEO,29.0
+CG_CAP,Brazzaville,GEO,29.0
+CD,Democratic Republic of the Congo,GEO,29.0
+CD_CAP,Kinshasa,GEO,29.0
+GQ,Equatorial Guinea,GEO,29.0
+GQ_CAP,Malabo,GEO,29.0
+GA,Gabon,GEO,29.0
+GA_CAP,Libreville,GEO,29.0
+ST,São Tomé and Príncipe,GEO,29.0
+ST_CAP,São Tomé,GEO,29.0
+AFR_E,Eastern Africa,GEO,29.0
+BI,Burundi,GEO,29.0
+BI_CAP,Gitega,GEO,29.0
+KM,Comoros,GEO,29.0
+KM_CAP,Moroni,GEO,29.0
+DJ,Djibouti,GEO,29.0
+DJ_CAP,Djibouti,GEO,29.0
+ER,Eritrea,GEO,29.0
+ER_CAP,Asmaraa,GEO,29.0
+ET,Ethiopia,GEO,29.0
+ET_CAP,Addis-Ababa,GEO,29.0
+KE,Kenya,GEO,29.0
+KE_CAP,Nairobi,GEO,29.0
+MG,Madagascar,GEO,29.0
+MG_CAP,Antananarivo,GEO,29.0
+MW,Malawi,GEO,29.0
+MW_CAP,Lilongwe,GEO,29.0
+MU,Mauritius,GEO,29.0
+MU_CAP,Port-Louis,GEO,29.0
+MZ,Mozambique,GEO,29.0
+MZ_CAP,Maputo,GEO,29.0
+RW,Rwanda,GEO,29.0
+RW_CAP,Kigali,GEO,29.0
+SC,Seychelles,GEO,29.0
+SO,Somalia,GEO,29.0
+SO_CAP,Muqdisho (Mogadishu),GEO,29.0
+SS,South Sudan,GEO,29.0
+SS_CAP,Juba,GEO,29.0
+UG,Uganda,GEO,29.0
+UG_CAP,Kampala,GEO,29.0
+TZ,Tanzania,GEO,29.0
+TZ_CAP,Dodoma,GEO,29.0
+ZM,Zambia,GEO,29.0
+ZM_CAP,Lusaka,GEO,29.0
+ZW,Zimbabwe,GEO,29.0
+ZW_CAP,Harare,GEO,29.0
+AFR_N,Northern Africa,GEO,29.0
+DZ,Algeria,GEO,29.0
+DZ_CAP,Al-Jazair (Algiers),GEO,29.0
+EG,Egypt,GEO,29.0
+EG_CAP,Al-Qahirah (Cairo),GEO,29.0
+LY,Libya,GEO,29.0
+LY_CAP,Tarabulus (Tripoli),GEO,29.0
+MA,Morocco,GEO,29.0
+MA_CAP,Rabat,GEO,29.0
+SD,Sudan,GEO,29.0
+SD_CAP,Al-Khartum (Khartoum),GEO,29.0
+TN,Tunisia,GEO,29.0
+TN_CAP,Tunis,GEO,29.0
+EH,Western Sahara,GEO,29.0
+AFR_S,Southern Africa,GEO,29.0
+BW,Botswana,GEO,29.0
+BW_CAP,Gaborone,GEO,29.0
+LS,Lesotho,GEO,29.0
+LS_CAP,Maseru,GEO,29.0
+NA,Namibia,GEO,29.0
+NA_CAP,Windhoek,GEO,29.0
+ZA,South Africa,GEO,29.0
+ZA_CAP,Pretoria,GEO,29.0
+SZ,Eswatini,GEO,29.0
+SZ_CAP,Mbabane,GEO,29.0
+AFR_W,Western Africa,GEO,29.0
+BJ,Benin,GEO,29.0
+BJ_DEL,Cotonou (seat of government),GEO,29.0
+BF,Burkina Faso,GEO,29.0
+BF_CAP,Ouagadougou,GEO,29.0
+CV,Cabo Verde,GEO,29.0
+CV_CAP,Praia,GEO,29.0
+CI,Côte d’Ivoire,GEO,29.0
+CI_DEL,Abidjan (seat of government),GEO,29.0
+GM,"Gambia, The",GEO,29.0
+GM_CAP,Banjul,GEO,29.0
+GH,Ghana,GEO,29.0
+GH_CAP,Accra,GEO,29.0
+GN,Guinea,GEO,29.0
+GN_CAP,Conakry,GEO,29.0
+GW,Guinea-Bissau,GEO,29.0
+GW_CAP,Bissau,GEO,29.0
+LR,Liberia,GEO,29.0
+LR_CAP,Monrovia,GEO,29.0
+ML,Mali,GEO,29.0
+ML_CAP,Bamako,GEO,29.0
+MR,Mauritania,GEO,29.0
+MR_CAP,Nouakchott,GEO,29.0
+NE,Niger,GEO,29.0
+NE_CAP,Niamey,GEO,29.0
+NG,Nigeria,GEO,29.0
+NG_CAP,Abuja,GEO,29.0
+NG_DEL,Lagos,GEO,29.0
+SH,"Saint Helena, Ascension and Tristan da Cunha",GEO,29.0
+SN,Senegal,GEO,29.0
+SN_CAP,Dakar,GEO,29.0
+SL,Sierra Leone,GEO,29.0
+SL_CAP,Freetown,GEO,29.0
+TG,Togo,GEO,29.0
+TG_CAP,Lomé,GEO,29.0
+AFR_OTH,Other African countries (aggregate changing according to the context),GEO,29.0
+AFR_NSP,"African countries, not specified",GEO,29.0
+AME_N_OCE,Northern America and Oceania,GEO,29.0
+AME,America,GEO,29.0
+AME_N,Northern America,GEO,29.0
+BM,Bermuda,GEO,29.0
+CA_US,Canada and United States,GEO,29.0
+CA,Canada,GEO,29.0
+CA_CAP,Ottawa,GEO,29.0
+GL,Greenland,GEO,29.0
+GL_CAP,Nuuk,GEO,29.0
+PM,Saint Pierre and Miquelon,GEO,29.0
+US,United States,GEO,29.0
+US_CAP,"Washington, D.C.",GEO,29.0
+US_DEL1,New York,GEO,29.0
+US_DEL2,San Francisco,GEO,29.0
+US_DEL,New York,GEO,29.0
+AME_N_OTH,Other Northern American countries,GEO,29.0
+AME_N_NSP,"Northern American countries, not specified",GEO,29.0
+AME_X_N,Latin America and the Caribbean,GEO,29.0
+AME_C_CRB,Central America and Caribbean,GEO,29.0
+CRB,Caribbean,GEO,29.0
+AI,Anguilla,GEO,29.0
+AG,Antigua and Barbuda,GEO,29.0
+AW,Aruba,GEO,29.0
+BS,Bahamas,GEO,29.0
+BB,Barbados,GEO,29.0
+BB_CAP,Bridgetown,GEO,29.0
+BQ,"Bonaire, Saint Eustatius and Saba",GEO,29.0
+VG,British Virgin Islands,GEO,29.0
+KY,Cayman Islands,GEO,29.0
+CU,Cuba,GEO,29.0
+CU_CAP,La Habana (Havana),GEO,29.0
+CW,Curaçao,GEO,29.0
+DM,Dominica,GEO,29.0
+DO,Dominican Republic,GEO,29.0
+DO_CAP,Santo Domingo (Dominican Republic),GEO,29.0
+GD,Grenada,GEO,29.0
+HT,Haiti,GEO,29.0
+HT_CAP,Port-au-Prince,GEO,29.0
+JM,Jamaica,GEO,29.0
+JM_CAP,Kingston,GEO,29.0
+MS,Montserrat,GEO,29.0
+AN,Netherlands Antilles,GEO,29.0
+PR,Puerto Rico,GEO,29.0
+BL,Saint Barthélemy,GEO,29.0
+KN,Saint Kitts and Nevis,GEO,29.0
+LC,Saint Lucia,GEO,29.0
+MF,Saint Martin,GEO,29.0
+VC,Saint Vincent and the Grenadines,GEO,29.0
+SX,Sint Maarten,GEO,29.0
+TT,Trinidad and Tobago,GEO,29.0
+TT_CAP,Port of Spain,GEO,29.0
+TC,Turks and Caicos Islands,GEO,29.0
+VI,US Virgin Islands,GEO,29.0
+CRB_OTH,Other Caribbean countries,GEO,29.0
+AME_C_S,Central and South America,GEO,29.0
+AME_LAT,Latin American countries,GEO,29.0
+AME_C,Central America,GEO,29.0
+BZ,Belize,GEO,29.0
+BZ_DEL,Belize City,GEO,29.0
+CP,Clipperton,GEO,29.0
+CR,Costa Rica,GEO,29.0
+CR_CAP,San Jose,GEO,29.0
+SV,El Salvador,GEO,29.0
+SV_CAP,San Salvador,GEO,29.0
+GT,Guatemala,GEO,29.0
+GT_CAP,Ciudad de Guatemala,GEO,29.0
+HN,Honduras,GEO,29.0
+HN_CAP,Tegucigalpa,GEO,29.0
+MX,Mexico,GEO,29.0
+MX_CAP,Mexico,GEO,29.0
+NI,Nicaragua,GEO,29.0
+NI_CAP,Managua,GEO,29.0
+PA,Panama,GEO,29.0
+PA_CAP,Panama,GEO,29.0
+AME_C_OTH,Other Central American countries,GEO,29.0
+AME_S,South America,GEO,29.0
+AR,Argentina,GEO,29.0
+AR_CAP,Buenos Aires,GEO,29.0
+BO,Bolivia,GEO,29.0
+BO_CAP,La Paz,GEO,29.0
+BR,Brazil,GEO,29.0
+BR_CAP,Brasilia,GEO,29.0
+CL,Chile,GEO,29.0
+CL_CAP,Santiago,GEO,29.0
+CO,Colombia,GEO,29.0
+CO_CAP,Bogota,GEO,29.0
+EC,Ecuador,GEO,29.0
+EC_CAP,Quito,GEO,29.0
+FK,Falkland Islands,GEO,29.0
+GY,Guyana,GEO,29.0
+GY_CAP,Georgetown,GEO,29.0
+PY,Paraguay,GEO,29.0
+PY_CAP,Asunción,GEO,29.0
+PE,Peru,GEO,29.0
+PE_CAP,Lima,GEO,29.0
+SR,Suriname,GEO,29.0
+SR_CAP,Paramaribo,GEO,29.0
+UY,Uruguay,GEO,29.0
+UY_CAP,Montevideo,GEO,29.0
+VE,Venezuela,GEO,29.0
+VE_CAP,Caracas,GEO,29.0
+AME_C_S_OTH,Other Central or South American countries,GEO,29.0
+AME_S_OTH,Other South American countries,GEO,29.0
+AME_X_N_OTH,Other Latin America and the Caribbean countries,GEO,29.0
+AME_X_N_NSP,"Latin America and the Caribbean countries, not specified",GEO,29.0
+AME_OTH,Other American countries (aggregate changing according to the context),GEO,29.0
+ASI,Asia,GEO,29.0
+ASI_C,Central Asia,GEO,29.0
+KZ,Kazakhstan,GEO,29.0
+KZ_CAP,Astana,GEO,29.0
+KZ_DEL,Almaty,GEO,29.0
+KG,Kyrgyzstan,GEO,29.0
+KG_CAP,Bishkek,GEO,29.0
+TJ,Tajikistan,GEO,29.0
+TJ_CAP,Doushanbe,GEO,29.0
+TM,Turkmenistan,GEO,29.0
+TM_CAP,Ashgabat,GEO,29.0
+UZ,Uzbekistan,GEO,29.0
+UZ_CAP,Toshkent,GEO,29.0
+ASI_ESSE,"Eastern, Southern and South-Eastern Asia",GEO,29.0
+ASI_E,Eastern Asia,GEO,29.0
+CN,China,GEO,29.0
+CN_X_HK,China except Hong Kong,GEO,29.0
+CN_CAP,Beijing,GEO,29.0
+HK,Hong Kong,GEO,29.0
+HK_CAP,Hong Kong,GEO,29.0
+MO,Macao,GEO,29.0
+JP,Japan,GEO,29.0
+JP_CAP,Tokyo,GEO,29.0
+JP_DEL,Naka,GEO,29.0
+MN,Mongolia,GEO,29.0
+MN_CAP,Ulaanbaatar,GEO,29.0
+KP,North Korea,GEO,29.0
+KR,Republic of Korea,GEO,29.0
+KR_CAP,Seoul,GEO,29.0
+TW,Taiwan,GEO,29.0
+TW_CAP,Taipei,GEO,29.0
+ASI_E_OTH,Other Eastern Asian countries,GEO,29.0
+ASI_SSE,Southern and South-Eastern Asia,GEO,29.0
+ASI_S,Southern Asia,GEO,29.0
+AF,Afghanistan,GEO,29.0
+AF_CAP,Kabul,GEO,29.0
+BD,Bangladesh,GEO,29.0
+BD_CAP,Dhaka,GEO,29.0
+BT,Bhutan,GEO,29.0
+IO,British Indian Ocean Territory,GEO,29.0
+IN,India,GEO,29.0
+IN_CAP,New Delhi,GEO,29.0
+IR,Iran,GEO,29.0
+IR_CAP,Tehran,GEO,29.0
+MV,Maldives,GEO,29.0
+NP,Nepal,GEO,29.0
+NP_CAP,Kathmandu,GEO,29.0
+PK,Pakistan,GEO,29.0
+PK_CAP,Islamabad,GEO,29.0
+LK,Sri Lanka,GEO,29.0
+LK_DEL,Colombo,GEO,29.0
+ASI_S_E,South-Eastern Asia,GEO,29.0
+BN,Brunei Darussalam,GEO,29.0
+KH,Cambodia,GEO,29.0
+KH_CAP,Phnom Penh,GEO,29.0
+ID,Indonesia,GEO,29.0
+ID_CAP,Jakarta,GEO,29.0
+ID_DEL,Banda Aceh,GEO,29.0
+LA,Laos,GEO,29.0
+LA_CAP,Vientiane,GEO,29.0
+MY,Malaysia,GEO,29.0
+MY_CAP,Kuala Lumpur,GEO,29.0
+MM,Myanmar/Burma,GEO,29.0
+MM_DEL,Yangon,GEO,29.0
+PH,Philippines,GEO,29.0
+PH_CAP,Manila,GEO,29.0
+SG,Singapore,GEO,29.0
+SG_CAP,Singapore,GEO,29.0
+TH,Thailand,GEO,29.0
+TH_CAP,Bangkok,GEO,29.0
+TL,Timor-Leste,GEO,29.0
+TL_CAP,Dili,GEO,29.0
+VN,Viet Nam,GEO,29.0
+VN_CAP,Hanoi,GEO,29.0
+ASI_W_IR,Western Asia including Iran,GEO,29.0
+ASI_W,Western Asia,GEO,29.0
+BH,Bahrain,GEO,29.0
+IQ,Iraq,GEO,29.0
+IQ_CAP,Baghdad,GEO,29.0
+IL,Israel,GEO,29.0
+IL_DEL,Tel Aviv,GEO,29.0
+JO,Jordan,GEO,29.0
+JO_CAP,Amman,GEO,29.0
+KW,Kuwait,GEO,29.0
+KW_CAP,Kuwait City,GEO,29.0
+LB,Lebanon,GEO,29.0
+LB_CAP,Bayrut,GEO,29.0
+PS,Palestine*,GEO,29.0
+PS_CAP,Jerusalem-East (West Bank/Gaza Strip),GEO,29.0
+OM,Oman,GEO,29.0
+QA,Qatar,GEO,29.0
+QA_CAP,Doha,GEO,29.0
+SA,Saudi Arabia,GEO,29.0
+SA_CAP,Ar-Riyad (Riyadh),GEO,29.0
+SY,Syria,GEO,29.0
+SY_CAP,Dimashq (Damascus),GEO,29.0
+AE,United Arab Emirates,GEO,29.0
+AE_CAP,Abu Dhabi,GEO,29.0
+YE,Yemen,GEO,29.0
+YE_CAP,Sanaa,GEO,29.0
+EX_YE,Former North Yemen (before 1990),GEO,29.0
+EX_YD,Former South Yemen (before 1990),GEO,29.0
+ASI_NME,Near and Middle East Asia (aggregate changing according to the context),GEO,29.0
+ASI_NME_OTH,Other Near and Middle East Asian countries,GEO,29.0
+ASI_G,Gulf Arabian Countries,GEO,29.0
+ASI_W_OTH,Other Western Asian countries,GEO,29.0
+EX_SU_ASI,Asian Republics of the former Soviet Union,GEO,29.0
+ASI_OTH,Other Asian countries (aggregate changing according to the context),GEO,29.0
+ASI_NSP,"Asian countries, not specified",GEO,29.0
+ASI_OCE_OTH,Other Asian and Oceanian countries (aggregate changing according to the context),GEO,29.0
+OCE_PLR,Oceania and southern polar regions,GEO,29.0
+OCE,Oceania,GEO,29.0
+AU_NZ,Australia and New Zealand,GEO,29.0
+AU,Australia,GEO,29.0
+AU_CAP,Canberra,GEO,29.0
+AU_ISL,Australian Oceania,GEO,29.0
+CX,Christmas Island,GEO,29.0
+CC,Cocos (Keeling) Islands,GEO,29.0
+HM,Heard Island and McDonald Islands,GEO,29.0
+NF,Norfolk Island,GEO,29.0
+NZ,New Zealand,GEO,29.0
+NZ_CAP,Wellington,GEO,29.0
+NZ_ISL,New Zealand Oceania,GEO,29.0
+MEL,Melanesia,GEO,29.0
+FJ,Fiji,GEO,29.0
+FJ_CAP,Suva,GEO,29.0
+NC,New Caledonia,GEO,29.0
+NC_CAP,Noumea,GEO,29.0
+PG,Papua New Guinea,GEO,29.0
+PG_CAP,Port Moresby,GEO,29.0
+SB,Solomon Islands,GEO,29.0
+SB_CAP,Honiara,GEO,29.0
+VU,Vanuatu,GEO,29.0
+VU_CAP,Port Vila,GEO,29.0
+MIC,Micronesia,GEO,29.0
+GU,Guam,GEO,29.0
+KI,Kiribati,GEO,29.0
+MH,Marshall Islands,GEO,29.0
+FM,Federated States of Micronesia,GEO,29.0
+FM_CAP,Palikir,GEO,29.0
+NR,Naoero,GEO,29.0
+MP,Northern Mariana Islands,GEO,29.0
+PW,Palau,GEO,29.0
+UM,United States Minor Outlying Islands,GEO,29.0
+POL,Polynesia,GEO,29.0
+AS,American Samoa,GEO,29.0
+CK,Cook Islands,GEO,29.0
+PF,French Polynesia,GEO,29.0
+NU,Niue,GEO,29.0
+PN,Pitcairn Islands,GEO,29.0
+WS,Samoa,GEO,29.0
+WS_CAP,Apia,GEO,29.0
+TK,Tokelau,GEO,29.0
+TO,Tonga,GEO,29.0
+TO_CAP,Nuku'alofa,GEO,29.0
+TV,Tuvalu,GEO,29.0
+WF,Wallis and Futuna,GEO,29.0
+US_ISL,American Oceania (US),GEO,29.0
+OCE_OTH,Other Oceanian countries (aggregate changing according to the context),GEO,29.0
+OCE_NSP,"Oceanian countries, not specified",GEO,29.0
+PLR,Southern polar regions,GEO,29.0
+AQ,Antarctica,GEO,29.0
+BV,Bouvet Island,GEO,29.0
+GS,South Georgia and the South Sandwich Islands,GEO,29.0
+TF,French Southern and Antarctic Lands,GEO,29.0
+INST_NAT,National institutions,GEO,29.0
+PARL_NAT,National parliament,GEO,29.0
+GOV_NAT,National government,GEO,29.0
+ORG_INTL,International Organizations,GEO,29.0
+EUI,Institutions and bodies of the European Union,GEO,29.0
+EUI_X_EAI,EU institutions except the institutions of the euro area (aggregate changing according to the context),GEO,29.0
+PARL,European Parliament,GEO,29.0
+COUNCIL,European Council,GEO,29.0
+CONS,Council of the European Union,GEO,29.0
+COMM,European Commission,GEO,29.0
+ESTAT,Eurostat,GEO,29.0
+CURIA,Court of Justice of the European Union,GEO,29.0
+ECB,European Central Bank (ECB),GEO,29.0
+ECA,European Court of Auditors,GEO,29.0
+EESC,European Economic and Social Committee (EESC),GEO,29.0
+COR,European Committee of the Regions (CoR),GEO,29.0
+EIB,European Investment Bank (EIB),GEO,29.0
+EIF,European Investment Fund,GEO,29.0
+ESM,European Stability Mechanism,GEO,29.0
+EFSF,European Financial Stability Facility,GEO,29.0
+EDF,European Development Fund,GEO,29.0
+SRB,Single Resolution Board (SRB),GEO,29.0
+EU_BDG,All EU institutions financed via the EU Budget,GEO,29.0
+EUB_MNR,Other small EU institutions financed via the EU Budget,GEO,29.0
+EUB_OTH,Other EU institutions financed via the EU Budget,GEO,29.0
+ECSC,European Coal and Steel Community,GEO,29.0
+EMI,European Monetary Institute,GEO,29.0
+EMCF,European Monetary Cooperation Fund,GEO,29.0
+EURATOM,European Atomic Energy Community,GEO,29.0
+UNO,United Nations Organization,GEO,29.0
+UNICEF,United Nations Children's Fund (UNICEF),GEO,29.0
+UNHCR,"United Nations High Commissioner for Refugees, Office of the (UNHCR)",GEO,29.0
+UNRWA,United Nations Relief and Works Agency for Palestine* Refugees in the Near East (UNRWA),GEO,29.0
+ILO,International Labour Organization (ILO),GEO,29.0
+FAO,Food and Agricultural Organization (FAO),GEO,29.0
+UNESCO,"United Nations Educational, Scientific and Cultural Organization (UNESCO)",GEO,29.0
+WHO,World Health Organization (WHO),GEO,29.0
+IBRD,International Bank for Reconstruction and Development,GEO,29.0
+IDA,International Development Association,GEO,29.0
+IFC,International Finance Corporation (IFC),GEO,29.0
+MIGA,Multilateral Investment Guarantee Agency (MIGA),GEO,29.0
+IMF,International Monetary Fund,GEO,29.0
+IFAD,International Fund for Agricultural Development (IFAD),GEO,29.0
+WTO,World Trade Organization,GEO,29.0
+IAEA,International Atomic Energy Agency (IAEA),GEO,29.0
+ORG_OTH,Other International Organizations,GEO,29.0
+ACP,"African, Caribbean and Pacific Group of States, signatories of the Partnership Agreement",GEO,29.0
+ACP_AFR,African ACP states,GEO,29.0
+ACP_CRB,Caribbean ACP states,GEO,29.0
+ACP_PAC,Pacific ACP states,GEO,29.0
+AFDB,African Development Bank,GEO,29.0
+ALA,Partner Countries in Asia and Latin America,GEO,29.0
+APEC,Asia-Pacific Economic Cooperation,GEO,29.0
+ASDB,Asian Development Bank,GEO,29.0
+ASEAN,Association of Southeast Asian Nations,GEO,29.0
+BIS,Bank for International Settlements,GEO,29.0
+BRIC,BRIC countries,GEO,29.0
+BRICS,BRICS countries,GEO,29.0
+CARICOM,Caribbean Community,GEO,29.0
+CEMAC,Central African Economic and Monetary Community,GEO,29.0
+COMESA,Common Market for Eastern and Southern Africa,GEO,29.0
+DAC,Development assistance committee (DAC),GEO,29.0
+EASA,European Aviation Safety Agency (EASA),GEO,29.0
+NEASA,Non-EASA member countries,GEO,29.0
+EBRD,European Bank for Reconstruction and Development,GEO,29.0
+ECCAS,Economic Community of Central African States,GEO,29.0
+ECOWAS,Economic Community of West African States,GEO,29.0
+EHEA,European Higher Education Area (Bologna Process),GEO,29.0
+ESA,European Space Agency,GEO,29.0
+EURMED,Mediterranean countries in the Euro-Mediterranean Partnership,GEO,29.0
+FEMIP,Facility for Euro-Mediterranean Investment and Partnership,GEO,29.0
+FZ,Franc Zone,GEO,29.0
+G20,Group of Twenty,GEO,29.0
+G20_X_EU27_2020,Group of Twenty except the EU27 countries (from 2020),GEO,29.0
+IDB,Inter-American Development Bank,GEO,29.0
+IF,Investment Facility,GEO,29.0
+MACR,Mashrek,GEO,29.0
+MAGR,Maghreb,GEO,29.0
+MED,Mediterranean Basin Countries,GEO,29.0
+MED_X_HR,Mediterranean Basin Countries except Croatia,GEO,29.0
+MERCOSUR,"Southern Common Market Southern Common Market (MERCOSUR5_1991, MERCOSUR4_2016)",GEO,29.0
+MERCOSUR5_1991,Southern Common Market – 5 countries (1991-2016),GEO,29.0
+MERCOSUR4_2016,Southern Common Market – 4 countries (from 2016),GEO,29.0
+NAFTA,North American Free Trade Agreement,GEO,29.0
+NIB,Nordic Investment Bank,GEO,29.0
+ODA,Official Development Assistance (ODA) recipients from Development Assistance Committee (DAC),GEO,29.0
+OECD,Organisation for Economic Co-operation and Development (OECD),GEO,29.0
+OECD34,Organisation for Economic Co-operation and Development (OECD - 34 countries),GEO,29.0
+OECD_NEU,OECD non-EU countries,GEO,29.0
+NOECD,Non-OECD countries,GEO,29.0
+OPEC,Organization of Petroleum Exporting Countries (OPEC),GEO,29.0
+OPEC12,Organization of Petroleum Exporting Countries (OPEC - 12 countries),GEO,29.0
+PALOP,Portuguese-speaking African Countries,GEO,29.0
+SADC,Southern African Development Community,GEO,29.0
+SNTL_EU27_2020,Supranational organizations based in EU27 (from 2020),GEO,29.0
+SNTL_OTH_EU27_2020,Other supranational organizations based in EU27 (from 2020),GEO,29.0
+SNTL_EFTA,Supranational organizations based in EFTA countries,GEO,29.0
+SNTL_UK,Supranational organizations based in the United Kingdom,GEO,29.0
+UEMOA,West African Economic and Monetary Union,GEO,29.0
+USMCA,United States-Mexico-Canada Agreement (USMCA),GEO,29.0
+ORG_NEUR,Non European International Organizations,GEO,29.0
+CONTROL,Controlled by the reporting country,GEO,29.0
+DAE,Dynamic Asian economies (DAEs),GEO,29.0
+DOM,Domestic country,GEO,29.0
+DOM_FOR,Domestic and foreign country,GEO,29.0
+ESC_UCI,Equally-shared control of UCI (Ultimate controlling institutional unit of a foreign affiliate) of more than one Member State,GEO,29.0
+FOR_STLS,Foreign country and stateless,GEO,29.0
+FOR,Foreign country,GEO,29.0
+INR,In the same region,GEO,29.0
+LDC,Least developed countries,GEO,29.0
+LMIC,Lower middle income countries,GEO,29.0
+MADCT,More advanced developing countries and territories,GEO,29.0
+MSHO,Member State of head office,GEO,29.0
+NAT,Reporting country,GEO,29.0
+NIC_S1,Core Newly Industrializing Countries,GEO,29.0
+NIC_S2A,Asian NICs of the second wave of industrialization,GEO,29.0
+NIC_S2LA,Latin American NICs of the second wave of industrialization,GEO,29.0
+OFFSHO,Offshore financial centers,GEO,29.0
+OLIC,Other low income countries,GEO,29.0
+OMX,Nordic and Baltic marketplace,GEO,29.0
+OUT,Outbound,GEO,29.0
+OUTR,In another region,GEO,29.0
+OUT_C,Outside any country,GEO,29.0
+RNC,Recognised non-citizens,GEO,29.0
+STLS,Stateless,GEO,29.0
+THRD,Third country,GEO,29.0
+THRD_CTZ,Third country - country of citizenship,GEO,29.0
+THRD_OTH,Other third country,GEO,29.0
+THRD_UNK,Unknown third country,GEO,29.0
+TRS,Transit country,GEO,29.0
+TOTAL,Total,GEO,29.0
+UMIC,Upper middle income countries,GEO,29.0
+UMIC_X_CN,Upper middle income countries except China,GEO,29.0
+WORLD,All countries of the world,GEO,29.0
+WRL_NAL,World - not allocated,GEO,29.0
+WRL_REST,Rest of the world,GEO,29.0
+WRL_X_REP,World total except for the reporting country,GEO,29.0
+WRL_X_EUR,World except Europe,GEO,29.0
+OTH,Others,GEO,29.0
+NAL,Not allocated,GEO,29.0
+NAP,Not applicable,GEO,29.0
+NRP,No response,GEO,29.0
+NSP,Not specified,GEO,29.0
+UNK,Unknown,GEO,29.0

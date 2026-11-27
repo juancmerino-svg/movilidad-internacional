@@ -1,0 +1,2 @@
+dataset,dataflow_version,dsd_version,extraction_date,api_base,source_csv,source_md5,codelist_geo,codelist_partner,codelist_obs_flag,codelist_conf_status
+EDUC_UOE_MOBS02,1.0,58.0,2026-11-27,https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/,pilot_q1/eurostat_mobs02.csv,92c75d0c764b700508dba6284242a047,GEO/29.0,PARTNER/31.4,OBS_FLAG/1.39,CONF_STATUS/1.2

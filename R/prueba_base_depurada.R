@@ -71,3 +71,13 @@ saveRDS(base_trabajo, "local-private/base_trabajo.rds")
 file.exists("local-private/base_trabajo.rds")   # debe dar 
 
 write_csv(base_trabajo, "base_trabajo.csv")
+
+
+# Ver cómo se construye en el script
+lineas <- readLines("analysis/01_prepare_samples.R", encoding = "UTF-8")
+grep("muestra_m0|muestra_m1|muestra_m2", lineas, value = TRUE)
+
+# Ver cuántos casos tiene cada muestra
+table(base_trabajo$muestra_m0, useNA = "ifany")
+table(base_trabajo$muestra_m1, useNA = "ifany")
+table(base_trabajo$muestra_m2_provisional, useNA = "ifany")

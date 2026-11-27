@@ -1,0 +1,10 @@
+obs_flag,value_state,n
+[blank],missing,2100
+[blank],observed,71465
+b,observed,418
+bd,observed,1051
+d,missing,3157
+d,observed,6913
+de,observed,210
+e,observed,1259
+m,missing,795

@@ -1,0 +1,9 @@
+variant,indicator,n_sign_flips_base,mean_abs_difference
+regular_only,volume_retention,0,0.013663803380867034
+regular_only,post_volume_ratio,0,0.010252420436453963
+regular_only,shock_hhi_change,0,0.0012111983818852289
+regular_only,post_hhi_change,0,0.0010790772159368215
+strict,volume_retention,0,NA
+strict,post_volume_ratio,0,NA
+strict,shock_hhi_change,0,NA
+strict,post_hhi_change,0,NA

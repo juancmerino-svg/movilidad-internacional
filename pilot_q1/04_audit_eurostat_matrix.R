@@ -49,14 +49,16 @@ if (!expected_isced %in% raw$isced11) {
   stop("BLOCK técnico: isced11 ED5-8 no existe. Valores: ", paste(unique(raw$isced11), collapse=", "))
 }
 
+aggregate_codes <- c("EU", "EA", "FZ")
+
 country_destinations <- raw %>%
   distinct(geo) %>%
-  filter(str_detect(geo, "^[A-Z]{2}$")) %>%
+  filter(str_detect(geo, "^[A-Z]{2}$"), !(geo %in% aggregate_codes)) %>%
   pull(geo)
 
 country_origins <- raw %>%
   distinct(partner) %>%
-  filter(str_detect(partner, "^[A-Z]{2}$")) %>%
+  filter(str_detect(partner, "^[A-Z]{2}$"), !(partner %in% aggregate_codes)) %>%
   pull(partner)
 
 x <- raw %>%

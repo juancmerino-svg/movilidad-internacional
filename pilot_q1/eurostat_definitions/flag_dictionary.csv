@@ -1,0 +1,44 @@
+code,official_label,n_rows,n_missing,n_observed,value_state,treatment
+b,break in time series,418,0,418,observed_only,include_with_sensitivity_check
+bd,"break in time series, definition differs (see metadata)",1051,0,1051,observed_only,include_with_sensitivity_check
+bde,"break in time series, definition differs (see metadata), estimated",0,0,0,not_present_in_extract,not_applicable
+bdep,"break in time series, definition differs (see metadata), estimated, provisional",0,0,0,not_present_in_extract,not_applicable
+bdf,"break in time series, definition differs (see metadata), forecast",0,0,0,not_present_in_extract,not_applicable
+bdn,"break in time series, definition differs (see metadata), not significant",0,0,0,not_present_in_extract,not_applicable
+bdp,"break in time series, definition differs (see metadata), provisional",0,0,0,not_present_in_extract,not_applicable
+bdu,"break in time series, definition differs (see metadata), low reliability",0,0,0,not_present_in_extract,not_applicable
+be,"break in time series, estimated",0,0,0,not_present_in_extract,not_applicable
+bep,"break in time series, estimated, provisional",0,0,0,not_present_in_extract,not_applicable
+bf,"break in time series, forecast",0,0,0,not_present_in_extract,not_applicable
+bn,"break in time series, not significant",0,0,0,not_present_in_extract,not_applicable
+bp,"break in time series, provisional",0,0,0,not_present_in_extract,not_applicable
+bpu,"break in time series, provisional, low reliability",0,0,0,not_present_in_extract,not_applicable
+bu,"break in time series, low reliability",0,0,0,not_present_in_extract,not_applicable
+d,definition differs (see metadata),10070,3157,6913,mixed,include_with_sensitivity_check
+de,"definition differs (see metadata), estimated",210,0,210,observed_only,include_with_sensitivity_check
+dep,"definition differs (see metadata), estimated, provisional",0,0,0,not_present_in_extract,not_applicable
+df,"definition differs (see metadata), forecast",0,0,0,not_present_in_extract,not_applicable
+dn,"definition differs (see metadata), not significant",0,0,0,not_present_in_extract,not_applicable
+dp,"definition differs (see metadata), provisional",0,0,0,not_present_in_extract,not_applicable
+dpu,"definition differs (see metadata), provisional, low reliability",0,0,0,not_present_in_extract,not_applicable
+du,"definition differs (see metadata), low reliability",0,0,0,not_present_in_extract,not_applicable
+e,estimated,1259,0,1259,observed_only,include_with_sensitivity_check
+ep,"estimated, provisional",0,0,0,not_present_in_extract,not_applicable
+f,forecast,0,0,0,not_present_in_extract,not_applicable
+n,not significant,0,0,0,not_present_in_extract,not_applicable
+p,provisional,0,0,0,not_present_in_extract,not_applicable
+pu,"provisional, low reliability",0,0,0,not_present_in_extract,not_applicable
+u,low reliability,0,0,0,not_present_in_extract,not_applicable
+bdip,"break in time series, definition differs (see metadata), value imputed by Eurostat or other receiving agencies, provisional",0,0,0,not_present_in_extract,not_applicable
+bdi,"break in time series, definition differs (see metadata), value imputed by Eurostat or other receiving agencies",0,0,0,not_present_in_extract,not_applicable
+bdm,"break in time series, definition differs (see metadata), missing value; data cannot exist",0,0,0,not_present_in_extract,not_applicable
+bip,"break in time series, value imputed by Eurostat or other receiving agencies, provisional",0,0,0,not_present_in_extract,not_applicable
+bi,"break in time series, value imputed by Eurostat or other receiving agencies",0,0,0,not_present_in_extract,not_applicable
+bm,"break in time series, missing value; data cannot exist",0,0,0,not_present_in_extract,not_applicable
+dip,"definition differs (see metadata), value imputed by Eurostat or other receiving agencies, provisional",0,0,0,not_present_in_extract,not_applicable
+di,"definition differs (see metadata), value imputed by Eurostat or other receiving agencies",0,0,0,not_present_in_extract,not_applicable
+dm,"definition differs (see metadata), missing value; data cannot exist",0,0,0,not_present_in_extract,not_applicable
+ip,"value imputed by Eurostat or other receiving agencies, provisional",0,0,0,not_present_in_extract,not_applicable
+i,value imputed by Eurostat or other receiving agencies,0,0,0,not_present_in_extract,not_applicable
+m,missing value; data cannot exist,795,795,0,missing_only,excluded_as_missing
+[blank],no flag (regular observation),73565,2100,71465,mixed,include_as_regular

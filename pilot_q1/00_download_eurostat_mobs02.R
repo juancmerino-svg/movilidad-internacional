@@ -41,7 +41,12 @@ if (!file.exists(tmp_file) || file.info(tmp_file)$size <= 0) {
 
 # Detectar una respuesta XML de error sin asumir compresión del archivo local.
 head_raw <- readBin(tmp_file, what = "raw", n = 256)
-head_txt <- rawToChar(head_raw)
+is_gzip <- length(head_raw) >= 2 &&
+  head_raw[1] == as.raw(0x1f) && head_raw[2] == as.raw(0x8b)
+head_txt <- if (is_gzip) "" else tryCatch(
+  rawToChar(head_raw[head_raw != as.raw(0)]),
+  error = function(e) ""
+)
 if (grepl("^\\s*<\\?xml|^\\s*<", head_txt)) {
   err <- tryCatch(
     readLines(tmp_file, warn = FALSE),

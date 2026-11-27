@@ -1,0 +1,43 @@
+code,label,codelist_id,codelist_version
+b,break in time series,OBS_FLAG,1.39
+bd,"break in time series, definition differs (see metadata)",OBS_FLAG,1.39
+bde,"break in time series, definition differs (see metadata), estimated",OBS_FLAG,1.39
+bdep,"break in time series, definition differs (see metadata), estimated, provisional",OBS_FLAG,1.39
+bdf,"break in time series, definition differs (see metadata), forecast",OBS_FLAG,1.39
+bdn,"break in time series, definition differs (see metadata), not significant",OBS_FLAG,1.39
+bdp,"break in time series, definition differs (see metadata), provisional",OBS_FLAG,1.39
+bdu,"break in time series, definition differs (see metadata), low reliability",OBS_FLAG,1.39
+be,"break in time series, estimated",OBS_FLAG,1.39
+bep,"break in time series, estimated, provisional",OBS_FLAG,1.39
+bf,"break in time series, forecast",OBS_FLAG,1.39
+bn,"break in time series, not significant",OBS_FLAG,1.39
+bp,"break in time series, provisional",OBS_FLAG,1.39
+bpu,"break in time series, provisional, low reliability",OBS_FLAG,1.39
+bu,"break in time series, low reliability",OBS_FLAG,1.39
+d,definition differs (see metadata),OBS_FLAG,1.39
+de,"definition differs (see metadata), estimated",OBS_FLAG,1.39
+dep,"definition differs (see metadata), estimated, provisional",OBS_FLAG,1.39
+df,"definition differs (see metadata), forecast",OBS_FLAG,1.39
+dn,"definition differs (see metadata), not significant",OBS_FLAG,1.39
+dp,"definition differs (see metadata), provisional",OBS_FLAG,1.39
+dpu,"definition differs (see metadata), provisional, low reliability",OBS_FLAG,1.39
+du,"definition differs (see metadata), low reliability",OBS_FLAG,1.39
+e,estimated,OBS_FLAG,1.39
+ep,"estimated, provisional",OBS_FLAG,1.39
+f,forecast,OBS_FLAG,1.39
+n,not significant,OBS_FLAG,1.39
+p,provisional,OBS_FLAG,1.39
+pu,"provisional, low reliability",OBS_FLAG,1.39
+u,low reliability,OBS_FLAG,1.39
+bdip,"break in time series, definition differs (see metadata), value imputed by Eurostat or other receiving agencies, provisional",OBS_FLAG,1.39
+bdi,"break in time series, definition differs (see metadata), value imputed by Eurostat or other receiving agencies",OBS_FLAG,1.39
+bdm,"break in time series, definition differs (see metadata), missing value; data cannot exist",OBS_FLAG,1.39
+bip,"break in time series, value imputed by Eurostat or other receiving agencies, provisional",OBS_FLAG,1.39
+bi,"break in time series, value imputed by Eurostat or other receiving agencies",OBS_FLAG,1.39
+bm,"break in time series, missing value; data cannot exist",OBS_FLAG,1.39
+dip,"definition differs (see metadata), value imputed by Eurostat or other receiving agencies, provisional",OBS_FLAG,1.39
+di,"definition differs (see metadata), value imputed by Eurostat or other receiving agencies",OBS_FLAG,1.39
+dm,"definition differs (see metadata), missing value; data cannot exist",OBS_FLAG,1.39
+ip,"value imputed by Eurostat or other receiving agencies, provisional",OBS_FLAG,1.39
+i,value imputed by Eurostat or other receiving agencies,OBS_FLAG,1.39
+m,missing value; data cannot exist,OBS_FLAG,1.39

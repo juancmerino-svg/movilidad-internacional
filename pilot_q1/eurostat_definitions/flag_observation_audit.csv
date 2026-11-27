@@ -1,0 +1,10 @@
+obs_flag,conf_status,value_state,state_detail,n
+[blank],C,missing,confidential_missing,2100
+[blank],[blank],observed,observed_break,71465
+b,[blank],observed,observed_break,418
+bd,[blank],observed,observed_definition_differs,1051
+d,[blank],missing,other_missing,3157
+d,[blank],observed,observed_definition_differs,6913
+de,[blank],observed,observed_definition_differs,210
+e,[blank],observed,observed_estimated,1259
+m,[blank],missing,not_applicable_missing,795

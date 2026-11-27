@@ -38,3 +38,10 @@ renv/staging/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Eurostat Q1: fuente reproducible desde pilot_q1/00_download_eurostat_mobs02.R
+/pilot_q1/eurostat_mobs02.csv
+/pilot_q1/eurostat_mobs02_metadata.csv
+
+# Archivos temporales de Office
+~$*
