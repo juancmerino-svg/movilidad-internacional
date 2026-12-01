@@ -35,6 +35,9 @@ renv/staging/
 /manuscript/*.docx
 **/*.quarto_ipynb
 
+# Borrador UNL archivado localmente
+/exborrador_unl/
+
 # Sistema
 .DS_Store
 Thumbs.db

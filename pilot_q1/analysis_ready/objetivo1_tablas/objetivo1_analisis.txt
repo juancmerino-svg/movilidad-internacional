@@ -1,0 +1,4 @@
+1. Panel balanceado de 25 receptores y 12 anios (300 observaciones). El HHI medio es 0.141 y el numero efectivo de origenes es 12.22: la concentracion es moderada y varia entre destinos.
+2. Los destinos mas concentrados son MK, RS, CZ, PL, HR (HHI medio 0.388) y los menos concentrados IS, FR, DK, HU, NO (0.030). La Figura 1 muestra dispersion interna en todos los casos; no es un ranking de desempeno sino de composicion de origenes.
+3. El HHI medio pasa de 0.143 en 2017-2019 a 0.132 en 2020-2021 y 0.125 en 2022-2024; el principal origen pasa de 0.278 a 0.265 en la disrupcion. La Figura 2 muestra que el cambio es gradual y se lee como asociacion temporal, no como efecto causal.
+4. 22 de 25 receptores mantuvieron o superaron el volumen prepandemia durante 2020-2021 (retencion mediana 1.14). La Figura 3 muestra la asociacion descriptiva entre concentracion previa y retencion; no se interpreta como efecto causal.
