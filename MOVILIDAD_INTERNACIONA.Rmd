@@ -67,7 +67,35 @@ A diferencia de los estudios basados en encuestas, donde las respuestas pueden v
 
 Describir la concentración y la diversificación de los países de origen de los estudiantes internacionales en sistemas receptores europeos entre 2013 y 2024, y examinar los cambios observados durante y después de la disrupción de 2020–2021 como asociaciones descriptivas. La muestra primaria es un panel balanceado de 25 receptores; la muestra ampliada se emplea únicamente como sensibilidad. No se estiman efectos causales.
 
-## 3. Revisión de Literatura
+## 3. Marco teórico
+
+Este trabajo se sitúa en la intersección entre la literatura de internacionalización de la educación superior y los estudios migratorios. La primera ofrece el marco general sobre por qué la internacionalización importa para los sistemas receptores [@hudzik_2015; @leask_2014; @beelen_jones_2015]; la segunda permite interpretar por qué la composición de los flujos se concentra, cambia y vuelve vulnerable a un sistema. El análisis no contrasta formalmente ninguna de estas teorías: las usa como marco interpretativo de un conjunto de indicadores descriptivos.
+
+### Push-pull, redes y sistemas migratorios
+
+La explicación más difundida de la movilidad estudiantil combina factores de expulsión y atracción. Desde la formulación clásica de @lee_1966, se supone que las personas migran cuando ciertas condiciones del origen las impulsan y ciertas condiciones del destino las atraen, mediadas por obstáculos intermedios. En la educación superior, esos factores incluyen la capacidad y la calidad del sistema de origen, las oportunidades laborales, el prestigio académico del destino, el costo de vida, la política de visados y la distancia.
+
+La perspectiva de redes y sistemas migratorios precisa ese esquema. @massey_etal_1993 sostienen que los flujos no se explican solo por decisiones individuales, sino por vínculos sociales que reducen los costos de información, económicos y sociales de migrar. Los lazos coloniales, el idioma compartido y las comunidades de migrantes ya establecidas funcionan como infraestructura que canaliza los flujos hacia determinados destinos. Aplicado a la movilidad estudiantil, esto implica que los orígenes no se distribuyen al azar: tienden a concentrarse en corredores heredados y en destinos con los que existen afinidades lingüísticas, institucionales o históricas. Desde esta mirada, un sistema receptor puede mantener un índice de concentración (HHI) alto porque su reclutamiento depende de unos pocos corredores consolidados, aunque esa lectura debe complementarse con el número efectivo de orígenes y con la cobertura observada.
+
+@neville_etal_2026 llevan este marco al caso del Reino Unido. Con datos administrativos de solicitudes universitarias de 86 países entre 2010 y 2024, proyectan la demanda hasta 2030 y describen una “paradoja de concentración”: la dependencia de unos pocos orígenes aumenta incluso cuando el volumen de solicitudes se estanca o disminuye. Esa paradoja es relevante aquí porque muestra que concentración y volumen no son lo mismo y que un sistema puede volverse más dependiente mientras su flujo total se debilita.
+
+### Transición migratoria y desarrollo
+
+El segundo enfoque explica por qué la composición de los orígenes puede cambiar en el tiempo. La hipótesis de la transición de la movilidad de @zelinsky_1971 propone que los patrones migratorios se transforman con el desarrollo. @weber_vanmol_2023 aplican esa idea a la movilidad estudiantil y encuentran que la movilidad saliente sigue una forma de U invertida respecto del nivel de desarrollo del país de origen. También muestran que características del destino —el ranking académico, el PIB per cápita y los vínculos lingüísticos y coloniales— afectan de manera distinta a estudiantes de orígenes con distintos niveles de desarrollo.
+
+@dehaas_2010 aporta una advertencia complementaria: la migración no es una variable exógena, sino parte de procesos sociales y de desarrollo más amplios, y por eso sus efectos son heterogéneos. La formulación de aspiraciones y capacidades de @dehaas_2021 refina esa idea: lo que cambia con el desarrollo no es solo la capacidad de migrar, sino también las aspiraciones y los destinos considerados deseables. De ahí se sigue que la composición de los flujos puede cambiar cuando los países de origen se desarrollan, cuando se transforman sus sistemas de educación superior o cuando cambian las condiciones políticas y económicas de los destinos. En este trabajo, sin embargo, la transición migratoria se usa como expectativa interpretativa de largo plazo, no como mecanismo que explique la disrupción de 2020–2021; ese shock se describe por separado con indicadores de resiliencia.
+
+### Dependencia de recursos y vulnerabilidad del sistema
+
+El tercer enfoque explica por qué la concentración importa. La teoría de la dependencia de recursos sostiene que las organizaciones dependen de recursos externos y que esa dependencia condiciona su comportamiento y su margen de acción [@pfeffer_salancik_1978]. Aplicada por analogía a los sistemas receptores, la idea es que depender de pocos países de origen equivale a depender de pocas fuentes de un recurso crítico: matrícula, ingresos por aranceles y capital humano. Cuanto más concentrada es esa fuente, mayor es la exposición a cambios en la política, la economía o las preferencias de unos pocos orígenes.
+
+@whatley_castiello_2022 usan este marco para analizar las decisiones de reapertura de instituciones estadounidenses durante la pandemia. Encuentran que, en julio de 2020, las instituciones privadas sin fines de lucro dependientes de la matrícula internacional eran significativamente más propensas a adoptar estrategias de instrucción presencial, mientras que el resultado no se observaba en las públicas. @neville_etal_2026 extienden la lógica al conjunto del sistema: la concentración de la demanda aumenta la vulnerabilidad frente a shocks en los países de origen. En este trabajo, esa literatura fundamenta la interpretación del HHI y de las participaciones top-k como indicadores de dependencia estructural, no como medidas de calidad ni de atractivo.
+
+### Del marco teórico a las medidas
+
+Los tres enfoques se articulan con las métricas del panel. Push-pull y redes ayudan a interpretar la concentración observada (HHI, top-1, top-3 y top-5); la transición migratoria orienta la lectura de los cambios temporales en el HHI y en el número efectivo de orígenes; y la dependencia de recursos fundamenta la relevancia de esos cambios para los sistemas receptores. Como el diseño es descriptivo, ninguna de estas teorías se contrasta formalmente: se usan para ordenar la descripción y para evitar interpretaciones causales que los datos no permiten sostener.
+
+## 4. Revisión de Literatura
 
 El concepto de internacionalización de la educación superior se ha ampliado. @dewit_hunter_2015 resumen un estudio para el Parlamento Europeo, basado en encuestas, informes nacionales y un proceso Delphi con expertos, que concluye con una redefinición de lo que significa internacionalizar. @hudzik_2015 sostiene que, a medida que el proceso se vuelve más estratégico e integral, el apoyo institucional debe pasar de motivaciones individuales que involucran a pocos a formas institucionalizadas que involucren a muchos, y propone cuatro estrategias institucionales integradas para lograrlo.
 
@@ -99,7 +127,7 @@ Otros trabajos matizan este panorama. @wiersjenssen_storen_2021 encontraron dife
 
 En conjunto, la literatura documenta resultados individuales y cambios en la movilidad, pero ofrece poca evidencia descriptiva y comparable sobre la composición de los orígenes por sistema receptor. Las estadísticas nacionales suelen publicar totales, no matrices bilaterales completas, y las comparaciones regionales no cubren todos los contextos. Este trabajo se sitúa en ese vacío: utiliza una fuente oficial con detalle destino-origen-año para describir concentración, diversificación y cambios temporales, sin convertir esas descripciones en afirmaciones causales.
 
-## 4. Diagnóstico
+## 5. Diagnóstico
 
 La literatura muestra que una experiencia internacional deja huella en quien la vive, pero rara vez llega a la universidad como organización. Los efectos en el aprendizaje, el idioma y la competencia intercultural están bien documentados [@varela_2017; @higuchi_etal_2023; @bartelradic_cucchi_2025]. En cambio, los estudios que miran a la institución indican que lo aprendido no se transfiere solo, ya que depende del clima de la organización, del papel que cumplen las personas y de las alianzas que existan [@ramirez_ortega_2019; @hanley_chankseliani_2026]. Esa conclusión explica por qué la composición de los flujos internacionales importa: los sistemas receptores no parten de una misma base de orígenes ni de las mismas posibilidades de transferencia.
 
@@ -111,13 +139,33 @@ El enfoque metodológico también cambia las limitaciones. Los estudios autorrep
 
 Frente a estas dificultades, el tema tiene varias potencialidades. La primera es que existen fuentes oficiales con detalle país de origen–país de destino–año, lo que permite estudiar la dependencia y la diversificación sin depender de encuestas institucionales. La segunda es que ya se sabe qué ayuda a que lo aprendido pase a la organización —comunicación efectiva, redes, motivación, capacidad de absorción, estabilidad del personal y liderazgo— [@leon_etal_2014]; esos factores explican por qué la composición de los orígenes puede importar para una universidad. La tercera es que la digitalización y la internacionalización del currículo amplían los caminos para internacionalizar [@fairlie_etal_2021], y el campo crece en América Latina [@vazquez_mancilla_2025]. La cuarta es que el diseño congelado —ventanas temporales y muestra primaria definidas antes de calcular resultados— reduce el riesgo de seleccionar periodos o indicadores según los hallazgos.
 
-## 5. Evidencia Empírica
+## 6. Evidencia Empírica
 
 ### Datos y muestra
 
 La fuente es la extracción propia de Eurostat UOE `educ_uoe_mobs02`, con ventana 2013–2024. La unidad de observación es el sistema receptor × país/territorio de origen × año. Se conservan las filas con `unit = NR` (número de personas), `sex = T` (ambos sexos) e `isced11 = ED5-8` (educación terciaria); se excluyen los agregados `EU`, `EA` y `FZ` y se mantienen códigos de dos letras para destinos y orígenes. La matriz resultante cubre 39 destinos y 211 orígenes, sin claves duplicadas. Los valores faltantes no se imputan como cero.
 
 La muestra primaria está formada por 25 sistemas receptores con datos en los 12 años y al menos 95 % de completitud bilateral en cada uno, lo que da un panel balanceado de 300 observaciones destino-año. La muestra ampliada, de 30 receptores, satisface criterios más laxos de completitud y se utiliza solo como sensibilidad. La definición de ambas muestras y de las métricas se fijó antes de calcular los resultados.
+
+### Variables del panel analítico
+
+El panel primario de 300 observaciones destino-año contiene las siguientes variables:
+
+| Variable | Descripción |
+|---|---|
+| `destination` | Sistema receptor (código de país de dos letras). |
+| `year` | Año de observación (2013–2024). |
+| `total_students` | Total de estudiantes móviles observados en el destino-año. |
+| `n_positive` | Número de orígenes con flujo positivo. |
+| `hhi` | Índice Herfindahl-Hirschman de concentración de orígenes (métrica principal). |
+| `top1_share` | Participación del principal país de origen. |
+| `top3_share` | Participación acumulada de los tres principales orígenes. |
+| `top5_share` | Participación acumulada de los cinco principales orígenes. |
+| `shannon` | Entropía de Shannon de la distribución de orígenes. |
+| `effective_origins` | Número efectivo de orígenes (`1 / HHI`). |
+| `entropy_norm` | Entropía normalizada (`shannon / ln(n_positive)`). |
+
+Para el análisis temporal se deriva la variable `periodo`, con tres valores: `baseline` (2017–2019), `disruption` (2020–2021) y `post` (2022–2024). La base auxiliar `primary_resilience_metrics.csv`, con una fila por destino, resume `mean_volume_*`, `mean_hhi_*`, `mean_effective_origins_*`, `volume_retention`, `post_volume_ratio`, `shock_hhi_change` y `post_hhi_change`. En la extracción original de Eurostat, las variables utilizadas son `geo`, `partner`, `TIME_PERIOD`, `OBS_VALUE`, `OBS_FLAG`, `unit`, `sex` e `isced11`.
 
 ### Medidas
 
